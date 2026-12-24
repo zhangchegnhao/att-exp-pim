@@ -1,0 +1,18 @@
+{
+  "command": ".venv/bin/python -B -u -m att_dram.experiments.run_att_exp_06 --measure",
+  "frozen": "98b290c46ffd27925366bf38342a9e56570c57d26669ef0ba2b9793b3a633237",
+  "source": {
+    "att_dram/configs/integrated_validation.yaml": "e30841666bed45eb2f3d3b16bcba10323dc13941c3f206854fdac2215896e555",
+    "att_dram/experiments/run_att_exp_06.py": "9314d59608b4c0225548abba611dadfde4543f3debcc73fd18af033ce33a917e",
+    "att_dram/integrated/__init__.py": "379bdc376c9d9dffd44e669597cdc6520fcb6f1a269c36b4116552fe63111938",
+    "att_dram/integrated/campaign.py": "0189b8c4a765ea7381ba655a0d0742f55f0befa00a1ee4a6aa0baa0ce01ef9d1",
+    "att_dram/integrated/cost.py": "2fd6243bb00f468533def475c9f9920e8c4f1d700a292dc5baa3ce704df60758",
+    "att_dram/integrated/execution.py": "d240d0b7ad5c145e82740f4e54d70669bf5a8337fe4b67260b3592e3e95a92d3",
+    "att_dram/integrated/extras.py": "d83d47e10363aa4f1751d2d519190ecc14766ba63d24d88cd361fd8ef3b693d0",
+    "att_dram/integrated/fast.py": "346b34ba15b7fdf4e98edc8d6b5dc62ca8e2037a9855e744759f9bfb741dfbc2",
+    "att_dram/integrated/model.py": "b04bee1341fefd39962bc27dedcae902cd0e78d35f2a44d5fa141701c70314c2",
+    "att_dram/integrated/validation.py": "ade43193e443a39eb9a5b49be660a4787e80ec0e57ee357bb15d54b7ff1640e0",
+    "att_dram/integrated/window.cpp": "4fbe5ef870871c92ae334f29d4b93b19bfb2a899077b3afeb355052c3bcb0f42"
+  },
+  "started": "2026-12-24T10:28:57.834041+00:00"
+}

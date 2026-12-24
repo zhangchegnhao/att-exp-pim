@@ -1,0 +1,5706 @@
+{
+  "003aa6187ce220e22545": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          16384
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "08d79a8ec9c0f260648b": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        16384
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        32768
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        49152
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "13eaf54ad0a3328d2f3e": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          16384
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "1988dc9634d3937337ce": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        16384
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        32768
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        196608
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        49152
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        65536
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        81920
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        212992
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        98304
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        114688
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        131072
+      ],
+      [
+        2,
+        0,
+        3,
+        0,
+        229376
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        147456
+      ],
+      [
+        3,
+        0,
+        1,
+        0,
+        163840
+      ],
+      [
+        3,
+        0,
+        2,
+        0,
+        180224
+      ],
+      [
+        3,
+        0,
+        3,
+        0,
+        245760
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          49152
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          65536
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          81920
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          98304
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          114688
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          131072
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          147456
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          163840
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          180224
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "2422408227c9f394353d": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          49152
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          65536
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          81920
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          98304
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          114688
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          131072
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          147456
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          163840
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          180224
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          196608
+        ],
+        [
+          2,
+          0,
+          3,
+          0,
+          212992
+        ],
+        [
+          2,
+          0,
+          4,
+          0,
+          229376
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          245760
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          262144
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          278528
+        ],
+        [
+          3,
+          0,
+          3,
+          0,
+          294912
+        ],
+        [
+          3,
+          0,
+          4,
+          0,
+          311296
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "24fdccd42714314e2331": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        3,
+        0
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "3238c8affd85db7ab58a": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        16384
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        32768
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        49152
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "3bb602c47dfdf30b4fae": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          49152
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          16384
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          16384
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          65536
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          81920
+        ],
+        [
+          2,
+          0,
+          2,
+          1,
+          32768
+        ],
+        [
+          2,
+          0,
+          3,
+          2,
+          32768
+        ],
+        [
+          2,
+          0,
+          4,
+          3,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          98304
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          114688
+        ],
+        [
+          3,
+          0,
+          2,
+          1,
+          49152
+        ],
+        [
+          3,
+          0,
+          3,
+          2,
+          49152
+        ],
+        [
+          3,
+          0,
+          4,
+          3,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "3eab650e8e7eef125ce9": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        16384
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        32768
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        196608
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        49152
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        65536
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        81920
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        212992
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        98304
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        114688
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        131072
+      ],
+      [
+        2,
+        0,
+        3,
+        0,
+        229376
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        147456
+      ],
+      [
+        3,
+        0,
+        1,
+        0,
+        163840
+      ],
+      [
+        3,
+        0,
+        2,
+        0,
+        180224
+      ],
+      [
+        3,
+        0,
+        3,
+        0,
+        245760
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          49152
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          65536
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          81920
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          98304
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          114688
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          131072
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          147456
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          163840
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          180224
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "4d505849af54bca6676d": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          49152
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          65536
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "53df01f8978f9ca6badd": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        2,
+        16384
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "56ef53a803252a2ff912": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        16384
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        32768
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        196608
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        49152
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        65536
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        81920
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        212992
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        98304
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        114688
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        131072
+      ],
+      [
+        2,
+        0,
+        3,
+        0,
+        229376
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        147456
+      ],
+      [
+        3,
+        0,
+        1,
+        0,
+        163840
+      ],
+      [
+        3,
+        0,
+        2,
+        0,
+        180224
+      ],
+      [
+        3,
+        0,
+        3,
+        0,
+        245760
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          49152
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          65536
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          81920
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          98304
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          114688
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          131072
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          147456
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          163840
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          180224
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "598ee216bb4409bcc03d": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          16384
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          16384
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          16384
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          16384
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          49152
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          65536
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          32768
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          32768
+        ],
+        [
+          2,
+          0,
+          3,
+          3,
+          32768
+        ],
+        [
+          2,
+          0,
+          4,
+          0,
+          81920
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          98304
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          49152
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          49152
+        ],
+        [
+          3,
+          0,
+          3,
+          3,
+          49152
+        ],
+        [
+          3,
+          0,
+          4,
+          0,
+          114688
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "5c28a2636a306995168f": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          49152
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          65536
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "6e10a33814a3a3a3a466": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        16384
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        32768
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        196608
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        49152
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        65536
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        81920
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        212992
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        98304
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        114688
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        131072
+      ],
+      [
+        2,
+        0,
+        3,
+        0,
+        229376
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        147456
+      ],
+      [
+        3,
+        0,
+        1,
+        0,
+        163840
+      ],
+      [
+        3,
+        0,
+        2,
+        0,
+        180224
+      ],
+      [
+        3,
+        0,
+        3,
+        0,
+        245760
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          49152
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          65536
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          81920
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          98304
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          114688
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          131072
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          147456
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          163840
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          180224
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "6f960a24c93a21878065": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        2,
+        65536
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        16384
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        16384
+      ],
+      [
+        1,
+        0,
+        2,
+        2,
+        16384
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        81920
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        32768
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        32768
+      ],
+      [
+        2,
+        0,
+        2,
+        2,
+        32768
+      ],
+      [
+        2,
+        0,
+        3,
+        2,
+        98304
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        49152
+      ],
+      [
+        3,
+        0,
+        1,
+        1,
+        49152
+      ],
+      [
+        3,
+        0,
+        2,
+        2,
+        49152
+      ],
+      [
+        3,
+        0,
+        3,
+        2,
+        114688
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          16384
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          32768
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          49152
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "75be51080ba0a9f3f336": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          49152
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          65536
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "75c681fa9f27594471eb": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          49152
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          16384
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          16384
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          65536
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          81920
+        ],
+        [
+          2,
+          0,
+          2,
+          1,
+          32768
+        ],
+        [
+          2,
+          0,
+          3,
+          2,
+          32768
+        ],
+        [
+          2,
+          0,
+          4,
+          3,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          98304
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          114688
+        ],
+        [
+          3,
+          0,
+          2,
+          1,
+          49152
+        ],
+        [
+          3,
+          0,
+          3,
+          2,
+          49152
+        ],
+        [
+          3,
+          0,
+          4,
+          3,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "80c5a6cbde764d8f83cf": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          49152
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          65536
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          81920
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          98304
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          114688
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          131072
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          147456
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          163840
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          180224
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          196608
+        ],
+        [
+          2,
+          0,
+          3,
+          0,
+          212992
+        ],
+        [
+          2,
+          0,
+          4,
+          0,
+          229376
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          245760
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          262144
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          278528
+        ],
+        [
+          3,
+          0,
+          3,
+          0,
+          294912
+        ],
+        [
+          3,
+          0,
+          4,
+          0,
+          311296
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "8510f295ef6ef98fdb40": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "87e5c3e9b6a3d72debd2": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        2,
+        16384
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "8e2a749465917916ed6b": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          49152
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          65536
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          81920
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          98304
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          114688
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          131072
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          147456
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          163840
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          180224
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          196608
+        ],
+        [
+          2,
+          0,
+          3,
+          0,
+          212992
+        ],
+        [
+          2,
+          0,
+          4,
+          0,
+          229376
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          245760
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          262144
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          278528
+        ],
+        [
+          3,
+          0,
+          3,
+          0,
+          294912
+        ],
+        [
+          3,
+          0,
+          4,
+          0,
+          311296
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "965c6cb63672bd29f995": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        16384
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        32768
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        49152
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "9c20bdb129092d662f39": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          16384
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          16384
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          16384
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          16384
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          49152
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          65536
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          32768
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          32768
+        ],
+        [
+          2,
+          0,
+          3,
+          3,
+          32768
+        ],
+        [
+          2,
+          0,
+          4,
+          0,
+          81920
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          98304
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          49152
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          49152
+        ],
+        [
+          3,
+          0,
+          3,
+          3,
+          49152
+        ],
+        [
+          3,
+          0,
+          4,
+          0,
+          114688
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "ae2a15b13a45526c5460": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        2,
+        65536
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        16384
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        16384
+      ],
+      [
+        1,
+        0,
+        2,
+        2,
+        16384
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        81920
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        32768
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        32768
+      ],
+      [
+        2,
+        0,
+        2,
+        2,
+        32768
+      ],
+      [
+        2,
+        0,
+        3,
+        2,
+        98304
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        49152
+      ],
+      [
+        3,
+        0,
+        1,
+        1,
+        49152
+      ],
+      [
+        3,
+        0,
+        2,
+        2,
+        49152
+      ],
+      [
+        3,
+        0,
+        3,
+        2,
+        114688
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          16384
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          32768
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          49152
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "b0d2edea945813cc003b": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          49152
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          65536
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          81920
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          98304
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          114688
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          131072
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          147456
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          163840
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          180224
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          196608
+        ],
+        [
+          2,
+          0,
+          3,
+          0,
+          212992
+        ],
+        [
+          2,
+          0,
+          4,
+          0,
+          229376
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          245760
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          262144
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          278528
+        ],
+        [
+          3,
+          0,
+          3,
+          0,
+          294912
+        ],
+        [
+          3,
+          0,
+          4,
+          0,
+          311296
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "bd0dddef97a3adbdd95f": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        16384
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        16384
+      ],
+      [
+        1,
+        0,
+        2,
+        2,
+        16384
+      ],
+      [
+        1,
+        0,
+        3,
+        3,
+        16384
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        32768
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        32768
+      ],
+      [
+        2,
+        0,
+        2,
+        2,
+        32768
+      ],
+      [
+        2,
+        0,
+        3,
+        3,
+        32768
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        49152
+      ],
+      [
+        3,
+        0,
+        1,
+        1,
+        49152
+      ],
+      [
+        3,
+        0,
+        2,
+        2,
+        49152
+      ],
+      [
+        3,
+        0,
+        3,
+        3,
+        49152
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          16384
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          32768
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          49152
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "c9a9c795f9a8197cd1f5": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        16384
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        32768
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        49152
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "cc65e1c97b3ef17f2c1d": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        3,
+        0
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "d1d1cb8b41f356cb8491": {
+    "final_extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        16384
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        16384
+      ],
+      [
+        1,
+        0,
+        2,
+        2,
+        16384
+      ],
+      [
+        1,
+        0,
+        3,
+        3,
+        16384
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        32768
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        32768
+      ],
+      [
+        2,
+        0,
+        2,
+        2,
+        32768
+      ],
+      [
+        2,
+        0,
+        3,
+        3,
+        32768
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        49152
+      ],
+      [
+        3,
+        0,
+        1,
+        1,
+        49152
+      ],
+      [
+        3,
+        0,
+        2,
+        2,
+        49152
+      ],
+      [
+        3,
+        0,
+        3,
+        3,
+        49152
+      ]
+    ],
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "decode",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          16384
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          32768
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          49152
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "arrivals": [],
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "e05b3868da77d2697d39": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          49152
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          65536
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  },
+  "e27b50efe9e721326095": {
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": true,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "static",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "contiguous"
+    },
+    "steps": 0,
+    "workload": {
+      "arrivals": [],
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 129,
+      "lengths": [],
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "weight": "fp16"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "ACG": "ATT-03",
+  "DRAM": "ATT-02 timing, matched to bundled IDRAM",
+  "PU": "ATT-01",
+  "area": {
+    "area_bit": 0.0002,
+    "area_bytes": [
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "area_control": 0.01,
+    "area_exp": 0.1,
+    "area_fma": [
+      0.025,
+      0.06,
+      0.15
+    ],
+    "area_mul": 0.025,
+    "area_port": 0.02,
+    "area_scalar": 0.12
+  },
+  "capacity": {
+    "area_weights": [
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "array_fraction": 0.7,
+    "batches": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "capacity_costs": [
+      0,
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "capacity_granularity_rows": 256,
+    "decode": [
+      [
+        128,
+        1
+      ],
+      [
+        128,
+        16
+      ],
+      [
+        128,
+        64
+      ],
+      [
+        128,
+        256
+      ],
+      [
+        1024,
+        16
+      ],
+      [
+        1024,
+        128
+      ],
+      [
+        4096,
+        1
+      ],
+      [
+        4096,
+        64
+      ],
+      [
+        16384,
+        1
+      ]
+    ],
+    "energy_weights": [
+      0.25,
+      1,
+      4
+    ],
+    "inherit": "ATT-EXP-05/20261224T092852152797Z",
+    "main_lengths": [
+      128,
+      512,
+      1024,
+      4096,
+      16384
+    ],
+    "more_lengths": [
+      256,
+      8192,
+      32768,
+      65536,
+      131072
+    ],
+    "policies": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "Barrier",
+      "T4mode",
+      "T1mode"
+    ],
+    "query_Bpc": 16,
+    "schedules": [
+      "fifo",
+      "rr",
+      "interleaved",
+      "balanced",
+      "deployment"
+    ],
+    "seed": 606,
+    "shapes": [
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "train": [
+      96,
+      384
+    ],
+    "workers": 15
+  },
+  "deployment": "ATT-EXP-05/20261224T092852152797Z",
+  "energy": "dimensionless assumptions defined in cost.proxy and cost.activity",
+  "source": "ATT-04 matrix, arithmetic and port extensions in integrated/cost.py"
+}

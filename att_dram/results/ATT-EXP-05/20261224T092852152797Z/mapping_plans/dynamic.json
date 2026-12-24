@@ -1,0 +1,2726 @@
+{
+  "0d1d12ce77edadd2c146": {
+    "action": "full",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 1,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "migration",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 8,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 8,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "logical_kv": 48640,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 194560,
+      "weight": "fp16"
+    }
+  },
+  "0f9e6bc19bbb2a07f463": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 2,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "100bd9c63343e110ff0e": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 1,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "migration",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 8,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 8,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "logical_kv": 48640,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 194560,
+      "weight": "fp16"
+    }
+  },
+  "1dbcd67d557926a0792f": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "23d399b0b9c58b08c597": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 4,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "270d71deb31c26c3ffac": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 8192,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "2fea2806abbbf410592b": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 4,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "329a40c7e63e33896c1f": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 8192,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "350040eb114d8828275a": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 2048,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "35efea851fe72c499b9e": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 2,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "37ef7a3ce1fbb139ef35": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 2,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "3d7904fc7f699d26225c": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "3e27d0bea40cafc8837d": {
+    "action": "partial",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 1,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "migration",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 8,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 8,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "logical_kv": 48640,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 194560,
+      "weight": "fp16"
+    }
+  },
+  "4b6166963e9a152bf128": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "4be817270958905dc639": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "63a3d74ff0a35993bdd0": {
+    "action": "schedule",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 1,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "migration",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 8,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 8,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "logical_kv": 48640,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 194560,
+      "weight": "fp16"
+    }
+  },
+  "827d56be31af6b975a9d": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 2048,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "8e7730a6ad09d5262509": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 4,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "901dee650c6f159a9714": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "969ec0792c199c64cf36": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 2048,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "985b3586fd352f28fcf8": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "ab6f9a1ce5cc7e79cc26": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 2,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "c51387bfea56fa47ba5a": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 8192,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "eba16588192a9af19934": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 2048,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "f329f912e74a895a921b": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 8192,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 15872,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 31744,
+      "weight": "fp16"
+    }
+  },
+  "f3a25e3192522baa68b4": {
+    "action": "new",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 1,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "migration",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          16384
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          32768
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 8,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 1,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 8,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 95,
+      "lengths": [],
+      "logical_kv": 48640,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 194560,
+      "weight": "fp16"
+    }
+  },
+  "f454715310e29b96cb09": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "f571ed77988d40f454ad": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "D",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 4,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "layout": "D",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "D",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  },
+  "f9253016eb6b6f6a677f": {
+    "action": "static",
+    "hardware": {
+      "bank_B": 16,
+      "banks": 16,
+      "capacity": 16777216,
+      "control_Bpc": 16,
+      "controller_budget_B": 131072,
+      "design": "R0",
+      "dual_layout": false,
+      "dual_reduction": false,
+      "extent_B": 16,
+      "fifo": 4,
+      "gather": 4096,
+      "group_B": 32,
+      "host_entry_B": 64,
+      "layout": "E",
+      "link": 16,
+      "max_heads": 8,
+      "migration_B": 1024,
+      "pch": 256,
+      "pcontexts": 4,
+      "remote": 2,
+      "schedule_B": 16,
+      "slots": 1,
+      "stream_limit": 4,
+      "supply": "S0",
+      "uneven": []
+    },
+    "kind": "layout",
+    "plan": {
+      "design": "R0",
+      "extents": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16384
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          32768
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          49152
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "layout": "E",
+      "mode": 4,
+      "overhead_ns": 0,
+      "schedule": "fifo",
+      "shard": "cyclic"
+    },
+    "steps": 4,
+    "workload": {
+      "G": 4,
+      "arrivals": [],
+      "attention": "MQA",
+      "batch": 4,
+      "block": 32,
+      "dim": 128,
+      "hkv": 1,
+      "hq": 4,
+      "inputs": "fp16",
+      "layer": 0,
+      "layout": "E",
+      "length": 31,
+      "lengths": [],
+      "logical_kv": 63488,
+      "request": 0,
+      "residency": "prefilled",
+      "scope": "layer",
+      "step": 0,
+      "useful_macs": 126976,
+      "weight": "fp16"
+    }
+  }
+}

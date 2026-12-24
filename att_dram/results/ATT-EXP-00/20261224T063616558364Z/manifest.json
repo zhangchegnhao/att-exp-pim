@@ -1,0 +1,280 @@
+{
+  "command": ".venv/bin/python -B -m att_dram.experiments.run_att_exp_00",
+  "config_file": "/home/ubuntu22/att-exp/moe-pim-research/att_dram/configs/functional_validation.yaml",
+  "configuration": {
+    "hardware": {
+      "accumulation": "fp32",
+      "banks": 4,
+      "bgs": 4,
+      "block": 32,
+      "dim": 128,
+      "heads": 32,
+      "input": "fp16",
+      "kv_heads": 8,
+      "lanes": 16,
+      "max_active": 4,
+      "optimized": true,
+      "pu": "fixed",
+      "round_sum": true,
+      "score": "fp32",
+      "segments": 1,
+      "smu_lanes": 2,
+      "spatial_modes": [
+        [
+          16,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "srnu_lanes": 4,
+      "state": "fp32",
+      "tile": 16,
+      "token_pchs": 1,
+      "weight": "fp32"
+    },
+    "tolerances": {
+      "fp16": {
+        "atol": 0.001,
+        "rtol": 0.001
+      },
+      "fp32": {
+        "atol": 1e-05,
+        "rtol": 0.0001
+      },
+      "near_zero": 0.0001
+    },
+    "validation": {
+      "append_lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        65
+      ],
+      "banks": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        16
+      ],
+      "batches": [
+        1,
+        2,
+        4
+      ],
+      "blocks": [
+        16,
+        32,
+        64
+      ],
+      "cross_pchs": 2,
+      "default_length": 129,
+      "dims": [
+        64,
+        128,
+        256
+      ],
+      "distributions": [
+        "normal",
+        "small",
+        "scaled",
+        "zero",
+        "tied",
+        "extreme",
+        "masked",
+        "empty",
+        "tail"
+      ],
+      "heads": [
+        8,
+        32,
+        64
+      ],
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        127,
+        128,
+        129,
+        1024,
+        4096,
+        16384
+      ],
+      "long_dim": 64,
+      "long_from": 1024,
+      "long_heads": 8,
+      "mask_probability": 0.35,
+      "random_per_seed": 4,
+      "ratios": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "scales": {
+        "extreme": 256.0,
+        "scaled": 2.0,
+        "small": 0.01
+      },
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tail_heads": 10,
+      "tail_kv": 2,
+      "tiles": [
+        8,
+        16,
+        32
+      ],
+      "weight_modes": [
+        "fp32",
+        "fp16"
+      ]
+    }
+  },
+  "cwd": "/home/ubuntu22/att-exp/moe-pim-research",
+  "environment": {
+    "matplotlib": "3.10.9",
+    "numpy": "2.2.6",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "torch": "2.13.0+cpu",
+    "yaml": "5.4.1"
+  },
+  "experiment": "ATT-EXP-00",
+  "finished_utc": "2026-12-24T06:36:34.895919+00:00",
+  "frozen": {
+    "after": "020a1918068341db0af10c7fd444c171a5bf00fc22a3947a4ec40a5d77f8291e",
+    "before": "020a1918068341db0af10c7fd444c171a5bf00fc22a3947a4ec40a5d77f8291e",
+    "changed": [],
+    "files": 6886,
+    "passed": true,
+    "results": 3422
+  },
+  "git_head": "783f4c1cfd4b7b934e11da70fb0d2a745070f6d0",
+  "output_dir": "/home/ubuntu22/att-exp/moe-pim-research/att_dram/results/ATT-EXP-00/20261224T063616558364Z",
+  "output_sha256": {
+    "ATT-EXP-00_report.md": "72c4376e5f2b1d00a534ffaf011c2c4edc056dfb3f74b0c5c938c089354f179f",
+    "config_snapshot.yaml": "7a6e554f0ed5a61dabe81b8906d1d35c1c51a406b5c3b0f1c6dcf41f69a4f504",
+    "dynamic_kv_validation.csv": "0dc1baec11fac3fb82adf918d114670e5767215aea7e1d9b60f6129dce9cec1f",
+    "figures/fig1_attention.png": "e9e49f4dfdee697e255f920e8939c836b1efe6290410a7db4e8f11840bebc702",
+    "figures/fig1_attention.svg": "b6155c71fa17ab7c6315af62fdc94ab6522b58e9e56abce9f7dc0ed955db4951",
+    "figures/fig2_pu.png": "195c91f730aa0ab92346ccf54c66b082a7e426eb82f92aa757140fdd4f8db29f",
+    "figures/fig2_pu.svg": "492777d64fe540ed52e71ab45a9c5558775f017a033c35da4f8718ffe1d09a31",
+    "figures/fig3_length.png": "672464125e516cf3160662a6feee9ac873325ded46e7196eccb98cf192c58670",
+    "figures/fig3_length.svg": "0534ccfee5b1f943164b02b86ce4a7f47b19626971258e9cad0e955ae16a5bbb",
+    "figures/fig4_weight.png": "c9fbf8564b81196d6fbba6587044d8e0f1970be33d6607ee731837a47875cfa8",
+    "figures/fig4_weight.svg": "51bcdbaf5690af51f489d124d5d47eb502c3512cd2dec9d93b708e8a57215047",
+    "figures/fig5_merge.png": "7d19e58ab0cce417fb6e523586fca47e7764fb868fc9b4a11ed64e494342c171",
+    "figures/fig5_merge.svg": "c2570ee119cba66730e44ccaf5a44dba37df12299e53d0183e596430fe65b775",
+    "figures/fig6_pass.png": "6e85c1e109e582fe07cbe37803f228a74f264176d93939023b600b0243b5f575",
+    "figures/fig6_pass.svg": "622e00d4d3f2c97c4d1e1ffa393448b824b74e46b2ef80988054557574c6ac12",
+    "frozen_audit.json": "86a850a9ff88488db3a88fcca28c91879c93ae530a3e5177a76e5d3d9442bbb6",
+    "functional_validation.csv": "e7a615682c0c2489d166ff33c2e6aebe0cdbca73cad50451659be9e5fae4d04d",
+    "hierarchical_reduction.csv": "9e891d24be910f7e4e428a20ebd000f4c30bdc71dd449651d408361219053337",
+    "kv_layout_validation.csv": "539b7a6091a79a709b0de58a8adbb0fc99a26dff4fe3c0de7580be4329a4b363",
+    "numerical_error.csv": "e97b398f2d9aea78a6c249fe01f79dfbba0a9dbe8ece09654196748f385dff38",
+    "pu_operation_count.csv": "6142a9be2961653f82592a7e9cd25174debb2e32f9834f33554fae11b1753cd4",
+    "smu_validation.csv": "7a04ea00e022ebefa777f092f8a2ff79a1ae0bcfce6582c7db57822ff510e676",
+    "unittest.txt": "4ba2182f5226c2f7cad6927204e4bc813c1463affe121dc5a9761b9778dbf893"
+  },
+  "passed": true,
+  "sampled_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    138218031,
+    262897861,
+    310670484,
+    373399426,
+    458139074,
+    683107736,
+    739641463,
+    854001193,
+    1136108454,
+    1166450329,
+    1243685520,
+    1410920505,
+    1415857175,
+    1461364854,
+    1479835542,
+    1625329732,
+    1864308465,
+    1946432912,
+    1973903136,
+    2130206043
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "source_sha256": {
+    "att_dram/PLAN.md": "2fc122d4b3b1fa50367e2c95c5c493f0e43cd9b0fbe5b08a814f7bb8a0e588da",
+    "att_dram/README.md": "042bb40fc0e900144cc6cd2de11f6186c0ab56f3530b2cd1ad9cead4e60ec583",
+    "att_dram/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "att_dram/configs/functional_validation.yaml": "7a6e554f0ed5a61dabe81b8906d1d35c1c51a406b5c3b0f1c6dcf41f69a4f504",
+    "att_dram/experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "att_dram/experiments/audit.py": "faea0bf795cf9f963ffc26ea4ace48a578f70fa9caaf2ff9c8ab4cde9d6e9160",
+    "att_dram/experiments/cases.py": "f110f9668f1f7a2c2d637e9f8c76de615fad1be11e89316ba42a85eee7442833",
+    "att_dram/experiments/figures.py": "e0bf8c58bc57b37bf23d77f0d014c4a02a33365fa799a9b2d105e801814eb0ab",
+    "att_dram/experiments/metrics.py": "790d56383e70cfeed8dae4d59e22b5c599e82529ffe375f9752e7a27eeb144b1",
+    "att_dram/experiments/report.py": "46aabb727eed84e2a3505310834c123e3ca2242e3c5cd47a6605099e2be1bd22",
+    "att_dram/experiments/run_att_exp_00.py": "dacff838c24538242e67bf22d7b09a0073a9a92d72f0be17352eeb857b1ef4ea",
+    "att_dram/experiments/validate.py": "4eae1d75f0e0a992034e9987972db04830bf687abb5e43a0853ab78fe97f5a37",
+    "att_dram/functional/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "att_dram/functional/attention.py": "292daa4877df44776323518c7bc5703f8d1c85c1947e7190c38a7b76135b2dc8",
+    "att_dram/functional/config.py": "ff16d9d424dd10bd3c1e25046d1c0821bc412e6bda6c046ac5ac42ee89e6c4fb",
+    "att_dram/functional/kv_layout.py": "927fc542bfa71f345e6e33c8eb323bb6cd6c0463d04e52803d8d7ec6d3c38a74",
+    "att_dram/functional/mapping.py": "58f074a912bcc46601d202c0687fb388b0b5bfe1b8d83ba9bac8329da64e7766",
+    "att_dram/functional/pu.py": "2f97ff2935501c0d06143ffc19a0cd21bb7c9b6fee958e106072162672afa6c4",
+    "att_dram/functional/reference.py": "fe958b80cd27338f25772fe314af91aab0fad1cecd170626114f7dc8a47a9df0",
+    "att_dram/functional/smu.py": "16bbadb2716671929066d4139510c1d4e2c092cb382744f13dd6db7a37ba0b53",
+    "att_dram/functional/softmax.py": "380fdc202583130424d9bf9d299e215f8ca85fb1d42619a5ac68f71c1bc8b179",
+    "att_dram/functional/srnu.py": "b40d8a8dd752a30d94773935eee7c95cf69dbee10c428caab4854392c28e53ed",
+    "att_dram/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "att_dram/tests/common.py": "2cfeb693bc6556f3b1208aaa91e925ecf3409662d78934dd73e7702807714033",
+    "att_dram/tests/test_attention.py": "0816884109fba288e8b54454e753c436ac4a54d44cbd37c71c82baa9c13a2a9b",
+    "att_dram/tests/test_layout.py": "a7c9d1c4ed8ca283f280c5d2df2dc6ca3fd139dc3e26198abeb3fbc13734dbe8",
+    "att_dram/tests/test_metrics.py": "9b96debc1d599e00a5b43a6395934b2fcdc4aea7b65a9e982320adb6f31da788",
+    "att_dram/tests/test_pu.py": "f0e15cae9c96b457e83ceaba6ca9ded784abcb3570ebe49f22a33ccda2354e41",
+    "att_dram/tests/test_reduction.py": "f342393434c9556bc38ba21482e50c4545c6661ede28d8b46e58557204348dd6",
+    "att_dram/tests/test_smu.py": "f9e40abba23e7f3d4da18a565ab4818dd37bce2cd34632f34757533901301a78",
+    "att_dram/tests/test_softmax.py": "f8d49069acd2689d0c231699033a33826da969f6286d7e6498dde13ad4103234",
+    "experiments/common.py": "02c17bb04d78f56e6985c7cdd0a1ba9209d61ed291d848cf40d56e0f3b2afbf9"
+  },
+  "source_tree_sha256": "fbee3977d36d2380fc13b82819d6f0736b08708ad69c426d2861071a88adbd2e",
+  "started_utc": "2026-12-24T06:36:16.558364+00:00",
+  "tests": {
+    "failed": 0,
+    "run": 15
+  },
+  "torch_threads": 1
+}

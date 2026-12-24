@@ -1,0 +1,18 @@
+{
+  "api_replay": 6,
+  "calibration": 78,
+  "case_ids": 2178,
+  "contention_cases": 6,
+  "credits": 544,
+  "decode_sequences": 45,
+  "deployment_replay": 12,
+  "figures": 25,
+  "functional_regression": 76,
+  "heads": 27951,
+  "pages": 42984,
+  "passed": true,
+  "points": 1883,
+  "requests": 3717,
+  "states": 89742,
+  "trace_events": 95336
+}

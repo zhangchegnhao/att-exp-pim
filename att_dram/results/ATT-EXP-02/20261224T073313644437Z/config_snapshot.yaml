@@ -1,0 +1,64 @@
+previous: [ATT-EXP-00/20261224T063616558364Z, ATT-EXP-01/20261224T065826228309Z]
+# Timing and organization are queried at runtime via Ramulator IDRAM.
+memory:
+  row: 1024
+  burst: 32
+  link: 16            # candidate local B/PU cycle, separate from external DQ
+  queue: 16
+  page: open
+  refresh: true
+  arbitration: row
+  banks: 4
+  allocation: 256     # allocation quantum (bytes)
+  reserve: 256        # minimum local column reservation (tokens) for B
+  alignment: packed
+  gather: 1024        # A, two 512-byte pages
+  transpose: 8192     # E, two 4096-byte pages
+  local_width: 32     # independent read/write bytes per clock
+  local_latency: 1
+  vtb_width: 32
+  setup: 1
+  shared_delay: 2
+  tag_bytes: 24
+  table_entry: 8
+  baseline_budget: 4096
+  stream_partition: 32
+matrix:
+  seed: 42
+  group: 4
+  reuse: 4
+  layouts: [A, B, C, D, E]
+  lengths: [1,15,16,17,31,32,33,127,128,129,1024,4096,16384,32768,131072]
+  append_checks: [1,15,16,17,31,32,33,63,64,65]
+  tiles: [8,16,32,64]
+  lanes: [8,16,32,64]
+  blocks: [16,32,64,128]
+  groups: [1,2,4,8,16,32,64]
+  modes: [1,2,4,8]
+  links: [4,8,16,32]
+  words: [16,32,64]
+  bursts: [16,32,64]
+  rows: [512,1024,2048]
+  align_dim: 130
+  align_length: 65
+  alignments: [packed,word,row,cross]
+  streams: [1,2,4,8,16,32]
+  slots: [1,2,4,8]
+  feature_tiles: [8,16,32,64,128]
+  token_tiles: [8,16,32]
+  stream_steps: 17
+  stream_tile: 16
+  initial: [0,31,128,1024]
+  decode: [1,4,16]
+  amortization_groups: [1,4,8]
+  budgets: [2048,4096,8192]
+  map_lengths: [17,128]
+  map_groups: [1,4,8]
+  map_decode: 2
+  micro_requests: 256
+  micro_stream: 4096
+  tolerance: 0.02
+  workers: 10
+  storage_weights: [0.00001,0.0001,0.001]
+  mux_weight: 0.001
+  port_weight: 0.05

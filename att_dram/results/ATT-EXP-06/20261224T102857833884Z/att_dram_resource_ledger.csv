@@ -1,0 +1,63 @@
+hw_id,component,category,level,copies,quantity,unit,width_bits,bytes_each,storage_B,read_ports,write_ports,scope,ports_total,area_source,energy_source,evidence
+147ef1001955104d5db0,FP16 multiplier,PU,bank,16,16,items,16,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,FP32 tree adder,PU,bank,16,15,items,32,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,FP32 accumulator,PU,bank,16,1,items,32,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,independent dot slots,PU,bank,16,32,logical slots in accum,32,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,local FP32 FMA,Merge,bank,16,2,items,32,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,merge comparator,Merge,bank,16,1,items,32,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,merge mux,Merge,bank,16,1,items,128,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,query_rf,RF,bank,16,1,buffer,256,4096,65536,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,weight_rf,RF,bank,16,1,buffer,128,512,8192,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,scores,RF,bank,16,1,buffer,128,1024,16384,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,scalars,RF,bank,16,1,buffer,64,64,1024,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,outputs,RF,bank,16,1,buffer,128,4096,65536,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,running,RF,bank,16,1,buffer,256,4160,66560,2,1,bank,48,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,accum,RF,bank,16,1,buffer,32,128,2048,4,4,bank,128,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,latch,RF,bank,16,1,buffer,256,64,1024,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,pu_queues,RF,bank,16,1,buffer,256,264,4224,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,context_tags,Controller,bank,16,1,buffer,256,256,4096,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,vtb_tags,KV buffer,bank,16,1,buffer,192,24,384,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,gamma_registers,RF,bank,16,1,buffer,32,32,512,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,controller,Controller,bank,16,1,buffer,32,14,224,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,vtb,KV buffer,bank,16,1,buffer,256,4096,65536,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,input_buffer,Softmax,bg,4,1,buffer,128,256,1024,1,1,bg,8,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,weight_buffer,Softmax,bg,4,1,buffer,128,128,512,1,1,bg,8,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,state_buffer,Softmax,bg,4,1,buffer,128,16,64,1,1,bg,8,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,request_buffer,Softmax,bg,4,1,buffer,128,128,512,1,1,bg,8,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,active_tags,Softmax,bg,4,1,buffer,128,64,256,1,1,bg,8,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,gamma_queue,Softmax,bg,4,1,buffer,128,144,576,1,1,bg,8,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,MAX,Softmax,bg,4,4,items,32,0,0,0,0,bg,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,SUM,Softmax,bg,4,4,items,32,0,0,0,0,bg,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,SUB,Softmax,bg,4,4,items,32,0,0,0,0,bg,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,EXP,Softmax,bg,4,2,items,32,0,0,0,0,bg,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,FP16 convert,Softmax,bg,4,4,items,32,0,0,0,0,bg,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,softmax controller,Controller,bg,4,1,items,1,0,0,0,0,bg,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,state router,Controller,bg,4,1,items,128,0,0,0,0,bg,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,SRNU FMA,SRNU,pch,1,4,items,32,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,reciprocal,SRNU,pch,1,1,items,32,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,normalization multiplier,SRNU,pch,1,4,items,32,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,reduction comparators,SRNU,pch,1,1,items,32,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,arbiters,Controller,pch,1,6,items,1,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,mapping controller,Controller,pch,1,1,items,32,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,bank_tx_B,State,bank,16,1,buffer,256,1040,16640,1,1,bank,32,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,gateways_B,State,bg,4,1,buffer,256,2080,8320,1,1,bg,8,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,pch_fifo_B,State,pch,1,1,buffer,256,2080,2080,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,pch_contexts_B,State,pch,1,1,buffer,256,2080,2080,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,tags_B,Controller,pch,1,1,buffer,256,5952,5952,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,output_B,State,pch,1,1,buffer,256,1024,1024,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,gamma_queue_B,State,pch,1,1,buffer,256,800,800,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,routes_B,Controller,pch,1,1,buffer,256,672,672,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,merge_requests_B,Controller,pch,1,1,buffer,256,128,128,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,descriptor table,Controller,pch,1,1,buffer,128,131072,131072,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,migration staging,Controller,pch,1,1,buffer,256,1024,1024,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,return port controllers,Controller,pch,1,1,items,1,0,0,1,1,pch,2,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,operand,Interconnect,bank,16,1,items,256,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,context,Interconnect,bank,16,1,items,128,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,state,Interconnect,bank,16,1,items,256,0,0,0,0,bank,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,shared BG,Interconnect,bg,4,1,items,128,0,0,0,0,bg,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,state uplink,Interconnect,pch,1,1,items,256,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,output,Interconnect,pch,1,1,items,128,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,query unicast,Interconnect,pch,1,1,items,128,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,control,Interconnect,pch,1,1,items,128,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,return,Interconnect,pch,1,1,items,128,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D
+147ef1001955104d5db0,routing mux,Interconnect,pch,1,1,items,256,0,0,0,0,pch,0,ATT-04 weights + 06 logical inventory,event counters + 06 activity equations,D

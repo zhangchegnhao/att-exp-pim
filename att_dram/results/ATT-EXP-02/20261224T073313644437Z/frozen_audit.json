@@ -1,0 +1,13 @@
+{
+  "after": "d06bf8881b159d304ec049200d1f196d83dcd6f165241d20bdfce9defcef32c3",
+  "before": "d06bf8881b159d304ec049200d1f196d83dcd6f165241d20bdfce9defcef32c3",
+  "changed": [],
+  "files": 7026,
+  "passed": true,
+  "previous": {
+    "ATT-EXP-00": 24,
+    "ATT-EXP-01": 72
+  },
+  "results": 3422,
+  "scope": "Regular files outside .git, .venv, att_dram bytecode and ATT-EXP-02"
+}

@@ -1,0 +1,385 @@
+{
+  "command": ".venv/bin/python -B -m att_dram.experiments.run_att_exp_01",
+  "config": {
+    "cost": {
+      "adder": 0.8,
+      "bit": [
+        2e-05,
+        0.0002,
+        0.002
+      ],
+      "budgets": [
+        36,
+        52,
+        80,
+        120,
+        200
+      ],
+      "controller_bit": 0.002,
+      "energy_add": 0.5,
+      "energy_broadcast": 0.05,
+      "energy_kv_byte": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "energy_local_byte": 0.1,
+      "mux_bit": [
+        0.001,
+        0.01,
+        0.04
+      ],
+      "port": 0.12
+    },
+    "hardware": {
+      "acc_banks": 4,
+      "access": 1,
+      "add": 2,
+      "block": 32,
+      "buffers": 2,
+      "bw": 8,
+      "dim": 128,
+      "dots": 4,
+      "feedback": 3,
+      "frequency_mhz": 500,
+      "ideal_ports": false,
+      "lanes": 16,
+      "latch": 2,
+      "latency": 8,
+      "mul": 2,
+      "mul_ii": 1,
+      "outstanding": 16,
+      "partials": 1,
+      "prefetch": 8,
+      "read_ii": 1,
+      "result_ports": 1,
+      "result_width": 8,
+      "retire_queue": 2,
+      "rf_load": 32,
+      "rf_ports": 1,
+      "rf_width": 32,
+      "tap_delay": 1,
+      "tile": 16,
+      "tree_ii": 1,
+      "warm": false,
+      "word": 32
+    },
+    "matrix": {
+      "adders": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "bandwidths": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "baseline_group": 4,
+      "blocks": [
+        16,
+        32,
+        64
+      ],
+      "buffers": {
+        "baseline": {},
+        "compact": {
+          "acc_banks": 1,
+          "dots": 1,
+          "result_width": 4
+        },
+        "compact_four_dots": {
+          "acc_banks": 1,
+          "dots": 4,
+          "result_width": 4
+        },
+        "double_out": {
+          "result_ports": 2
+        },
+        "dual_rf": {
+          "rf_ports": 2
+        },
+        "eight_acc_banks": {
+          "acc_banks": 8
+        },
+        "eight_dots": {
+          "dots": 8
+        },
+        "four_latches": {
+          "latch": 4
+        },
+        "half_rf": {
+          "rf_width": 16
+        },
+        "ideal": {
+          "ideal_ports": true
+        },
+        "one_acc_bank": {
+          "acc_banks": 1
+        },
+        "one_dot": {
+          "dots": 1
+        },
+        "scalar_out": {
+          "result_width": 4
+        },
+        "short_queue": {
+          "outstanding": 2,
+          "prefetch": 1
+        },
+        "single_latch": {
+          "latch": 1
+        },
+        "single_page": {
+          "buffers": 1
+        },
+        "slow_mul": {
+          "mul_ii": 2
+        },
+        "slow_request": {
+          "read_ii": 2
+        },
+        "slow_retire": {
+          "result_width": 4,
+          "retire_queue": 1
+        },
+        "slow_tree": {
+          "tree_ii": 2
+        },
+        "two_acc_banks": {
+          "acc_banks": 2
+        },
+        "two_dots": {
+          "dots": 2
+        },
+        "wide_spatial": {
+          "acc_banks": 4,
+          "latch": 4,
+          "result_width": 16
+        }
+      },
+      "compare_tolerance": 0.02,
+      "dimensions": [
+        64,
+        128,
+        256,
+        130
+      ],
+      "feedbacks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lanes": [
+        8,
+        16,
+        32,
+        64
+      ],
+      "latencies": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ],
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        127,
+        128,
+        129,
+        1024,
+        4096,
+        16384,
+        32768,
+        131072
+      ],
+      "max_active": 4,
+      "multipliers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "odd_group": 5,
+      "partial_count": 4,
+      "ratios": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "reuse": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "reuse_group": 8,
+      "timeline_cycles": 112,
+      "total_heads": 64
+    },
+    "previous": "ATT-EXP-00/20261224T063616558364Z"
+  },
+  "cwd": "/home/ubuntu22/att-exp/moe-pim-research",
+  "experiment": "ATT-EXP-01",
+  "finished_utc": "2026-12-24T07:00:32.659030+00:00",
+  "frozen": {
+    "after": "144b6d81046bd3c5b675256a4c691a5bd94cfed1deaec3085fa90e4b123365ab",
+    "att00_files": 55,
+    "att00_result_files": 24,
+    "before": "144b6d81046bd3c5b675256a4c691a5bd94cfed1deaec3085fa90e4b123365ab",
+    "changed": [],
+    "excluded": [
+      ".git",
+      ".venv",
+      "ATT-EXP-01 source and results",
+      "att_dram bytecode"
+    ],
+    "files": 6941,
+    "passed": true,
+    "results": 3422
+  },
+  "git_head": "783f4c1cfd4b7b934e11da70fb0d2a745070f6d0",
+  "matplotlib": "3.10.9",
+  "numpy": "2.2.6",
+  "output_dir": "/home/ubuntu22/att-exp/moe-pim-research/att_dram/results/ATT-EXP-01/20261224T065826228309Z",
+  "output_sha256": {
+    "ATT-EXP-01_report.md": "288b03a89c1fbb00d078332e619e35f386136b3dae489c98ea5dcc45c88c565a",
+    "config_snapshot.yaml": "d59435630bc23ab3c9ce5343f51d43beffa8b194c703b26348dad56f60ca49d8",
+    "figures/fig01_traffic.csv": "6ec421a0fdbe30576a204c6d83435d25fa330f0faaabb24c2ac194b9e2ccf2fa",
+    "figures/fig01_traffic.png": "0e28f2bc895e1ddce11a8ac21594885d41a2a1546d24cf72f0d2eaa6d7810ef4",
+    "figures/fig01_traffic.svg": "7234dfe68e3ba273b781efbb60942f0439e4953c624f87a4928904ba2de68cd2",
+    "figures/fig02_cycles.csv": "26f7f1457b34b236e3ee2f8a148dbfd8f3c7fe7cb22036a362ebbb5673d285b9",
+    "figures/fig02_cycles.png": "4eb8b0003e9ef15017a8cfe5a9854826547f51df63ab9a5a848cdec7e18b17ea",
+    "figures/fig02_cycles.svg": "1351593d9b0f0337a713f90db9a1e21ca7e62dd57e9e1f610034a751bb2b60d5",
+    "figures/fig03_utilization.csv": "26f7f1457b34b236e3ee2f8a148dbfd8f3c7fe7cb22036a362ebbb5673d285b9",
+    "figures/fig03_utilization.png": "c868ae0fdaa1fe15bf80044bca4affe90704e8267768975e9489c5896f6f9f00",
+    "figures/fig03_utilization.svg": "90260b1334afb7f0f6215095d50e7b2a9869bf56c14b965e0f528f47e17f3172",
+    "figures/fig04_bandwidth.csv": "6bf137f9beab4de5f83878b3edfa7619f6e7a00197a6a140a278035dd0451aa4",
+    "figures/fig04_bandwidth.png": "68bbc3051c8811450daceec459db2f9a62528a8ff2d9fd7a9f947f4ecb50cb25",
+    "figures/fig04_bandwidth.svg": "c811eec60a851dfa5d4b9fafc634866624b50f9d2cbdd0707cbdd17a630bff07",
+    "figures/fig05_feedback.csv": "3537b487ea82ef316cb2912beb1c31e1b9c0bd52017e1562a16c90943a1e40a3",
+    "figures/fig05_feedback.png": "3253b09da0739ba61381ef1bee222103f87bba09ef30d514e8f802339ea23716",
+    "figures/fig05_feedback.svg": "13fffbdd8cf03d418912fba5fd5f21dc67c65d14c4d765f5f996c59b5dc4f9f3",
+    "figures/fig06_stalls.csv": "6ff7806f399881f4588173dcb21ccea829a4de260111dddf00ffbcfd39379df1",
+    "figures/fig06_stalls.png": "ce9b83dbfbd41cd5dcdc000b960f2867f2f8c002e46db709d90cde1907b500c9",
+    "figures/fig06_stalls.svg": "ac3730562440bf0ccc78b80b72208ca5e1151e02d8fdbd6ba5312ca315fe54b9",
+    "figures/fig07_reuse.csv": "b0f2544554b6fa537449966d28ef7412412dc60e032102cf8e2f600f1bfbb2db",
+    "figures/fig07_reuse.png": "2e9ee52937c8044ada42fb6f01fd40fb57ddfaef37f51f1c70ec16754b953759",
+    "figures/fig07_reuse.svg": "cc0a5eda959f2faa12294a84820be35c7548429b1ebac0fde1125d96e55c5e41",
+    "figures/fig08_lanes.csv": "a1bc791c0f425a427f8a06fec99548160ef6dd7fd206dc026e278e26a41395c9",
+    "figures/fig08_lanes.png": "c98f1aa333705794f17c3ebbf7e48506f8e5ff0465e5dc8e73f37ceef5ac70d3",
+    "figures/fig08_lanes.svg": "31a1dd90c503193dfa57bc34729dd9825de0e287701061d0efc14a3a59e4368d",
+    "figures/fig09_resources.csv": "6ff7806f399881f4588173dcb21ccea829a4de260111dddf00ffbcfd39379df1",
+    "figures/fig09_resources.png": "100e290a155c83d63a716882e697194b7570d3f77bd051b7b9d931f76eabebeb",
+    "figures/fig09_resources.svg": "5abed50d4bd44465e6a6e01b7627e6f107f9d2c96f59aaaaa802a72a04a65d29",
+    "figures/fig10_cost.csv": "d98e22527a6c86e01012dc67df64d1f08820c6d26634b8716d7801241574f501",
+    "figures/fig10_cost.png": "dbc876b4ed474be08599b0c5e0b1aa29931a530a3d0876af1b2c97abae93f240",
+    "figures/fig10_cost.svg": "9ce39e064e9df710f5e105b2347cedbf6cdec626b098172b00755bafb8eeb80c",
+    "figures/fig11_F1.csv": "c8125370aebafb0192b2541e9337fa3d64e6a001afc3792373401f31f8467576",
+    "figures/fig11_F1.png": "156c0067855597c7760469902b0559bcfa06f14a85bb1beeafe25597ac244438",
+    "figures/fig11_F1.svg": "8203242f5d077578e500456e2a1230564b653c2992af081d0e66e9cf87902789",
+    "figures/fig11_S4.csv": "05d2aa165b61749683d549c32f319e56cd676fa0fe40f5ba9e90ba8905bfa14e",
+    "figures/fig11_S4.png": "84367ccfd5237c05fe98f1bc7044b180449ba9befe3bd7d027022dd7b7f544db",
+    "figures/fig11_S4.svg": "8a8b769b00777af938ecd21b94f014aeb6151994e66d5ac24c0c596b7069c769",
+    "figures/fig11_T4.csv": "ffbc4d064306281b8dfd44c676f0c050dcc4f767f7249fcdc4bc8ac74f78b45d",
+    "figures/fig11_T4.png": "8fd8dd709e1452da13c240b7e7cb138e1186435ed102043e4fe9415bda8a7d0c",
+    "figures/fig11_T4.svg": "5f1bc24d7c29b51b0d2750f5d835f836c0c4bda686d182b7a495af3c0a72e259",
+    "figures/fig12_selection.csv": "fc1803885e36bb8f58ece2da8cf13cceeddde19c959d1a725a33f1a5f530bb7e",
+    "figures/fig12_selection.png": "147d8d497023d2088f916e44379dfadbec1bc168f4677fd136e3f8a41c3299b0",
+    "figures/fig12_selection.svg": "9b9c66facf1735fb3b04286f02d012fa4f5a4380b5a8c87b9fc2267957be4145",
+    "frozen_audit.json": "f91f00cfd81cd12786f76736ca1de15d92ab12d33c32ab610822f93754f106d7",
+    "raw/accumulator_sensitivity.csv": "d783e46afee7b888c57712c93f7614a82c86a84a3fd29777d7d1fb6f6b77d6af",
+    "raw/activity_sensitivity.csv": "c322440d4118065a8316582c1370aa34605db041a36fd5e669bdf507e69837cf",
+    "raw/architecture_selection.csv": "fc0e8e270bf8d992b91786895b66ffaa874c87dfb6bac81572a0c3baf460e7e8",
+    "raw/area_sensitivity.csv": "384f0a0031ea8678aa12557d593af147695a9ce77b759438b559e6c529e06b07",
+    "raw/bandwidth_sensitivity.csv": "bf1e343a7154e825fa6d4597a5f0875d6356457954a46db8f6b8d6098e6d0612",
+    "raw/buffer_sensitivity.csv": "05d27affc6225cd928d7c54f3ed2f7d0851aedfbf90ebe4503637bdbcff14bba",
+    "raw/calibration.csv": "4da08df10ecf317b88d750296c2031b998e097ebd10970c3e3b883a2aaf4ec08",
+    "raw/candidate_check.csv": "b3ab67a1eebed991db84375a29e4d3b7089c1416afc09aedb71ca45f756f761c",
+    "raw/design_space.csv": "1fcdc4948be1f8c13ceb28a62b5849ba2200ea1c4f7b5bd097de548e1f7de967",
+    "raw/functional_regression.csv": "ad4d49568ba5111f2725ac97a71710419e51d26fb530c4e3c3c32a6dd9eff084",
+    "raw/hardware_resource_count.csv": "95659eb279a7c7a00d11591035f4aab4fb9af589219a790993cff222b0814148",
+    "raw/iso_area.csv": "3fb0c4bbb90bd4b17c6b9465a3f7c69be591440a97061c707995ef438c636607",
+    "raw/kv_read_traffic.csv": "ec904a9704160605fa60f8e48342987fdc4b5c2cde0718f9d5d06cb21f771b72",
+    "raw/layer_aggregate.csv": "6813905b5adf51290acad4986ce1f5f7d045a10f62b9c4740f0de4ef5115a5c2",
+    "raw/mac_lane_sensitivity.csv": "b2dbfff07ed16cc514db468259780c398a985202a5aa609509309cefcc9ade7b",
+    "raw/pipeline_sensitivity.csv": "f9f04f2b10e9168e458a52084f361428c6107692cce7b7fb94d10c18f7c87e33",
+    "raw/pu_performance.csv": "5c4ab7c3b6b3e6d85a484df52e32aa9b74a48839e846ea6b53b3ee3c04d136a7",
+    "raw/pu_utilization.csv": "ff439b94d348b46b461f10cb232fc14252a125f3f88faff3190208cbe3542552",
+    "raw/reuse_degree_sensitivity.csv": "46bd6270afe984d4a3e0136f4f1c07f8777c21706fd272f1577338c81c130582",
+    "raw/selection_grid.csv": "b85ac30a29ed6819ce05e42ab7323d7f0e5dd178ce7527bb21216b48557ecacb",
+    "raw/sequence_length_sensitivity.csv": "02c0cae6c75cc68060f11e8c91465f8358016e9fb1f4ab6edb8b9206b18a84c3",
+    "raw/stall_breakdown.csv": "8a8171e3f2211a009349e07266ecb6da868540497d5269af14b037edbf108cd9",
+    "traces/F1.csv": "e2d8fce6b5d290045ed4391799930f81e24f31717514e5b8de71e207e773cedd",
+    "traces/S4.csv": "3952d3ae62cb2ca3954469480fe87ad49b5243a2f64c36fba67d58058302dbeb",
+    "traces/T4.csv": "abeab0e5153bc709e9305e3519fe4e5bf2892f54b69fb211ceb419dfbb9e1791",
+    "unittest.txt": "cc372bcb6b805d94737b7cf9a1214060f4fc12ee1cd1321e8d933227bdfd94b5"
+  },
+  "pandas": "2.3.3",
+  "passed": true,
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "previous_manifest": "76c17f72ba395fc943b167e7438a248296e54edbec211bf837072c6cd4571678",
+  "python": "3.10.12",
+  "rows": {
+    "accumulator_sensitivity": 60,
+    "activity_sensitivity": 108,
+    "architecture_selection": 140,
+    "area_sensitivity": 324,
+    "bandwidth_sensitivity": 140,
+    "buffer_sensitivity": 138,
+    "calibration": 9,
+    "candidate_check": 344,
+    "design_space": 48,
+    "functional_regression": 5,
+    "hardware_resource_count": 36,
+    "iso_area": 135,
+    "kv_read_traffic": 49,
+    "layer_aggregate": 105,
+    "mac_lane_sensitivity": 48,
+    "pipeline_sensitivity": 60,
+    "pu_performance": 49,
+    "pu_utilization": 49,
+    "reuse_degree_sensitivity": 36,
+    "selection_grid": 1020,
+    "sequence_length_sensitivity": 81,
+    "stall_breakdown": 49
+  },
+  "seed": 42,
+  "source_digest": "d5a6eb4ad590f9d6da1d26a672654e83ca782e04fdce3446aa7cacf104737c44",
+  "source_sha256": {
+    "att_dram/configs/microarchitecture_validation.yaml": "d59435630bc23ab3c9ce5343f51d43beffa8b194c703b26348dad56f60ca49d8",
+    "att_dram/experiments/run_att_exp_01.py": "7f2e70076f6c823f5ecbb62588fcfaada74385210ae26a4c49720405e5a39f9f",
+    "att_dram/microarchitecture/README.md": "99212824bcd688ee720077927150867d1f59bb669e7cf042ca7ed85806ab445c",
+    "att_dram/microarchitecture/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "att_dram/microarchitecture/calibration.py": "ac2bb1f31e5df77ba7b00487ccac318583984b44e8d453b6ce9f4c78c9962ae0",
+    "att_dram/microarchitecture/campaign.py": "535feb00c802cd8f9a1001aa13e54539d9274302b7a7089fc7f398a0b2a9db07",
+    "att_dram/microarchitecture/model.py": "9735f475a9d76b40a351aaf1ee3bd4b6f2de95a191766d7468d9c08e2c7168a6",
+    "att_dram/microarchitecture/plots.py": "f8cb7a08fc8f6d4f988e3c3a878359f728362eefdeffb54261c6d0b355f16836",
+    "att_dram/microarchitecture/report.py": "b759084b1af7fb012dc70440d41bf249f5dbba8c47f96a7e53c4933d16215e76",
+    "att_dram/microarchitecture/resources.py": "12fc093655802b94964379e51d8b0111313f2889cd4efc68b89a9953cd880ec3",
+    "att_dram/microarchitecture/simulator.py": "84c31eecbebda08a2494e5b42c535531700c87dcbb94385d303159ee43832ffc",
+    "att_dram/microarchitecture/test_simulator.py": "294d0360d1c663cf7aeb812e26ecafabf612275bfb0e725ac347459d72fdc347",
+    "att_dram/microarchitecture/verify.py": "904329f3ef5ab2ae2bea1efb0b06d7755b8eb40db5d4960a85f3db653831234f"
+  },
+  "started_utc": "2026-12-24T06:58:26.228309+00:00",
+  "torch": "2.13.0+cpu",
+  "torch_threads": 1,
+  "unit_tests": 5,
+  "yaml": "5.4.1"
+}

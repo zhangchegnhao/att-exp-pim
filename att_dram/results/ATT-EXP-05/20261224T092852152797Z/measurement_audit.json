@@ -1,0 +1,16 @@
+{
+  "after": "7d286376243f81c6f5d9e3caba99df4fc3be30a14c0e7773bffa6d6191524574",
+  "before": "7d286376243f81c6f5d9e3caba99df4fc3be30a14c0e7773bffa6d6191524574",
+  "changed": [],
+  "files": 7562,
+  "passed": true,
+  "previous": {
+    "ATT-EXP-00": 24,
+    "ATT-EXP-01": 72,
+    "ATT-EXP-02": 215,
+    "ATT-EXP-03": 137,
+    "ATT-EXP-04": 137
+  },
+  "results": 3422,
+  "scope": "Entire project excluding .git/.venv, attention bytecode, 05 sources and 05 results"
+}

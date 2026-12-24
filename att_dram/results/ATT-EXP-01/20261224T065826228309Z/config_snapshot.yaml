@@ -1,0 +1,90 @@
+# Candidate assumptions. No process or clock sign-off.
+previous: ATT-EXP-00/20261224T063616558364Z
+hardware:
+  lanes: 16
+  dim: 128
+  block: 32
+  tile: 16
+  word: 32                # bytes per physical request
+  bw: 8                   # bytes per cycle
+  latency: 8
+  read_ii: 1
+  outstanding: 16
+  prefetch: 8
+  latch: 2
+  frequency_mhz: 500
+  mul: 2
+  add: 2
+  mul_ii: 1
+  tree_ii: 1
+  tap_delay: 1
+  feedback: 3
+  dots: 4                 # independent dot slots per head
+  partials: 1
+  buffers: 2              # score, weight and output pages
+  rf_ports: 1             # striped operand read ports
+  rf_width: 32            # bytes per port
+  rf_load: 32             # bytes per cycle, one ingress port
+  access: 1               # RF, latch forwarding and result memory latency
+  acc_banks: 4            # 1R1W per bank, FP32 scalar
+  result_ports: 1         # independent read and write directions
+  result_width: 8         # bytes per direction per port
+  retire_queue: 2         # pending result vectors
+  ideal_ports: false
+  warm: false
+matrix:
+  baseline_group: 4
+  max_active: 4
+  ratios: [1, 2, 4, 8, 16, 32, 64]
+  total_heads: 64
+  bandwidths: [4, 8, 16, 32]
+  latencies: [1, 4, 8, 16, 32]
+  feedbacks: [1, 2, 3, 4, 5]
+  multipliers: [1, 2, 3, 4]
+  adders: [1, 2, 3, 4, 5]
+  reuse: [1, 2, 4, 8]
+  reuse_group: 8
+  lanes: [8, 16, 32, 64]
+  lengths: [1, 15, 16, 17, 31, 32, 33, 127, 128, 129, 1024, 4096, 16384, 32768, 131072]
+  dimensions: [64, 128, 256, 130]
+  blocks: [16, 32, 64]
+  odd_group: 5
+  timeline_cycles: 112
+  compare_tolerance: 0.02
+  partial_count: 4
+  buffers:
+    baseline: {}
+    compact: {acc_banks: 1, dots: 1, result_width: 4}
+    compact_four_dots: {acc_banks: 1, dots: 4, result_width: 4}
+    ideal: {ideal_ports: true}
+    single_page: {buffers: 1}
+    single_latch: {latch: 1}
+    four_latches: {latch: 4}
+    half_rf: {rf_width: 16}
+    dual_rf: {rf_ports: 2}
+    scalar_out: {result_width: 4}
+    double_out: {result_ports: 2}
+    slow_retire: {result_width: 4, retire_queue: 1}
+    one_acc_bank: {acc_banks: 1}
+    two_acc_banks: {acc_banks: 2}
+    eight_acc_banks: {acc_banks: 8}
+    one_dot: {dots: 1}
+    two_dots: {dots: 2}
+    eight_dots: {dots: 8}
+    short_queue: {prefetch: 1, outstanding: 2}
+    slow_request: {read_ii: 2}
+    slow_mul: {mul_ii: 2}
+    slow_tree: {tree_ii: 2}
+    wide_spatial: {latch: 4, result_width: 16, acc_banks: 4}
+# Dimensionless sweep. Multiplier is one cost unit. No physical area/energy.
+cost:
+  adder: 0.8
+  bit: [0.00002, 0.0002, 0.002]
+  mux_bit: [0.001, 0.01, 0.04]
+  port: 0.12
+  controller_bit: 0.002
+  budgets: [36, 52, 80, 120, 200]
+  energy_kv_byte: [0.1, 1.0, 10.0]
+  energy_local_byte: 0.1
+  energy_add: 0.5
+  energy_broadcast: 0.05

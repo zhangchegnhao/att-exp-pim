@@ -1,0 +1,67 @@
+[
+  {
+    "batch": "ATT-EXP-00/20261224T063616558364Z",
+    "canonical": true,
+    "manifest": "76c17f72ba395fc943b167e7438a248296e54edbec211bf837072c6cd4571678",
+    "previous_audit": true,
+    "source_differences": [],
+    "verified_outputs": 23
+  },
+  {
+    "batch": "ATT-EXP-01/20261224T065826228309Z",
+    "canonical": true,
+    "manifest": "4b3f72b7b89c0de1dc61c4030f631697f682c85412640fb4b9c870ead3baa8e9",
+    "previous_audit": true,
+    "source_differences": [],
+    "verified_outputs": 71
+  },
+  {
+    "batch": "ATT-EXP-02/20261224T072748335503Z",
+    "canonical": false,
+    "manifest": "a2d8b51caa0b17d3403d653f7abbd91b79154a459bf6cb02f46cffc99a811462",
+    "previous_audit": true,
+    "source_differences": [
+      "att_dram/memory/append.py",
+      "att_dram/memory/campaign.py",
+      "att_dram/memory/joint.py",
+      "att_dram/memory/plots.py",
+      "att_dram/memory/report.py",
+      "att_dram/memory/test_memory.py",
+      "att_dram/memory/timing.py",
+      "att_dram/memory/verify.py"
+    ],
+    "verified_outputs": 106
+  },
+  {
+    "batch": "ATT-EXP-02/20261224T073313644437Z",
+    "canonical": true,
+    "manifest": "aaa02f92950c460bbb8b846976c3d6a73a046fcb8901d374bcf3f2543cb04243",
+    "previous_audit": true,
+    "source_differences": [],
+    "verified_outputs": 107
+  },
+  {
+    "batch": "ATT-EXP-03/20261224T080736407740Z",
+    "canonical": true,
+    "manifest": "5df1fac0efa0d2da35d7069bdfcfa1241ed37e05b62c0c0d22abad94cb6a4553",
+    "previous_audit": true,
+    "source_differences": [],
+    "verified_outputs": 119
+  },
+  {
+    "batch": "ATT-EXP-04/20261224T084812283219Z",
+    "canonical": true,
+    "manifest": "9681e7f22a7f278c5b0d4a4f00d7372c24cf9d3c7cfc0e970f5f27f6d010bc93",
+    "previous_audit": true,
+    "source_differences": [],
+    "verified_outputs": 136
+  },
+  {
+    "batch": "ATT-EXP-05/20261224T092852152797Z",
+    "canonical": true,
+    "manifest": "64b59dfc7044ef944f171463419aacb6e9732e673f5e196d726fcc900bc65813",
+    "previous_audit": true,
+    "source_differences": [],
+    "verified_outputs": 204
+  }
+]

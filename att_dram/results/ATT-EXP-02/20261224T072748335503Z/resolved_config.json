@@ -1,0 +1,270 @@
+{
+  "matrix": {
+    "align_dim": 130,
+    "align_length": 65,
+    "alignments": [
+      "packed",
+      "word",
+      "row",
+      "cross"
+    ],
+    "amortization_groups": [
+      1,
+      4,
+      8
+    ],
+    "append_checks": [
+      1,
+      15,
+      16,
+      17,
+      31,
+      32,
+      33,
+      63,
+      64,
+      65
+    ],
+    "blocks": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "budgets": [
+      2048,
+      4096,
+      8192
+    ],
+    "bursts": [
+      16,
+      32,
+      64
+    ],
+    "decode": [
+      1,
+      4,
+      16
+    ],
+    "feature_tiles": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "group": 4,
+    "groups": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "initial": [
+      0,
+      31,
+      128,
+      1024
+    ],
+    "lanes": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "layouts": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "lengths": [
+      1,
+      15,
+      16,
+      17,
+      31,
+      32,
+      33,
+      127,
+      128,
+      129,
+      1024,
+      4096,
+      16384,
+      32768,
+      131072
+    ],
+    "links": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "map_decode": 2,
+    "map_groups": [
+      1,
+      4,
+      8
+    ],
+    "map_lengths": [
+      17,
+      128
+    ],
+    "micro_requests": 256,
+    "micro_stream": 4096,
+    "modes": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "mux_weight": 0.001,
+    "port_weight": 0.05,
+    "reuse": 4,
+    "rows": [
+      512,
+      1024,
+      2048
+    ],
+    "seed": 42,
+    "slots": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "storage_weights": [
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "stream_steps": 17,
+    "stream_tile": 16,
+    "streams": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "tiles": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "token_tiles": [
+      8,
+      16,
+      32
+    ],
+    "tolerance": 0.02,
+    "words": [
+      16,
+      32,
+      64
+    ],
+    "workers": 10
+  },
+  "memory": {
+    "alignment": "packed",
+    "allocation": 256,
+    "arbitration": "row",
+    "bank_size": 16777216,
+    "banks": 4,
+    "baseline_budget": 4096,
+    "burst": 32,
+    "gather": 1024,
+    "link": 16,
+    "local_latency": 1,
+    "local_width": 32,
+    "nBL": 2,
+    "nCCDL": 4,
+    "nCCDS": 2,
+    "nCL": 19,
+    "nCWL": 6,
+    "nFAW": 39,
+    "nRAS": 45,
+    "nRC": 63,
+    "nRCDRD": 19,
+    "nRCDWR": 19,
+    "nREFI": 5070,
+    "nRFC": 456,
+    "nRP": 19,
+    "nRRDL": 4,
+    "nRRDS": 2,
+    "nRTPL": 8,
+    "nWR": 21,
+    "nWTRL": 11,
+    "nWTRS": 8,
+    "org": [
+      16,
+      2,
+      2,
+      4,
+      4,
+      16384,
+      32,
+      8,
+      32
+    ],
+    "outstanding": 16,
+    "page": "open",
+    "pu_ps": 2000,
+    "queue": 16,
+    "refresh": true,
+    "reserve": 256,
+    "row": 1024,
+    "setup": 1,
+    "shared_delay": 2,
+    "stream_partition": 32,
+    "tCK_ps": 769,
+    "table_entry": 8,
+    "tag_bytes": 24,
+    "transpose": 8192,
+    "vtb_width": 32
+  },
+  "previous": [
+    "ATT-EXP-00/20261224T063616558364Z",
+    "ATT-EXP-01/20261224T065826228309Z"
+  ],
+  "pu": {
+    "acc_banks": 4,
+    "access": 1,
+    "add": 2,
+    "block": 32,
+    "buffers": 2,
+    "bw": 8,
+    "dim": 128,
+    "dots": 4,
+    "feedback": 3,
+    "frequency_mhz": 500,
+    "ideal_ports": false,
+    "lanes": 16,
+    "latch": 2,
+    "latency": 8,
+    "mul": 2,
+    "mul_ii": 1,
+    "outstanding": 16,
+    "partials": 1,
+    "prefetch": 8,
+    "read_ii": 1,
+    "result_ports": 1,
+    "result_width": 8,
+    "retire_queue": 2,
+    "rf_load": 32,
+    "rf_ports": 1,
+    "rf_width": 32,
+    "tap_delay": 1,
+    "tile": 16,
+    "tree_ii": 1,
+    "warm": false,
+    "word": 32
+  }
+}

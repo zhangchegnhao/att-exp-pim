@@ -1,0 +1,12 @@
+test_boundary_ports_and_reads (att_dram.memory.test_memory.MemoryChecks) ... ok
+test_causal_flush_and_conflicts (att_dram.memory.test_memory.MemoryChecks) ... ok
+test_inverse_and_hierarchy (att_dram.memory.test_memory.MemoryChecks) ... ok
+test_real_spill_and_reload (att_dram.memory.test_memory.MemoryChecks) ... ok
+test_refresh_and_queue (att_dram.memory.test_memory.MemoryChecks) ... ok
+test_shared_physical_bytes (att_dram.memory.test_memory.MemoryChecks) ... ok
+test_writeback_interval (att_dram.memory.test_memory.MemoryChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.796s
+
+OK

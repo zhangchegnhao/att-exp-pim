@@ -1,0 +1,200 @@
+{
+  "hardware": {
+    "bank_B": 16,
+    "banks": 16,
+    "capacity": 16777216,
+    "control_Bpc": 16,
+    "controller_budget_B": 131072,
+    "design": "R0",
+    "dual_layout": false,
+    "dual_reduction": false,
+    "extent_B": 16,
+    "fifo": 4,
+    "gather": 4096,
+    "group_B": 32,
+    "host_entry_B": 64,
+    "layout": "D",
+    "link": 16,
+    "max_heads": 8,
+    "migration_B": 1024,
+    "pch": 256,
+    "pcontexts": 4,
+    "remote": 2,
+    "schedule_B": 16,
+    "slots": 1,
+    "stream_limit": 1,
+    "supply": "S0",
+    "uneven": []
+  },
+  "id": "e54607d92e76de3ec5a2",
+  "plan": {
+    "design": "R0",
+    "extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        6,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        7,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        9,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        10,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        11,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        13,
+        0
+      ],
+      [
+        0,
+        3,
+        2,
+        14,
+        0
+      ],
+      [
+        0,
+        3,
+        3,
+        15,
+        0
+      ]
+    ],
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "layout": "D",
+    "mode": 8,
+    "overhead_ns": 0,
+    "schedule": "fifo",
+    "shard": "cyclic"
+  },
+  "workload": {
+    "G": 8,
+    "arrivals": [],
+    "attention": "GQA",
+    "batch": 1,
+    "block": 32,
+    "dim": 128,
+    "hkv": 4,
+    "hq": 32,
+    "inputs": "fp16",
+    "layer": 0,
+    "layout": "D",
+    "length": 128,
+    "lengths": [],
+    "logical_kv": 262144,
+    "request": 0,
+    "residency": "prefilled",
+    "scope": "layer",
+    "step": 0,
+    "useful_macs": 1048576,
+    "weight": "fp16"
+  }
+}

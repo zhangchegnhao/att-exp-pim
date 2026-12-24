@@ -1,0 +1,6 @@
+layout,run,length,cycles,vtb_bytes,gather_bytes,metadata,latch_bytes,partial_capacity,system_context,score_bytes,weight_bytes,running_reserved,block_scalar,mapping_bytes,valid_bytes,local_ports,transpose_mux_bits,controller_bits,address_kind
+A,90,32,2993,0,1024,0,64,2048,8800,1024,512,2080,64,16,4,2,256,85,token_stride
+B,130,32,3701,0,0,0,64,0,8800,1024,512,2080,64,16,4,0,0,85,column_stride
+C,176,32,2884,8192,0,24,64,0,8800,1024,512,2080,64,16,4,2,256,85,tile_stride
+D,222,32,2821,4096,0,24,64,2048,8800,1024,512,2080,64,24,4,2,256,85,tile_stride
+E,268,32,2790,0,8192,0,64,2048,8800,1024,512,2080,64,16,4,2,256,85,token_stride

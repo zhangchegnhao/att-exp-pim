@@ -1,0 +1,12 @@
+item,choice,support,source,status
+PU lanes,16 FP16 per Bank,01 replay + supply sweep,mac_lane_sensitivity.csv,ready_for_review
+Temporal modes,T1 / T2 / T4 / T8,"G ≥ 8 gains, T4 costs less",t4_t8_comparison.csv,ready_for_review
+KV layout,"D, one 4 KiB VTB",E wins in hot streams,kv_layout_comparison.csv,ready_for_review
+Block context,One per Bank,P3 gains vary by shape,architecture_ablation.csv,ready_for_review
+Local merge,"2 FP32 FMA, shared issue",Limits block state traffic,reduction_comparison.csv,ready_for_review
+Softmax,"2 EXP, Q4, MAX/SUM 4, 128 bit","Early shared gamma, small deltas",softmax_srnu_sensitivity.csv,ready_for_review
+Reduction,Streaming R0,R3 helps high fan-in,reduction_comparison.csv,ready_for_review
+SRNU,"4 FMA, 4 slots, FIFO 4, 256 bit",Reciprocal + 4 multipliers,softmax_srnu_sensitivity.csv,ready_for_review
+Placement,Extended-M6 + M3 fallback,Independent 96 / 384 training,mapping_generalization.csv,ready_for_review
+Capacity,"16 MiB / Bank, 256 MiB / PCH","Simulation B only, no die claim",dram_capacity_model.csv,ready_for_review
+Resources,"474,016 B logical, 500 MHz","D proxies, no physical sign-off",hardware_resource_ledger.csv,ready_for_review

@@ -1,0 +1,17 @@
+inherit: ATT-EXP-05/20261224T092852152797Z
+seed: 606
+workers: 15
+query_Bpc: 16
+main_lengths: [128,512,1024,4096,16384]
+more_lengths: [256,8192,32768,65536,131072]
+shapes: [32,16,8,4,2,1]
+train: [96,384]
+decode: [[128,1],[128,16],[128,64],[128,256],[1024,16],[1024,128],[4096,1],[4096,64],[16384,1]]
+batches: [1,2,4,8,16,32]
+schedules: [fifo,rr,interleaved,balanced,deployment]
+policies: [B0,B1,B2,B3,B4,P0,P1,P2,P3,Barrier,T4mode,T1mode]
+area_weights: [0.00001,0.0001,0.001]
+capacity_costs: [0,0.05,0.10,0.20,0.30]
+array_fraction: 0.7
+capacity_granularity_rows: 256
+energy_weights: [0.25,1,4]

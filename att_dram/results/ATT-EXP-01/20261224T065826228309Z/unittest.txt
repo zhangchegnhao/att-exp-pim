@@ -1,0 +1,10 @@
+test_empty_and_limits (att_dram.microarchitecture.test_simulator.Constraints) ... ok
+test_mask_tail_numeric (att_dram.microarchitecture.test_simulator.Constraints) ... ok
+test_ports_and_backpressure (att_dram.microarchitecture.test_simulator.Constraints) ... ok
+test_raw_and_partial (att_dram.microarchitecture.test_simulator.Constraints) ... ok
+test_waveform_limits (att_dram.microarchitecture.test_simulator.Constraints) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.965s
+
+OK

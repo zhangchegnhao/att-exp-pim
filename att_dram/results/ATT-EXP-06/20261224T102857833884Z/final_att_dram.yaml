@@ -1,0 +1,354 @@
+experiment: ATT-EXP-06
+evidence: ready_for_review, simulation only, D proxies
+pu:
+  acc_banks: 4
+  access: 1
+  add: 2
+  block: 32
+  buffers: 2
+  bw: 32
+  dim: 128
+  dots: 4
+  feedback: 3
+  frequency_mhz: 500
+  ideal_ports: false
+  lanes: 16
+  latch: 2
+  latency: 8
+  mul: 2
+  mul_ii: 1
+  outstanding: 16
+  partials: 1
+  prefetch: 8
+  read_ii: 1
+  result_ports: 1
+  result_width: 8
+  retire_queue: 2
+  rf_load: 32
+  rf_ports: 1
+  rf_width: 32
+  tap_delay: 1
+  tile: 16
+  tree_ii: 1
+  warm: false
+  word: 32
+memory:
+  alignment: packed
+  allocation: 256
+  arbitration: row
+  bank_size: 16777216
+  banks: 16
+  baseline_budget: 4096
+  burst: 32
+  gather: 4096
+  link: 16
+  local_latency: 1
+  local_width: 32
+  nBL: 2
+  nCCDL: 4
+  nCCDS: 2
+  nCL: 19
+  nCWL: 6
+  nFAW: 39
+  nRAS: 45
+  nRC: 63
+  nRCDRD: 19
+  nRCDWR: 19
+  nREFI: 5070
+  nRFC: 456
+  nRP: 19
+  nRRDL: 4
+  nRRDS: 2
+  nRTPL: 8
+  nWR: 21
+  nWTRL: 11
+  nWTRS: 8
+  org:
+  - 16
+  - 2
+  - 2
+  - 4
+  - 4
+  - 16384
+  - 32
+  - 8
+  - 32
+  outstanding: 16
+  page: open
+  pu_ps: 2000
+  queue: 16
+  refresh: true
+  reserve: 256
+  row: 1024
+  setup: 1
+  shared_delay: 2
+  stream_partition: 32
+  tCK_ps: 769
+  table_entry: 8
+  tag_bytes: 24
+  transpose: 8192
+  vtb_width: 32
+bank_acg:
+  active: 8
+  arbitration: rr
+  arch: A
+  arrival: head
+  block: 32
+  budget: 0
+  bus: 128
+  chunk: 8
+  compare: 2
+  context_width: 16
+  contexts: 1
+  convert: 4
+  convert_latency: 1
+  decode: 0
+  disable_bg: false
+  duplex: false
+  exp: 2
+  exp_ii: 1
+  exp_latency: 4
+  fetch: demand
+  fma: 2
+  fma_latency: 4
+  gamma: early
+  gamma_bytes: 4
+  gather: 4096
+  gather_ports: 2
+  group: 8
+  ideal: false
+  init: 1
+  io_pages: 2
+  layout: D
+  length: 1024
+  link: 16
+  loads: []
+  output_ports: 2
+  pages: 2
+  port_latency: 1
+  quantum: 8
+  queue: 4
+  reduction: 4
+  reduction_latency: 2
+  schedule: ready
+  scope: pch
+  slots: 1
+  state_width: 32
+  streams: 1
+  sub: 4
+  sub_latency: 1
+  sync: false
+  tag_bytes: 32
+  ack: 1
+  aging: 96
+  arb: rr
+  arrivals: []
+  baseline: false
+  bg_lanes: 2
+  convert_width: 4
+  design: R0
+  div_ii: 4
+  div_latency: 12
+  fifo: 4
+  fp16_out: false
+  gamma_mode: bg
+  gamma_slots: 4
+  gap: 0
+  header: 8
+  hop: 1
+  ideal_gamma: false
+  kv: 0
+  kv_groups: 1
+  layer: 0
+  level: 3
+  mul_latency: 3
+  network: shared
+  norm: multiply
+  norm_lanes: 4
+  out_slots: 2
+  output_bus: 128
+  participants: 4
+  pattern: interleaved
+  pch: 256
+  pcontexts: 4
+  priority: pressure
+  rec_ii: 4
+  reciprocal: 8
+  remote: 2
+  reuse_page: false
+  root: fixed
+  send: 2
+  spread: 0
+  srnu: 4
+  start_rule: eager
+  tag: 32
+  tree: binary
+  turnaround: 1
+workload_overrides:
+- active = plan.mode
+- group = Hq / Hkv
+- participants = nonempty banks per KV group
+- length, streams, layer and KV groups from workload
+- legacy ACG defaults are not physical placement
+multistream_variant:
+  stream_limit: 32
+  mandatory: reserve running states and tags for all admitted streams
+mapping_tables:
+  host: policy.entries
+  controller_bytes: 131072
+  control_Bpc: 16
+precision:
+  query: fp16
+  kv: fp16
+  weight: fp16
+  state: fp32
+  output: fp32
+alternative_designs:
+- E for repeated VTB contention
+- R3 for large shard count and constrained PCH
+- T4 for limited bank storage
+hardware:
+  bank_B: 16
+  banks: 16
+  capacity: 16777216
+  control_Bpc: 16
+  controller_budget_B: 131072
+  design: R0
+  dual_layout: false
+  dual_reduction: false
+  extent_B: 16
+  fifo: 4
+  gather: 4096
+  group_B: 32
+  host_entry_B: 64
+  layout: D
+  link: 16
+  max_heads: 8
+  migration_B: 1024
+  pch: 256
+  pcontexts: 4
+  remote: 2
+  schedule_B: 16
+  slots: 1
+  stream_limit: 1
+  supply: S0
+  uneven: []
+  selector: M6
+  arch: A
+  central: false
+  barrier: false
+  query_Bpc: 16
+  srnu: 4
+  exp: 2
+  queue: 4
+  norm: multiply
+  gamma: early
+  fma: 2
+  bus: 128
+policy:
+  default: Extended-M6
+  entries:
+    8-384-1:
+      n: 8
+      bg: 4
+    8-384-16:
+      n: 2
+      bg: 2
+    8-384-2:
+      n: 4
+      bg: 1
+    8-384-32:
+      n: 4
+      bg: 1
+    8-384-4:
+      n: 2
+      bg: 1
+    8-384-8:
+      n: 1
+      bg: 1
+    8-96-1:
+      n: 4
+      bg: 4
+    8-96-16:
+      n: 4
+      bg: 4
+    8-96-2:
+      n: 4
+      bg: 4
+    8-96-32:
+      n: 2
+      bg: 2
+    8-96-4:
+      n: 2
+      bg: 2
+    8-96-8:
+      n: 4
+      bg: 1
+  scope: Hq32 d128 B1 D R0 S0 16 B/cycle 16 banks T8
+  training:
+  - 96
+  - 384
+  cutoff_inclusive: 256
+  fallback: M3 capacity checked then bounded 05 fallback
+  host_table_B: 768
+  entrypoint: att_dram.integrated.final.InitializeAttDRAM
+  residency: pin placement and temporal mode, append descriptors only
+  guard: multi-stream R0 with G>mode gates each head until all bank states ready
+  scheduling: 05 deployment order within admitted waves, one stream by default
+support:
+  validation: raw/functional_regression.csv
+  admission: raw/multistream_throughput.csv
+  mapping: raw/selected_replay.csv
+  review: raw/architecture_selection.csv
+assumptions:
+- 500 MHz event clock
+- one rank, one PCH
+- FP16 input/weights and FP32 state/output
+- resident table and KV
+- no physical timing, area, energy, die topology or end-to-end TPOT
+capacity:
+  model: B
+  simulated_B_per_bank: 16777216
+  simulated_B_per_PCH: 268435456
+  die: null
+resources:
+  bank_B: 18830
+  hw_storage_B: 474016
+  bank_total_B: 19870
+  bg_B: 736
+  running: 4160
+  query_rf: 4096
+  scores: 1024
+  weight_rf: 512
+  outputs: 4096
+  scalars: 64
+  accum: 128
+  tags: 256
+  dots: 32
+  vtb: 4096
+  gather_sram: 0
+  tx: 16640
+  fifo_B: 2080
+  pcontext_B: 2080
+  fp32_bank_fma: 32
+  bg_fma: 0
+  fp16_lanes: 256
+  ports: 668
+  network_bits: 11776
+  reserved: 0
+  return_ports: 1
+  area_proxy: 83.6764
+  area_PU: 16.0
+  area_Merge: 2.4896000000000003
+  area_RF: 31.743999999999996
+  area_Controller: 15.996800000000002
+  area_KV_buffer: 7.872
+  area_Softmax: 2.6944
+  area_SRNU: 0.47
+  area_State: 4.0544
+  area_Interconnect: 2.3551999999999995
+provenance:
+  inherited: ATT-EXP-05/20261224T092852152797Z
+  calibration: calibration/static.json
+  sensitivity: hardware/parameters.json
+  study: config_snapshot.yaml

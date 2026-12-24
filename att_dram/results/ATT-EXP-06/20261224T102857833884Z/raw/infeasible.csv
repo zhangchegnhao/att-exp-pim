@@ -1,0 +1,54 @@
+axis,method,tag,hq,hkv,length,batch,capacity,budget,reason,id
+base_limit,B0,,32,32,16384,1,16777216,131072,descriptor budget,bc9349b4063704b25e52
+base_limit,B1,,32,32,16384,1,16777216,131072,descriptor budget,99f9992e32b16f7d28f6
+base_limit,B2,,32,32,16384,1,16777216,131072,descriptor budget,569412073a4f32a75fde
+base_limit,B3,,32,32,16384,1,16777216,131072,descriptor budget,0be9d3a41223a46b05e0
+base_limit,B4,,32,32,16384,1,16777216,131072,no feasible mapping,ccec08dc358d8e1c54ea
+base_limit,P0,,32,32,16384,1,16777216,131072,no feasible mapping,14eabd7dce4885d1ba59
+base_limit,P1,,32,32,16384,1,16777216,131072,no feasible mapping,002547cf22e9240324b7
+base_limit,P2,,32,32,16384,1,16777216,131072,no feasible mapping,28ce1a017bf22be0f099
+base_limit,P3,,32,32,16384,1,16777216,131072,no feasible mapping,78e0d624a048b7918157
+base_limit,Barrier,,32,32,16384,1,16777216,131072,no feasible mapping,e8c1094018d1101e701d
+base_limit,T4mode,,32,32,16384,1,16777216,131072,no feasible mapping,ddd4da7462bb56c5e6bd
+base_limit,T1mode,,32,32,16384,1,16777216,131072,no feasible mapping,e56eb0aa831dd4c4326b
+base_limit,B0,,32,16,16384,1,16777216,131072,descriptor budget,0d02bf107effe2f21bd0
+base_limit,B1,,32,16,16384,1,16777216,131072,descriptor budget,efef9ba3b34c50f6bb18
+base_limit,B2,,32,16,16384,1,16777216,131072,descriptor budget,e9fd02367e6a23c4097e
+base_limit,B3,,32,16,16384,1,16777216,131072,descriptor budget,6cc120bfa50227d99a82
+base_limit,B4,,32,16,16384,1,16777216,131072,no feasible mapping,3a31ce3c6cd753268949
+base_limit,P0,,32,16,16384,1,16777216,131072,no feasible mapping,8b2fe60d8b56db120710
+base_limit,P1,,32,16,16384,1,16777216,131072,no feasible mapping,960be3a463fa2ffcc5fd
+base_limit,P2,,32,16,16384,1,16777216,131072,no feasible mapping,e464485cf5dcae5a228a
+base_limit,P3,,32,16,16384,1,16777216,131072,no feasible mapping,1a8fc7e4ab61fbe34045
+base_limit,Barrier,,32,16,16384,1,16777216,131072,no feasible mapping,895219d170b4cdec0987
+base_limit,T4mode,,32,16,16384,1,16777216,131072,no feasible mapping,a10752f143b10a71a995
+base_limit,T1mode,,32,16,16384,1,16777216,131072,no feasible mapping,338fe2a811c295aab808
+length,P0,,32,32,8192,1,16777216,131072,no feasible mapping,0df49fef6380cfef6f80
+length,B3,,32,32,8192,1,16777216,131072,descriptor budget,f4f47ab00e935d2c6ff4
+length,P0,,32,32,32768,1,16777216,131072,no feasible mapping,7642c819e7d745565419
+length,B3,,32,32,32768,1,16777216,131072,allocation failed,8ded736ee0e000b31cd6
+length,P0,,32,16,32768,1,16777216,131072,no feasible mapping,ba9541cfbaa6ceb4831f
+length,B3,,32,16,32768,1,16777216,131072,descriptor budget,32f006bacfbd5c6491c9
+length,P0,,32,8,32768,1,16777216,131072,no feasible mapping,411c4afc523a65b18398
+length,B3,,32,8,32768,1,16777216,131072,descriptor budget,7b0cbf60e865bd172dcc
+length,P0,,32,32,65536,1,16777216,131072,no feasible mapping,663fdc75ac11c18773bd
+length,B3,,32,32,65536,1,16777216,131072,allocation failed,0f790200e6aac7d41e0a
+length,P0,,32,16,65536,1,16777216,131072,no feasible mapping,db316137904f1db9bfd3
+length,B3,,32,16,65536,1,16777216,131072,allocation failed,9d3d62ffb1bd15726598
+length,P0,,32,8,65536,1,16777216,131072,no feasible mapping,217d16d05994262b30a3
+length,B3,,32,8,65536,1,16777216,131072,descriptor budget,5518f05613825e45555b
+length,P0,,32,4,65536,1,16777216,131072,no feasible mapping,b9912d223ad37b967656
+length,B3,,32,4,65536,1,16777216,131072,descriptor budget,2a4c42951ce569d9fd6d
+length,P0,,32,32,131072,1,16777216,131072,no feasible mapping,3ddcc5ecc0145d2210dd
+length,B3,,32,32,131072,1,16777216,131072,allocation failed,1d6ebbc6271a44910313
+length,P0,,32,16,131072,1,16777216,131072,no feasible mapping,a1b01ea93d26459aac39
+length,B3,,32,16,131072,1,16777216,131072,allocation failed,a75f04ebd1f4a690138b
+length,P0,,32,8,131072,1,16777216,131072,no feasible mapping,45d4e149495007785542
+length,B3,,32,8,131072,1,16777216,131072,allocation failed,3a9b47f8af8ce405c254
+length,P0,,32,4,131072,1,16777216,131072,no feasible mapping,ebabfc9813ae88eb63bb
+length,B3,,32,4,131072,1,16777216,131072,descriptor budget,c04912018439e57e6ca8
+length,P0,,32,2,131072,1,16777216,131072,no feasible mapping,37353471837b50fd9d71
+length,B3,,32,2,131072,1,16777216,131072,descriptor budget,ac37b9850c8ceb186742
+mapping,RawM6,d128_b1_c32768,32,4,256,1,32768,131072,allocation failed,809efd39011e964026b0
+mapping,Extended,d128_b1_c32768,32,4,256,1,32768,131072,allocation failed,479a28849694ddd6abe1
+mapping,Tuned,d128_b1_c32768,32,4,256,1,32768,131072,allocation failed,f7c102d2239e6ee59f29

@@ -1,0 +1,6 @@
+id,kind,action,layout,banks,batch,slots,gather,steps,total,drain,migration,moved,attention,append,write_bytes,read_bytes,spill_bytes,reload_bytes,bypass,commands,observed_delta,break_even_estimate
+100bd9c63343e110ff0e,migration,static,D,1,1,1,4096,4,88283,519,0,0,87210,554,9216,396288,0,0,3072,13576,0,
+63a3d74ff0a35993bdd0,migration,schedule,D,1,1,1,4096,4,74629,432,0,0,73473,724,9216,198144,0,0,1536,6981,-13654,
+f3a25e3192522baa68b4,migration,new,D,1,1,1,4096,4,82449,402,0,0,81491,556,9216,396288,0,0,3072,13569,-5834,
+3e27d0bea40cafc8837d,migration,partial,D,1,1,1,4096,4,61759,402,3194,16384,57609,554,25600,412672,0,0,3072,14663,-26524,1
+0d1d12ce77edadd2c146,migration,full,D,1,1,1,4096,4,50683,401,6596,32768,43130,556,41984,429056,0,0,3072,15747,-37600,1

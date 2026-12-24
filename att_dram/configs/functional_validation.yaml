@@ -1,0 +1,50 @@
+hardware:
+  heads: 32
+  kv_heads: 8
+  dim: 128
+  lanes: 16
+  input: fp16
+  accumulation: fp32
+  score: fp32
+  state: fp32
+  weight: fp32
+  block: 32
+  tile: 16
+  banks: 4  # per BG
+  bgs: 4    # per PCH
+  token_pchs: 1  # MQA
+  smu_lanes: 2
+  srnu_lanes: 4
+  spatial_modes: [[16, 1], [8, 2], [4, 4]]
+  max_active: 4
+  pu: fixed
+  segments: 1
+  round_sum: true
+  optimized: true
+tolerances:
+  fp32: {atol: 1.0e-5, rtol: 1.0e-4}
+  fp16: {atol: 1.0e-3, rtol: 1.0e-3}
+  near_zero: 1.0e-4
+validation:
+  seeds: [42, 43, 44, 45, 46]
+  random_per_seed: 4
+  heads: [8, 32, 64]
+  ratios: [1, 2, 4, 8, 16, 32]
+  dims: [64, 128, 256]
+  lengths: [1, 15, 16, 17, 31, 32, 33, 127, 128, 129, 1024, 4096, 16384]
+  blocks: [16, 32, 64]
+  tiles: [8, 16, 32]
+  banks: [1, 2, 3, 4, 8, 16]
+  batches: [1, 2, 4]
+  default_length: 129
+  append_lengths: [1, 15, 16, 17, 31, 32, 33, 65]
+  weight_modes: [fp32, fp16]
+  distributions: [normal, small, scaled, zero, tied, extreme, masked, empty, tail]
+  scales: {small: 0.01, scaled: 2.0, extreme: 256.0}
+  mask_probability: 0.35
+  tail_heads: 10
+  tail_kv: 2
+  cross_pchs: 2
+  long_heads: 8
+  long_dim: 64
+  long_from: 1024

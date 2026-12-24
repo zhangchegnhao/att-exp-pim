@@ -1,0 +1,20 @@
+test_all_modes_and_uneven_groups (att_dram.tests.test_attention.Decode) ... ok
+test_append_latest_token_and_empty_cache (att_dram.tests.test_attention.Decode) ... ok
+test_reference_head_mapping (att_dram.tests.test_attention.Decode) ... ok
+test_incremental_tile_and_read_bypass (att_dram.tests.test_layout.Layout) ... ok
+test_physical_offsets_and_cyclic_banks (att_dram.tests.test_layout.Layout) ... ok
+test_single_copy_mqa (att_dram.tests.test_layout.Layout) ... ok
+test_nonfinite_and_elementwise_rejection (att_dram.tests.test_metrics.Metrics) ... ok
+test_pairing_and_segment_isolation (att_dram.tests.test_pu.PU) ... ok
+test_qk_pv_and_counts (att_dram.tests.test_pu.PU) ... ok
+test_reject_bad_settings (att_dram.tests.test_pu.PU) ... ok
+test_uneven_pch_mass_and_odd_tree (att_dram.tests.test_reduction.Reduction) ... ok
+test_identity_and_head_isolation (att_dram.tests.test_smu.SMU) ... ok
+test_merge_orders_and_extremes (att_dram.tests.test_smu.SMU) ... ok
+test_empty_and_underflow (att_dram.tests.test_softmax.Softmax) ... ok
+test_no_divide_and_rounding (att_dram.tests.test_softmax.Softmax) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.611s
+
+OK

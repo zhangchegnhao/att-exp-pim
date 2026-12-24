@@ -1,0 +1,16 @@
+{
+  "after": "144b6d81046bd3c5b675256a4c691a5bd94cfed1deaec3085fa90e4b123365ab",
+  "att00_files": 55,
+  "att00_result_files": 24,
+  "before": "144b6d81046bd3c5b675256a4c691a5bd94cfed1deaec3085fa90e4b123365ab",
+  "changed": [],
+  "excluded": [
+    ".git",
+    ".venv",
+    "ATT-EXP-01 source and results",
+    "att_dram bytecode"
+  ],
+  "files": 6941,
+  "passed": true,
+  "results": 3422
+}

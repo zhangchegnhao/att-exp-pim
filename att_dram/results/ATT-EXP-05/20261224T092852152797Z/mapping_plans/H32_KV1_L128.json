@@ -1,0 +1,98 @@
+{
+  "hardware": {
+    "bank_B": 16,
+    "banks": 16,
+    "capacity": 16777216,
+    "control_Bpc": 16,
+    "controller_budget_B": 131072,
+    "design": "R0",
+    "dual_layout": false,
+    "dual_reduction": false,
+    "extent_B": 16,
+    "fifo": 4,
+    "gather": 4096,
+    "group_B": 32,
+    "host_entry_B": 64,
+    "layout": "D",
+    "link": 16,
+    "max_heads": 8,
+    "migration_B": 1024,
+    "pch": 256,
+    "pcontexts": 4,
+    "remote": 2,
+    "schedule_B": 16,
+    "slots": 1,
+    "stream_limit": 1,
+    "supply": "S0",
+    "uneven": []
+  },
+  "id": "e56baabe239541226c3e",
+  "plan": {
+    "design": "R0",
+    "extents": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        12,
+        0
+      ]
+    ],
+    "groups": [
+      [
+        0,
+        4,
+        8,
+        12
+      ]
+    ],
+    "layout": "D",
+    "mode": 8,
+    "overhead_ns": 0,
+    "schedule": "fifo",
+    "shard": "cyclic"
+  },
+  "workload": {
+    "G": 32,
+    "arrivals": [],
+    "attention": "MQA",
+    "batch": 1,
+    "block": 32,
+    "dim": 128,
+    "hkv": 1,
+    "hq": 32,
+    "inputs": "fp16",
+    "layer": 0,
+    "layout": "D",
+    "length": 128,
+    "lengths": [],
+    "logical_kv": 65536,
+    "request": 0,
+    "residency": "prefilled",
+    "scope": "layer",
+    "step": 0,
+    "useful_macs": 1048576,
+    "weight": "fp16"
+  }
+}
