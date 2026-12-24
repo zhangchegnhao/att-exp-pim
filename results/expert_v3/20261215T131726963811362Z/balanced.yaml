@@ -1,0 +1,80 @@
+expert:
+  architecture:
+    banks_per_expert: 4
+    pu_per_bank: 1
+    token_count: 1
+  buffer:
+    activation_temp_bytes: 8
+    input_bytes: 4096
+    output_buffer_bytes_each: 64
+    output_buffer_count: 2
+    z_bytes: 1536
+  fau:
+    mul_initiation_interval: 64
+    mul_latency_cycles: 4
+    mul_units: 1
+    silu_initiation_interval: 64
+    silu_latency_cycles: 64
+    silu_units: 1
+  input:
+    barrier: false
+    broadcast_bandwidth_bytes_per_cycle: 16
+    local_chunk_bytes: 256
+    organization: I2
+    path: independent
+    pause_cycles: 5
+    pause_period_dots: 0
+    shared_capacity_bytes: 4096
+  interconnect:
+    all_gather_group_tiles: 1
+    arbitration_cycles_per_sender: 2
+    bandwidth_bytes_per_cycle: 16
+    setup_cycles: 8
+    topology: broadcast_bus
+  mac:
+    lanes: 8
+    macs_per_lane_per_cycle: 1
+  mapping:
+    down_output_tile_size: 16
+    gate_up_tile_size: 4
+    layout: B
+  memory:
+    effective_weight_bandwidth_bytes_per_cycle: 16
+    model: ideal_bandwidth
+  model:
+    accumulation_bytes: 4
+    activation_bytes: 2
+    hidden_size: 2048
+    intermediate_size: 768
+    output_bytes: 4
+    weight_bytes: 2
+  pipeline:
+    asynchronous_fau: true
+    incremental_all_gather: true
+    output_ping_pong: true
+    streaming_down: false
+    tile_fusion: true
+  reduction:
+    adders: 64
+    latency_cycles: 1
+    location: bank_group
+  simulation:
+    bank_start_skew_cycles: 0
+    independent_compute_communication: true
+    input_preloaded: true
+  zport:
+    bytes_per_read_port_per_cycle: 16
+    bytes_per_write_port_per_cycle: 16
+    partition_count: 1
+    port_sharing_mode: Z1
+    read_ports: 1
+    write_ports: 1
+memory:
+  backend: ramulator
+  order: 0
+  outstanding: 4
+  partial: false
+  pu_ps: 1000
+  queue: 4
+  refresh: true
+  slots: 4

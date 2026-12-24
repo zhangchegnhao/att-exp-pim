@@ -1,0 +1,10 @@
+phase_a: results/expert_v4_phase_a/20261215T140352203329548Z
+phase_v31: results/expert_v31/20261215T140352203329548Z
+seeds: [42, 43, 44]
+random_placements: [101, 102, 103]
+beta: [0, 0.25, 0.5, 1, 2]
+window: 32768
+profile_tokens: 4096
+validation_tokens: 1024
+loss: [0, 10, 20, 30]
+loads: [25, 50, 75, 90, 100, 120]

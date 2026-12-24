@@ -1,0 +1,11 @@
+source: third_party/attacc_simulator/ramulator2/attacc_bank.yaml
+command: RD
+channel: 0
+pseudo_channel: 0
+rank: 0
+bank_group: 0
+banks: [0, 1, 2, 3]
+transaction_bytes: 32
+dram_ps: 769
+local_return: nCL+nBL
+scheduler: round_robin_one_command_per_channel

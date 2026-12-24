@@ -1,0 +1,425 @@
+/home/ubuntu22/att-exp/moe-pim-research/third_party/attacc_simulator/ramulator2/attacc_bank.yaml:
+  Frontend:
+    Translation:
+      impl: NoTranslation
+      max_addr: 2147483648
+    clock_ratio: 1
+    impl: PIMLoadStoreTrace
+    path: ./trace_gen/attacc_bank.trace
+  MemorySystem:
+    AddrMapper:
+      impl: HBM3-PIM
+    Controller:
+      RefreshManager:
+        impl: AllBankHBM3
+      Scheduler:
+        impl: PIM
+      impl: HBM3-PIM
+      plugins:
+      - ControllerPlugin:
+          impl: HBM3TraceRecorder
+          path: ./log/attacc_bank/cmd.log
+    DRAM:
+      impl: HBM3-PIM
+      org:
+        channel: 16
+        preset: HBM3_8Gb_2R
+      timing:
+        preset: HBM3_5.2Gbps
+    clock_ratio: 1
+    impl: PIMDRAM
+configs/expert_dram.yaml:
+  bank_group: 0
+  banks:
+  - 0
+  - 1
+  - 2
+  - 3
+  channel: 0
+  command: RD
+  dram_ps: 769
+  local_return: nCL+nBL
+  pseudo_channel: 0
+  rank: 0
+  scheduler: round_robin_one_command_per_channel
+  source: third_party/attacc_simulator/ramulator2/attacc_bank.yaml
+  transaction_bytes: 32
+configs/expert_pu.yaml:
+  architecture:
+    banks_per_expert: 4
+    pu_per_bank: 1
+    token_count: 1
+  buffer:
+    activation_temp_bytes: 64
+    input_bytes: 4096
+    output_buffer_bytes_each: 512
+    output_buffer_count: 2
+    z_bytes: 1536
+  fau:
+    mul_initiation_interval: 1
+    mul_latency_cycles: 4
+    mul_units: 1
+    silu_initiation_interval: 4
+    silu_latency_cycles: 12
+    silu_units: 1
+  interconnect:
+    all_gather_group_tiles: 1
+    arbitration_cycles_per_sender: 2
+    bandwidth_bytes_per_cycle: 16
+    setup_cycles: 8
+    topology: broadcast_bus
+  mac:
+    lanes: 64
+    macs_per_lane_per_cycle: 1
+  mapping:
+    down_output_tile_size: 128
+    gate_up_tile_size: 16
+    layout: B
+  memory:
+    effective_weight_bandwidth_bytes_per_cycle: 128
+    model: ideal_bandwidth
+  model:
+    accumulation_bytes: 4
+    activation_bytes: 2
+    hidden_size: 2048
+    intermediate_size: 768
+    output_bytes: 4
+    weight_bytes: 2
+  pipeline:
+    asynchronous_fau: true
+    incremental_all_gather: true
+    output_ping_pong: true
+    streaming_down: false
+    tile_fusion: true
+  reduction:
+    adders: 64
+    latency_cycles: 1
+    location: bank_group
+  simulation:
+    bank_start_skew_cycles: 0
+    independent_compute_communication: true
+    input_preloaded: true
+configs/expert_pu_v2.yaml:
+  architecture:
+    banks_per_expert: 4
+    pu_per_bank: 1
+    token_count: 1
+  buffer:
+    activation_temp_bytes: 64
+    input_bytes: 4096
+    output_buffer_bytes_each: 512
+    output_buffer_count: 2
+    z_bytes: 1536
+  fau:
+    mul_initiation_interval: 1
+    mul_latency_cycles: 4
+    mul_units: 1
+    silu_initiation_interval: 4
+    silu_latency_cycles: 12
+    silu_units: 1
+  input:
+    barrier: false
+    broadcast_bandwidth_bytes_per_cycle: 128
+    local_chunk_bytes: 256
+    organization: I0
+    path: independent
+    pause_cycles: 5
+    pause_period_dots: 0
+    shared_capacity_bytes: 4096
+  interconnect:
+    all_gather_group_tiles: 1
+    arbitration_cycles_per_sender: 2
+    bandwidth_bytes_per_cycle: 16
+    setup_cycles: 8
+    topology: broadcast_bus
+  mac:
+    lanes: 64
+    macs_per_lane_per_cycle: 1
+  mapping:
+    down_output_tile_size: 128
+    gate_up_tile_size: 16
+    layout: B
+  memory:
+    effective_weight_bandwidth_bytes_per_cycle: 128
+    model: ideal_bandwidth
+  model:
+    accumulation_bytes: 4
+    activation_bytes: 2
+    hidden_size: 2048
+    intermediate_size: 768
+    output_bytes: 4
+    weight_bytes: 2
+  pipeline:
+    asynchronous_fau: true
+    incremental_all_gather: true
+    output_ping_pong: true
+    streaming_down: false
+    tile_fusion: true
+  reduction:
+    adders: 64
+    latency_cycles: 1
+    location: bank_group
+  simulation:
+    bank_start_skew_cycles: 0
+    independent_compute_communication: true
+    input_preloaded: true
+  zport:
+    bytes_per_read_port_per_cycle: 128
+    bytes_per_write_port_per_cycle: 128
+    partition_count: 1
+    port_sharing_mode: Z0
+    read_ports: 1
+    write_ports: 1
+configs/expert_pu_v3.yaml:
+  backend: ramulator
+  baseline: results/expert_v2/20261215T123407850745847Z/balanced.yaml
+  order: 0
+  outstanding: 4
+  partial: false
+  pu_ps: 1000
+  queue: 4
+  refresh: true
+  slots: 4
+configs/qwen3_30b_a3b.yaml:
+  model:
+    active_parameters: 3300000000
+    architecture: Qwen3MoeForCausalLM
+    attention_type: GQA
+    expert_architecture: SwiGLU
+    experts_per_token: 8
+    head_dim: 128
+    hidden_act: silu
+    hidden_size: 2048
+    max_position_embeddings: 40960
+    moe_intermediate_size: 768
+    name: Qwen3-30B-A3B
+    norm_topk_prob: true
+    num_attention_heads: 32
+    num_experts: 128
+    num_hidden_layers: 48
+    num_key_value_heads: 4
+    num_moe_layers: 48
+    num_shared_experts: 0
+    official_config_download: BLOCKED
+    official_config_dtype: bfloat16
+    official_source: https://huggingface.co/Qwen/Qwen3-30B-A3B/blob/main/config.json
+    total_parameters: 30500000000
+    vocab_size: 151936
+  numerics:
+    accumulator_dtype: float32
+    activation_dtype: float16
+    seed: 20261215
+    weight_dtype: float16
+results/expert_v2/20261215T123407850745847Z/balanced.yaml:
+  architecture:
+    banks_per_expert: 4
+    pu_per_bank: 1
+    token_count: 1
+  buffer:
+    activation_temp_bytes: 16
+    input_bytes: 4096
+    output_buffer_bytes_each: 128
+    output_buffer_count: 2
+    z_bytes: 1536
+  fau:
+    mul_initiation_interval: 32
+    mul_latency_cycles: 4
+    mul_units: 1
+    silu_initiation_interval: 32
+    silu_latency_cycles: 64
+    silu_units: 1
+  input:
+    barrier: false
+    broadcast_bandwidth_bytes_per_cycle: 128
+    local_chunk_bytes: 256
+    organization: I0
+    path: independent
+    pause_cycles: 5
+    pause_period_dots: 0
+    shared_capacity_bytes: 4096
+  interconnect:
+    all_gather_group_tiles: 4
+    arbitration_cycles_per_sender: 2
+    bandwidth_bytes_per_cycle: 16
+    setup_cycles: 8
+    topology: broadcast_bus
+  mac:
+    lanes: 64
+    macs_per_lane_per_cycle: 1
+  mapping:
+    down_output_tile_size: 32
+    gate_up_tile_size: 8
+    layout: B
+  memory:
+    effective_weight_bandwidth_bytes_per_cycle: 128
+    model: ideal_bandwidth
+  model:
+    accumulation_bytes: 4
+    activation_bytes: 2
+    hidden_size: 2048
+    intermediate_size: 768
+    output_bytes: 4
+    weight_bytes: 2
+  pipeline:
+    asynchronous_fau: true
+    incremental_all_gather: true
+    output_ping_pong: true
+    streaming_down: false
+    tile_fusion: true
+  reduction:
+    adders: 64
+    latency_cycles: 1
+    location: bank_group
+  simulation:
+    bank_start_skew_cycles: 0
+    independent_compute_communication: true
+    input_preloaded: true
+  zport:
+    bytes_per_read_port_per_cycle: 128
+    bytes_per_write_port_per_cycle: 128
+    partition_count: 1
+    port_sharing_mode: Z1
+    read_ports: 1
+    write_ports: 1
+results/expert_v2/20261215T123407850745847Z/performance.yaml:
+  architecture:
+    banks_per_expert: 4
+    pu_per_bank: 1
+    token_count: 1
+  buffer:
+    activation_temp_bytes: 8
+    input_bytes: 4096
+    output_buffer_bytes_each: 64
+    output_buffer_count: 2
+    z_bytes: 1536
+  fau:
+    mul_initiation_interval: 32
+    mul_latency_cycles: 4
+    mul_units: 1
+    silu_initiation_interval: 32
+    silu_latency_cycles: 64
+    silu_units: 1
+  input:
+    barrier: false
+    broadcast_bandwidth_bytes_per_cycle: 128
+    local_chunk_bytes: 256
+    organization: I0
+    path: independent
+    pause_cycles: 5
+    pause_period_dots: 0
+    shared_capacity_bytes: 4096
+  interconnect:
+    all_gather_group_tiles: 1
+    arbitration_cycles_per_sender: 2
+    bandwidth_bytes_per_cycle: 16
+    setup_cycles: 8
+    topology: broadcast_bus
+  mac:
+    lanes: 64
+    macs_per_lane_per_cycle: 1
+  mapping:
+    down_output_tile_size: 16
+    gate_up_tile_size: 4
+    layout: B
+  memory:
+    effective_weight_bandwidth_bytes_per_cycle: 128
+    model: ideal_bandwidth
+  model:
+    accumulation_bytes: 4
+    activation_bytes: 2
+    hidden_size: 2048
+    intermediate_size: 768
+    output_bytes: 4
+    weight_bytes: 2
+  pipeline:
+    asynchronous_fau: true
+    incremental_all_gather: true
+    output_ping_pong: true
+    streaming_down: false
+    tile_fusion: true
+  reduction:
+    adders: 64
+    latency_cycles: 1
+    location: bank_group
+  simulation:
+    bank_start_skew_cycles: 0
+    independent_compute_communication: true
+    input_preloaded: true
+  zport:
+    bytes_per_read_port_per_cycle: 128
+    bytes_per_write_port_per_cycle: 128
+    partition_count: 1
+    port_sharing_mode: Z1
+    read_ports: 1
+    write_ports: 1
+results/expert_v2/20261215T123407850745847Z/storage.yaml:
+  architecture:
+    banks_per_expert: 4
+    pu_per_bank: 1
+    token_count: 1
+  buffer:
+    activation_temp_bytes: 8
+    input_bytes: 4096
+    output_buffer_bytes_each: 64
+    output_buffer_count: 2
+    z_bytes: 1536
+  fau:
+    mul_initiation_interval: 32
+    mul_latency_cycles: 4
+    mul_units: 1
+    silu_initiation_interval: 32
+    silu_latency_cycles: 64
+    silu_units: 1
+  input:
+    barrier: true
+    broadcast_bandwidth_bytes_per_cycle: 128
+    local_chunk_bytes: 256
+    organization: I2
+    path: independent
+    pause_cycles: 5
+    pause_period_dots: 0
+    shared_capacity_bytes: 4096
+  interconnect:
+    all_gather_group_tiles: 4
+    arbitration_cycles_per_sender: 2
+    bandwidth_bytes_per_cycle: 16
+    setup_cycles: 8
+    topology: broadcast_bus
+  mac:
+    lanes: 64
+    macs_per_lane_per_cycle: 1
+  mapping:
+    down_output_tile_size: 16
+    gate_up_tile_size: 4
+    layout: B
+  memory:
+    effective_weight_bandwidth_bytes_per_cycle: 128
+    model: ideal_bandwidth
+  model:
+    accumulation_bytes: 4
+    activation_bytes: 2
+    hidden_size: 2048
+    intermediate_size: 768
+    output_bytes: 4
+    weight_bytes: 2
+  pipeline:
+    asynchronous_fau: true
+    incremental_all_gather: true
+    output_ping_pong: true
+    streaming_down: false
+    tile_fusion: true
+  reduction:
+    adders: 64
+    latency_cycles: 1
+    location: bank_group
+  simulation:
+    bank_start_skew_cycles: 0
+    independent_compute_communication: true
+    input_preloaded: true
+  zport:
+    bytes_per_read_port_per_cycle: 128
+    bytes_per_write_port_per_cycle: 128
+    partition_count: 1
+    port_sharing_mode: Z1
+    read_ports: 1
+    write_ports: 1

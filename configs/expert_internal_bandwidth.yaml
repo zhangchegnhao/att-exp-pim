@@ -1,0 +1,27 @@
+baseline: results/expert_v3/20261215T131726963811362Z/balanced.yaml
+pu_ps: 1000
+dram_ps: 769
+default:
+  model: M1
+  rate: 32
+  gran: 32
+  startup: 0
+  active: 4
+  aggregate: 0
+  fifo: 512
+  lanes: 16
+  input: I0
+  net: 128
+  z: 128
+  private: 128
+  ii: 64
+  placement: G4
+  layout: B
+  intra: 16
+  inter: 16
+  preloaded: true
+  tasks: 1
+  loss: 0
+  hidden: 2048
+  intermediate: 768
+  refresh: true

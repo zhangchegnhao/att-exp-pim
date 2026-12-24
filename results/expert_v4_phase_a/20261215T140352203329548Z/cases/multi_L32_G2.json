@@ -1,0 +1,364 @@
+{
+  "case": "multi_L32_G2",
+  "params": {
+    "model": "M1",
+    "rate": 32,
+    "gran": 32,
+    "startup": 0,
+    "active": 4,
+    "aggregate": 128,
+    "fifo": 256,
+    "lanes": 32,
+    "input": "I0",
+    "net": 128,
+    "z": 64,
+    "private": 64,
+    "ii": 64,
+    "placement": "G2",
+    "layout": "B",
+    "intra": 16,
+    "inter": 16,
+    "preloaded": false,
+    "tasks": 8,
+    "loss": 0,
+    "hidden": 2048,
+    "intermediate": 768,
+    "refresh": true
+  },
+  "groups": [
+    {
+      "ecg_id": 0,
+      "physical_bank_ids": [
+        0,
+        1
+      ],
+      "physical_bg_ids": [
+        0,
+        0
+      ],
+      "physical_channel_ids": [
+        0,
+        0
+      ],
+      "banks_per_expert": 2,
+      "weight_layout": "B",
+      "input_organization": "I0",
+      "interconnect_scope": "local+BG",
+      "resident_expert_ids": [
+        0,
+        4
+      ]
+    },
+    {
+      "ecg_id": 1,
+      "physical_bank_ids": [
+        2,
+        3
+      ],
+      "physical_bg_ids": [
+        0,
+        0
+      ],
+      "physical_channel_ids": [
+        0,
+        0
+      ],
+      "banks_per_expert": 2,
+      "weight_layout": "B",
+      "input_organization": "I0",
+      "interconnect_scope": "local+BG",
+      "resident_expert_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "ecg_id": 2,
+      "physical_bank_ids": [
+        4,
+        5
+      ],
+      "physical_bg_ids": [
+        1,
+        1
+      ],
+      "physical_channel_ids": [
+        0,
+        0
+      ],
+      "banks_per_expert": 2,
+      "weight_layout": "B",
+      "input_organization": "I0",
+      "interconnect_scope": "local+BG",
+      "resident_expert_ids": [
+        2,
+        6
+      ]
+    },
+    {
+      "ecg_id": 3,
+      "physical_bank_ids": [
+        6,
+        7
+      ],
+      "physical_bg_ids": [
+        1,
+        1
+      ],
+      "physical_channel_ids": [
+        0,
+        0
+      ],
+      "banks_per_expert": 2,
+      "weight_layout": "B",
+      "input_organization": "I0",
+      "interconnect_scope": "local+BG",
+      "resident_expert_ids": [
+        3,
+        7
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task": 0,
+      "ecg_id": 0,
+      "banks": [
+        0,
+        1
+      ],
+      "base_addresses": [
+        0,
+        16777216
+      ],
+      "start": 0,
+      "end": 322107,
+      "queue_wait": 0,
+      "service": 322107,
+      "sync": 39222,
+      "output_bytes": 8192,
+      "gather": 1536,
+      "reduction": 0
+    },
+    {
+      "task": 1,
+      "ecg_id": 1,
+      "banks": [
+        2,
+        3
+      ],
+      "base_addresses": [
+        33554432,
+        50331648
+      ],
+      "start": 0,
+      "end": 324296,
+      "queue_wait": 0,
+      "service": 324296,
+      "sync": 11912,
+      "output_bytes": 8192,
+      "gather": 1536,
+      "reduction": 0
+    },
+    {
+      "task": 2,
+      "ecg_id": 2,
+      "banks": [
+        4,
+        5
+      ],
+      "base_addresses": [
+        67108864,
+        83886080
+      ],
+      "start": 0,
+      "end": 322581,
+      "queue_wait": 0,
+      "service": 322581,
+      "sync": 42081,
+      "output_bytes": 8192,
+      "gather": 1536,
+      "reduction": 0
+    },
+    {
+      "task": 3,
+      "ecg_id": 3,
+      "banks": [
+        6,
+        7
+      ],
+      "base_addresses": [
+        100663296,
+        117440512
+      ],
+      "start": 0,
+      "end": 325221,
+      "queue_wait": 0,
+      "service": 325221,
+      "sync": 15044,
+      "output_bytes": 8192,
+      "gather": 1536,
+      "reduction": 0
+    },
+    {
+      "task": 4,
+      "ecg_id": 0,
+      "banks": [
+        0,
+        1
+      ],
+      "base_addresses": [
+        4718592,
+        21495808
+      ],
+      "start": 322107,
+      "end": 645099,
+      "queue_wait": 322107,
+      "service": 322992,
+      "sync": 71435,
+      "output_bytes": 8192,
+      "gather": 1536,
+      "reduction": 0
+    },
+    {
+      "task": 5,
+      "ecg_id": 1,
+      "banks": [
+        2,
+        3
+      ],
+      "base_addresses": [
+        38273024,
+        55050240
+      ],
+      "start": 324296,
+      "end": 648169,
+      "queue_wait": 324296,
+      "service": 323873,
+      "sync": 18629,
+      "output_bytes": 8192,
+      "gather": 1536,
+      "reduction": 0
+    },
+    {
+      "task": 6,
+      "ecg_id": 2,
+      "banks": [
+        4,
+        5
+      ],
+      "base_addresses": [
+        71827456,
+        88604672
+      ],
+      "start": 322581,
+      "end": 645295,
+      "queue_wait": 322581,
+      "service": 322714,
+      "sync": 36842,
+      "output_bytes": 8192,
+      "gather": 1536,
+      "reduction": 0
+    },
+    {
+      "task": 7,
+      "ecg_id": 3,
+      "banks": [
+        6,
+        7
+      ],
+      "base_addresses": [
+        105381888,
+        122159104
+      ],
+      "start": 325221,
+      "end": 649767,
+      "queue_wait": 325221,
+      "service": 324546,
+      "sync": 9357,
+      "output_bytes": 8192,
+      "gather": 1536,
+      "reduction": 0
+    }
+  ],
+  "channel": {
+    "accepted": 2359296,
+    "issued": 2359296,
+    "returned": 2359296,
+    "macs": 37748736,
+    "weight_supply_stall_cycles": 2802661,
+    "input_supply_stall_cycles": 0,
+    "z_operand_stall_cycles": 0,
+    "queue_full_cycles": 2770726,
+    "fifo_full_cycles": 2129920,
+    "credit_wait_cycles": 0,
+    "weight_fifo_peak_bytes": 32,
+    "allocated_peak_bytes": 256,
+    "outstanding_request_peak": 8,
+    "queue_wait_ps": 35660277000,
+    "act_count": 74668,
+    "pre_count": 74664,
+    "row_hit_count": 2284919,
+    "row_miss_count": 718,
+    "row_conflict_count": 73659,
+    "refresh_count": 332,
+    "refresh_stall_cycles": 84680,
+    "shared_io_blocked_cycles": 0,
+    "weight_interface_busy_cycles": 0,
+    "payload": 0,
+    "logical": 0,
+    "ibus": 0,
+    "ipeak": 0,
+    "chunk": 0,
+    "barrier": 0,
+    "denied": 0,
+    "down_port_busy_cycles": 786432,
+    "out_of_order": 0,
+    "gap_ps": 5169517000,
+    "pairs": 2359288,
+    "first_return_ps": 282000,
+    "last_return_ps": 649704000,
+    "mac_busy_cycles": 2359296,
+    "partial_mac_cycles": 2359296,
+    "max_gap_ps": 1153000,
+    "last_physical_return_ps": 649704000,
+    "first_issue_ps": 281000,
+    "last_issue_ps": 649703000,
+    "local_transfer_cycles": 2359296,
+    "streaming_wall": 581004,
+    "local_transfer_wait_cycles": 2254972,
+    "arbitration_wait": 0,
+    "concurrent_streaming_bank_count": 6,
+    "physical_weight_payload_bytes": 75497472,
+    "fifo_reserved_peak_bytes": 256,
+    "input_width_limited": 0,
+    "peak_channel_bytes": 192,
+    "open_bank_cycles": 3567837,
+    "command_wait": 1267727,
+    "bank_bytes": [
+      9437184,
+      9437184,
+      9437184,
+      9437184,
+      9437184,
+      9437184,
+      9437184,
+      9437184
+    ],
+    "streaming_by_bank": [
+      294912,
+      294912,
+      294912,
+      294912,
+      294912,
+      294912,
+      294912,
+      294912
+    ]
+  },
+  "link_bytes": {
+    "0": 104448,
+    "1": 55296,
+    "X": 49152
+  }
+}

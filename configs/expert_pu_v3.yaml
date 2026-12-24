@@ -1,0 +1,9 @@
+baseline: results/expert_v2/20261215T123407850745847Z/balanced.yaml
+backend: ramulator
+pu_ps: 1000
+slots: 4
+outstanding: 4
+queue: 4
+order: 0
+refresh: true
+partial: false
