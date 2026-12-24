@@ -39,3 +39,8 @@ Python 虚拟环境通过 .pth 引用本机已有 CPU PyTorch 软件包及系统
 [中文报告](docs/expert_pu_v2.md) · [正式结果](results/expert_v2/20261215T123407850745847Z/) · [均衡候选](results/expert_v2/20261215T123407850745847Z/balanced.yaml) · [V1 源码归档](archives/expert_v1_20261215.tar.gz)
 
 在工程根目录执行 `scripts/run_expert_v2.sh`。复用现有虚拟环境，每次生成独立批次。均衡候选保留私有输入，存储候选需要独立的高带宽广播和逐点积同步。容量结果未换算成实际面积。
+
+
+---
+
+# att-exp-pim
