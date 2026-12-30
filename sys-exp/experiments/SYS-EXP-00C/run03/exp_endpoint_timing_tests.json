@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "cases": {
+    "bypass": {
+      "records": 1,
+      "pages": 0,
+      "first_core_ps": 386219000,
+      "latch_peak": 1,
+      "wait": 0
+    },
+    "train": {
+      "records": 14,
+      "pages": 0,
+      "first_core_ps": 386235000,
+      "latch_peak": 1,
+      "wait": 0
+    },
+    "slow": {
+      "records": 1,
+      "pages": 0,
+      "first_core_ps": 386491000,
+      "latch_peak": 1,
+      "wait": 8192
+    },
+    "blind": {
+      "records": 21,
+      "pages": 0,
+      "first_core_ps": 387524000,
+      "latch_peak": 1,
+      "wait": 0
+    },
+    "extra": {
+      "records": 54,
+      "pages": 0,
+      "first_core_ps": 387780000,
+      "latch_peak": 1,
+      "wait": 65536
+    }
+  },
+  "original_equals_bypass": true,
+  "normal_minus_original_ps": 16000,
+  "slow_minus_normal_ps": 256000,
+  "verified_segment_acks": 2912,
+  "detail_fast_identical_tasks": 7,
+  "ecgs": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "weight_per_row": 9437184
+}

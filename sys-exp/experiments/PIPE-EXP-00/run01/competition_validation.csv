@@ -1,0 +1,28 @@
+group,case,scope,native_admitted,model_admitted,native_rejects,model_rejects,queue_abs_ps,completion_abs_ps,status,native_queue_to_issue_sum_ps
+G,normal,B3 isolated finite FIFO,2,2,0,0,0,0,PASS,
+G,conflict,B3 isolated finite FIFO,9,9,2,2,0,0,PASS,
+G,late,B3 isolated finite FIFO,9,9,2,2,0,0,PASS,
+H,normal,B3 isolated finite FIFO,2,2,0,0,0,0,PASS,
+H,conflict,B3 isolated finite FIFO,5,5,2,2,0,0,PASS,
+H,late,B3 isolated finite FIFO,5,5,2,2,0,0,PASS,
+A,normal,physical requests only,48,,0,,,,BLOCKED_L3_BANK_QUEUE,2436192
+A,conflict,physical requests only,48,,0,,,,BLOCKED_L3_BANK_QUEUE,27905472
+A,late,physical requests only,48,,0,,,,BLOCKED_L3_BANK_QUEUE,27905472
+B,normal,physical requests only,48,,53,,,,BLOCKED_L3_BANK_QUEUE,2011704
+B,conflict,physical requests only,48,,473,,,,BLOCKED_L3_BANK_QUEUE,24897144
+B,late,physical requests only,48,,473,,,,BLOCKED_L3_BANK_QUEUE,24897144
+D,normal,physical requests only,48,,0,,,,BLOCKED_L3_BANK_QUEUE,4006490
+D,conflict,physical requests only,48,,0,,,,BLOCKED_L3_BANK_QUEUE,27905472
+D,late,physical requests only,48,,0,,,,BLOCKED_L3_BANK_QUEUE,27905472
+E,normal,physical requests only,48,,144,,,,BLOCKED_L3_BANK_QUEUE,6413460
+E,conflict,physical requests only,48,,482,,,,BLOCKED_L3_BANK_QUEUE,24900220
+E,late,physical requests only,48,,482,,,,BLOCKED_L3_BANK_QUEUE,24900220
+F,normal,physical requests only,49,,0,,,,BLOCKED_L3_BANK_QUEUE,7640784
+F,conflict,physical requests only,49,,76,,,,BLOCKED_L3_BANK_QUEUE,7039426
+F,late,physical requests only,49,,76,,,,BLOCKED_L3_BANK_QUEUE,7038734
+I,normal,physical requests only,4,,0,,,,BLOCKED_L3_BANK_QUEUE,860511
+I,conflict,physical requests only,4,,0,,,,BLOCKED_L3_BANK_QUEUE,962788
+I,late,physical requests only,4,,0,,,,BLOCKED_L3_BANK_QUEUE,961404
+J,normal,physical requests only,4,,0,,,,BLOCKED_L3_BANK_QUEUE,59213
+J,conflict,physical requests only,4,,0,,,,BLOCKED_L3_BANK_QUEUE,161490
+J,late,physical requests only,4,,0,,,,BLOCKED_L3_BANK_QUEUE,160106

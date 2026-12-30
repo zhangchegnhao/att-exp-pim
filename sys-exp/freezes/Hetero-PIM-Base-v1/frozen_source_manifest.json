@@ -1,0 +1,63 @@
+{
+  "root": "/home/ubuntu22/att-exp/moe-pim-research",
+  "head": "f0fe6159261136217ad0665d7d7f39d342f42d13",
+  "run03": "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00C/run03",
+  "archived": "run03/source",
+  "dependencies": "protected.sha256",
+  "repository": "files.sha256",
+  "excludes": [
+    ".git",
+    ".venv",
+    "__pycache__"
+  ],
+  "hashes": {
+    "head": "90617e3eb12a9253b6077c562f1f335df6f7b6e8db00efba05af83ce8705677c",
+    "status": "79f0d9d2a875d02f43121976b7d18a0242f637681cf53f5465c8054aba929334",
+    "tracked.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "files.sha256": "bf8f2fe54f79bc7e815df667268aed470b2a88f0bb9a4c8332d66ca0fbd36a24",
+    "protected.sha256": "9f894d425da4118d8196b768e83e28fde1e0fc68547c23080a5f580b3423ab4a",
+    "run03/artifact_checksums.sha256": "f703ca0e0c4772a39c8f24292a6b65349e440cc41c6f512c0c64939a4401fe94"
+  },
+  "source": {
+    "source/accept.py": "ceeb42e4d6d61dedb9a944f823d82632adaaff593b945a5dcedb2b3dc64330d2",
+    "source/contract.py": "eb30f9a4cd0463ef9261fb6078f0a91f03448d1224327a8e310d12522eb9b5ff",
+    "source/endpoint3.py": "7b853fb6b623011c82e50304bc45d5ad4f2fd142acf359bcffd147699c467247",
+    "source/extra.py": "a499698918359d31538fb39f63d7b9554478977ab02b603c6f7fe376bb422f16",
+    "source/functional.py": "c15fd69beb70ffa4c495b944c711d9aa9ad214303f2a2c3cf3d586cbf8f70916",
+    "source/gpu3.py": "2a411c6a2425834da938a7248d6c8c5b4123795a8f94dca61a5497961797d82a",
+    "source/guard.sh": "d3ef2515c89c6e7db5fd9427e947cdeaf588032a63f04f068114e00a9d3c578b",
+    "source/ledger3.py": "f0285900c95c638491308d85530efc762ea2540dabb0642bb855ec0458271fc2",
+    "source/matched.py": "df05707ccc514b4ef7c393d5287db83b0e765d7b561a0bdd0b2170378278539e",
+    "source/mixed.py": "2a415c3ff4552c9c8ab714709e303577b51a5a09ba33ceac9da1a0440f3b5f67",
+    "source/model3.py": "d255aeb7b31596873c17312b4d3caa912e86f4019ec0d0a8f03034afcfdcf2d1",
+    "source/native.sh": "a93efb207661972882ea986af1d71443d910b324ece46de471d4a06ea9197ecf",
+    "source/native3.py": "e04ddfe9a3eb091bb704b3245862ed9daed649bc4e5d3c0f4b00d59da923ac03",
+    "source/pack.sh": "1751b42f450dd2b9c53e93772f81a8e1428d7a81a2f0419d4bc3504de8c52001",
+    "source/physical.py": "79d93cb2b5978396600635aad15148273abcd8a3d8fbadd0881649ca454d1a60",
+    "source/pim_endpoint_architecture.md": "f8f372e906c98d19379deee0d05e3a3b6c31491361a2867311323f4d8b8164e0",
+    "source/ports3.py": "51b16f9bf1fff324d68ec3b6c7ffe504bf6c0e0f7f25b3e867d0dd0db34474c6",
+    "source/prep.py": "a41bc3566e17f56e1521389542be8e70db8635b30d1fe291ed3d22c3ef97f48f",
+    "source/probes.sh": "a9b136288979f8bc00a8325d558a337987dcb4c51daa62c49902ff39a5c77f05",
+    "source/reference3.py": "b212226ceca0b0595c2b25c5aa5983d462e7d77981aa364771e1f8e87aa402d4",
+    "source/report3.py": "3a1eeda10774d32042618ce51c50af94e6d3ba507fbe84b2ea37632000d9f631",
+    "source/reproduce.sh": "8a227c2d90db65c856ad67060be8e2dbc57d90aeba7cbdcdb307d8465c076898",
+    "source/required.txt": "8f6c2cd1c19136aeac0a46649a782256eb19ab9e53a4192dc994522c7c3fd44c",
+    "source/scratch3.py": "381182da26d9e7c10d44b2f0dfcaf20727ba91838a8c822950a50db72d4d8715",
+    "source/state_aware_system_model_spec.md": "17360ce7c03feac94bbee964a6e6c7af697d84694de0b249d0dd32de19750c10",
+    "source/stream.cpp": "918b1e707d0febee54546452ba714b8506873ffc24c8ae722216c4188abe5701",
+    "source/stream.sh": "377f5eab48e7505049e06eb4da4d09e0a8bd15ab2401c11e1736f6d514f3b7f3",
+    "source/suite.sh": "e96ab8003ceb937f8ea649a442ef37c8f4509f0a47a07386b06837b9e84a2e00",
+    "source/system3.py": "8db1df6aac5e35656e952d5063a537f657203209b1fd126cb9e6505c83456f5c",
+    "source/targeted_gpu_calibration_scripts/README.md": "c3e3e738d91cb090a4feefca0992d096c53ad9da5e7ed00e7b75562371640d8a",
+    "source/targeted_gpu_calibration_scripts/micro.py": "748487e34bc35fd20b2073da31798076b901d4b93ce81fce4bb51e3efca62f10",
+    "source/targeted_gpu_calibration_scripts/reference.py": "3961ac8cb59f74d2f306795e42ec330de193d2f85e2ee219ff1c312b442befdd",
+    "source/verify3.py": "3ad0e74ea7892f2db73a0fbd7c6cbc74f47b69fdd75e35c52850bffc7a0f2fb9"
+  },
+  "immutable": {
+    "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00B-FINAL/run01/cold_expert_placement.csv": "390e5323e427975c909200d6a5aef5e790524c7e14302438a263ec9d7debcf6e",
+    "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00B-FINAL/run01/kv_cache_mapping.csv": "1adcb88a99858508873c182410bc0679750dd22fe8a3b4e4df751fc66d17437c",
+    "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00B-FINAL/run01/hot_cold_classification.csv": "ebe489bed5ae206007acfaf3b5e470161e04d1aa3355548c756dfc3dbf8245a1",
+    "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00C/run02/normal_tensor_address_bindings.csv": "a1b21e30ea4e405e4b204c1c0f81d8de1858e2d40652e588120600c53af092df",
+    "expert_die_sim/placement.py": "8b3d50fa8eabd32d0d675a9585aa46bac8ca1aded29b8f6c8f2b4700f9d86824"
+  }
+}

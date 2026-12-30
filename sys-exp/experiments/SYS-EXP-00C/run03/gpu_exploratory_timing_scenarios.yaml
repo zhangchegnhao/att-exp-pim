@@ -1,0 +1,38 @@
+grade: UNCALIBRATED_SCAN_ONLY
+formula_ns: assumed launches * setup_us * 1000 + (logical input + output bytes) /
+  GBs + premium_ns
+grid:
+  u2_b50:
+    setup_us: 2
+    GBs: 50
+  u2_b200:
+    setup_us: 2
+    GBs: 200
+  u2_b800:
+    setup_us: 2
+    GBs: 800
+  u10_b50:
+    setup_us: 10
+    GBs: 50
+  u10_b200:
+    setup_us: 10
+    GBs: 200
+  u10_b800:
+    setup_us: 10
+    GBs: 800
+  u50_b50:
+    setup_us: 50
+    GBs: 50
+  u50_b200:
+    setup_us: 50
+    GBs: 200
+  u50_b800:
+    setup_us: 50
+    GBs: 800
+bounds: null
+launch_counts: candidate logical stages, not observed kernels
+scratch: intermediate tensor traffic excluded from interface bytes. Dispatch int64
+  dense mask separately budgeted, index temporaries before Gather can use expert_dispatch_top8.
+  Position scratch and outputs checked separately.
+full_cases: u10_b200 and B3 reference, arithmetic middle only. K1 grid and link sweep
+  separately.

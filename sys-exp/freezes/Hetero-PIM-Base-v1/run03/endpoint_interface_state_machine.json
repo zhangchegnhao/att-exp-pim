@@ -1,0 +1,29 @@
+{
+  "normal": [
+    "FREE",
+    "RX",
+    "FULL",
+    "LOCAL",
+    "OUTPUT",
+    "RETURN",
+    "WAIT_ACK",
+    "FREE"
+  ],
+  "page": [
+    "FREE",
+    "RX",
+    "FULL",
+    "LOCAL",
+    "VISIBLE",
+    "FREE"
+  ],
+  "checks": [
+    "monotone uid",
+    "exact next RX offset",
+    "descriptor complete",
+    "32 unique TX segments",
+    "return offset",
+    "GPU destination and uid match"
+  ],
+  "wait": "one credit until receiver ACK. Partial writes not visible. Bad input rejected before retirement."
+}

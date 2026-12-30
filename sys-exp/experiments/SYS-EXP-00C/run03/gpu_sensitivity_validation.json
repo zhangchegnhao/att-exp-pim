@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "known_calls": 2124549,
+  "unknown_counts": {
+    "PositionEmbedding": 960,
+    "DispatchIndices": 46080,
+    "RouterWeightCast": 46080,
+    "RouterWeightWiden": 46080,
+    "ColdInputCast": 67736,
+    "KVToATT": 2880,
+    "QKVToATT": 43200
+  },
+  "keys": 1304,
+  "grid_values": 11736,
+  "missing_component_ns_60_batches": {
+    "u2_b50": 4416536530.240004,
+    "u2_b200": 2561397332.56,
+    "u2_b800": 2097612533.1399999,
+    "u10_b50": 10157784530.24,
+    "u10_b200": 8302645332.559999,
+    "u10_b800": 7838860533.140002,
+    "u50_b50": 38864024530.24,
+    "u50_b200": 37008885332.56001,
+    "u50_b800": 36545100533.14001
+  },
+  "grade": "input scan only, no measured range, no system timings here"
+}

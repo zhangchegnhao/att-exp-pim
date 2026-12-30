@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "batch": "K1-00",
+      "layer": 0,
+      "expert": 35,
+      "ecg": "S0.C0.P1.R1.G1",
+      "rows": 1,
+      "returned": 1,
+      "sha256": "10bc40f37b324ebd0503d905639b5d4c6022766978ac603f39b7ab65732533b9",
+      "peak_B": 16384,
+      "fragments": 24
+    },
+    {
+      "batch": "K1-00",
+      "layer": 0,
+      "expert": 35,
+      "ecg": "S0.C0.P1.R1.G1",
+      "rows": 46,
+      "returned": 46,
+      "sha256": "9b51c6854ca8f4c8871177f48b617c737a616ea20fe6b96b24c931f64b830f0f",
+      "peak_B": 16384,
+      "fragments": 1104
+    },
+    {
+      "batch": "K6-00",
+      "layer": 31,
+      "expert": 26,
+      "ecg": "S3.C14.P1.R1.G2",
+      "rows": 2226,
+      "returned": 2226,
+      "sha256": "6a4addafbe6327317d426c16f6f234f2fc8edce5ce17a6f7992e4172053b8f2b",
+      "peak_B": 16384,
+      "fragments": 53424
+    },
+    {
+      "batch": "K6-02",
+      "layer": 10,
+      "expert": 50,
+      "ecg": "S1.C5.P1.R1.G0",
+      "rows": 2903,
+      "returned": 2903,
+      "sha256": "ca44382e6ef7f2f3ab2e44c73d30fa98c984f5dd49df12a427f9f2a9a72b8a8b",
+      "peak_B": 16384,
+      "fragments": 69672
+    }
+  ],
+  "ecg_switches": 3
+}

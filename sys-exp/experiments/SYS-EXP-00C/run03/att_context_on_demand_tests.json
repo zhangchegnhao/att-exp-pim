@@ -1,0 +1,360 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "batch": "K1-00",
+      "cid": "K1.R0.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 0,
+      "return_offset": 0,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K2-00",
+      "cid": "K2.R0.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 0,
+      "return_offset": 0,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K3-00",
+      "cid": "K3.R0.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 0,
+      "return_offset": 0,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K3-00",
+      "cid": "K3.R1.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 10240,
+      "return_offset": 16384,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K3-00",
+      "cid": "K3.R2.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 20480,
+      "return_offset": 32768,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K3-00",
+      "cid": "K3.R3.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 30720,
+      "return_offset": 49152,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K4-00",
+      "cid": "K4.R0.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 0,
+      "return_offset": 0,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K4-00",
+      "cid": "K4.R1.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 10240,
+      "return_offset": 16384,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K4-00",
+      "cid": "K4.R2.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 20480,
+      "return_offset": 32768,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K4-00",
+      "cid": "K4.R3.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 30720,
+      "return_offset": 49152,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "cid": "K5.R0.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 0,
+      "return_offset": 0,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "cid": "K5.R1.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 10240,
+      "return_offset": 16384,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "cid": "K5.R2.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 20480,
+      "return_offset": 32768,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "cid": "K5.R3.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 30720,
+      "return_offset": 49152,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "cid": "K5.R4.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 40960,
+      "return_offset": 65536,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "cid": "K5.R5.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 51200,
+      "return_offset": 81920,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "cid": "K5.R6.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 61440,
+      "return_offset": 98304,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "cid": "K5.R7.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 71680,
+      "return_offset": 114688,
+      "history": 513,
+      "credit_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "cid": "K6.R0.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 0,
+      "return_offset": 0,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "cid": "K6.R1.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 10240,
+      "return_offset": 16384,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "cid": "K6.R2.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 20480,
+      "return_offset": 32768,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "cid": "K6.R3.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 30720,
+      "return_offset": 49152,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "cid": "K6.R4.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 40960,
+      "return_offset": 65536,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "cid": "K6.R5.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 51200,
+      "return_offset": 81920,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "cid": "K6.R6.L0",
+      "st": 0,
+      "sl": 1,
+      "source": 61440,
+      "return_offset": 98304,
+      "history": 2049,
+      "credit_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "cid": "K6.R7.L0",
+      "st": 3,
+      "sl": 1,
+      "source": 71680,
+      "return_offset": 114688,
+      "history": 2049,
+      "credit_end": 0
+    }
+  ],
+  "kv": [
+    {
+      "batch": "K1-00",
+      "page_checks": 5952,
+      "allocations": 48,
+      "logical_KV_write_B": 51806208,
+      "restores": 720,
+      "appends": 720,
+      "GQA": 720,
+      "drain_barriers": 720,
+      "released": 48,
+      "contexts": 48,
+      "descriptor_peak_B": 1496,
+      "status": "PASS",
+      "resident_end": 0
+    },
+    {
+      "batch": "K2-00",
+      "page_checks": 15168,
+      "allocations": 48,
+      "logical_KV_write_B": 202801152,
+      "restores": 720,
+      "appends": 720,
+      "GQA": 720,
+      "drain_barriers": 720,
+      "released": 48,
+      "contexts": 48,
+      "descriptor_peak_B": 4568,
+      "status": "PASS",
+      "resident_end": 0
+    },
+    {
+      "batch": "K3-00",
+      "page_checks": 23808,
+      "allocations": 192,
+      "logical_KV_write_B": 207224832,
+      "restores": 2880,
+      "appends": 2880,
+      "GQA": 2880,
+      "drain_barriers": 2880,
+      "released": 192,
+      "contexts": 192,
+      "descriptor_peak_B": 2992,
+      "status": "PASS",
+      "resident_end": 0
+    },
+    {
+      "batch": "K4-00",
+      "page_checks": 60672,
+      "allocations": 192,
+      "logical_KV_write_B": 811204608,
+      "restores": 2880,
+      "appends": 2880,
+      "GQA": 2880,
+      "drain_barriers": 2880,
+      "released": 192,
+      "contexts": 192,
+      "descriptor_peak_B": 9136,
+      "status": "PASS",
+      "resident_end": 0
+    },
+    {
+      "batch": "K5-00",
+      "page_checks": 47616,
+      "allocations": 384,
+      "logical_KV_write_B": 414449664,
+      "restores": 5760,
+      "appends": 5760,
+      "GQA": 5760,
+      "drain_barriers": 5760,
+      "released": 384,
+      "contexts": 384,
+      "descriptor_peak_B": 5984,
+      "status": "PASS",
+      "resident_end": 0
+    },
+    {
+      "batch": "K6-00",
+      "page_checks": 121344,
+      "allocations": 384,
+      "logical_KV_write_B": 1622409216,
+      "restores": 5760,
+      "appends": 5760,
+      "GQA": 5760,
+      "drain_barriers": 5760,
+      "released": 384,
+      "contexts": 384,
+      "descriptor_peak_B": 18272,
+      "status": "PASS",
+      "resident_end": 0
+    }
+  ],
+  "worker_query_peak_B": 2048,
+  "rf_limit_B": 4096,
+  "VTB": "drained per context"
+}

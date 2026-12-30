@@ -1,0 +1,51 @@
+status: ARCHITECTURAL_ASSUMPTION
+reference: strict blocking, three B3 sensitivities
+clocks_ps:
+  HBM: 769
+  ATT: 2000
+  EXP: 1000
+queue:
+  reference: 1
+  sweep:
+  - 1
+  basis: one active transaction including result ACK
+  description_B: 64
+wire:
+  logical_header_B: 32
+  alignment_B: 32
+  header_sweep_B:
+  - 16
+  - 32
+  - 64
+  endpoint_B: 512
+  basis: dedicated Slice peripheral
+  receive_slots_per_slice: 1
+  gpu_shared_ports: 1
+  fragmentation: ordered streaming and immediate consumption
+  candidate_payload_B:
+    B: 512
+    C: 512
+    D: 512
+    E: 512
+  physical_credit: 1
+GPU:
+  reference: steady BF16 (original training keys)
+  interpolation_error_percent:
+  - 6.815424686001599
+  - 26.578647237916165
+  - 93.19938823476491
+  missing: exploratory grid only
+capacity:
+  scenarios:
+  - conservative
+  - reference
+  - optimistic
+  additional_pressure_B:
+  - 0
+  - 160759808
+  - 1168588800
+  basis: FINAL workspace_capacity_sensitivity.csv K6
+fast:
+  exact: local only
+  approximate: see validation_plan.yaml
+physical: run03 peripheral candidate

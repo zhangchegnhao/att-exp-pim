@@ -1,0 +1,12 @@
+scope: MOCK
+purpose: dependency and byte accounting tests only
+resources: [GPU, ATT, EXP, controller, TSV, IO, command, staging]
+link: {enabled: true, resources: [controller, TSV, IO, command, staging], alignment: 32, setup_ns: 1, B_per_ns: 1, sync_ns: 1}
+paths: [Normal-GPU, GPU-ATT, ATT-GPU, GPU-EXP, EXP-GPU]
+local_duration_ns: 1
+operators: [Embedding, Norm1, QKV, QK-Norm, RoPE, CausalAttention, O, Add1, Norm2, Router-TopK, HotFFN, Combine, Add2, FinalNorm, LMHead, Sampling]
+placement: {0: GPU, 1: GPU, 2: GPU, 3: GPU, 4: EXP, 5: EXP, 6: EXP, 7: EXP}
+mock_weight_bytes_per_op: 64
+mock_kv_bytes_per_token: 32
+mock_vector_bytes: 32
+mock_bank_capacity: 1048576

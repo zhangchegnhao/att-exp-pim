@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "changed_addresses": 0,
+  "checked_matrix_spans": 18432,
+  "kv_ranges": 9984,
+  "normal_segments": 8364,
+  "max_exclusive_offsets": {
+    "EXP": 14155776,
+    "ATT": 2162688,
+    "Normal": 16760832
+  },
+  "immutable": {
+    "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00B-FINAL/run01/cold_expert_placement.csv": "390e5323e427975c909200d6a5aef5e790524c7e14302438a263ec9d7debcf6e",
+    "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00B-FINAL/run01/kv_cache_mapping.csv": "1adcb88a99858508873c182410bc0679750dd22fe8a3b4e4df751fc66d17437c",
+    "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00B-FINAL/run01/hot_cold_classification.csv": "ebe489bed5ae206007acfaf3b5e470161e04d1aa3355548c756dfc3dbf8245a1",
+    "/home/ubuntu22/att-exp/sys-exp/experiments/SYS-EXP-00C/run02/normal_tensor_address_bindings.csv": "a1b21e30ea4e405e4b204c1c0f81d8de1858e2d40652e588120600c53af092df",
+    "expert_die_sim/placement.py": "8b3d50fa8eabd32d0d675a9585aa46bac8ca1aded29b8f6c8f2b4700f9d86824"
+  }
+}

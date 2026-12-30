@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "bank_checks": {
+    "bank_capacity_validation.csv": 221184,
+    "runtime_bank_watermarks.csv": 221184
+  },
+  "normal_min_free_B": 1713307648,
+  "normal_global_pressure_remaining_B": [
+    1713307648,
+    1552547840,
+    544718848
+  ],
+  "endpoint_total_B": 5111808,
+  "scope": "fixed die proxy, same E3 and Normal offsets, pressure only aggregate",
+  "binding_count": 396,
+  "before_gpu_scratch_normal_min_B": 1730101248,
+  "normal_checks": 110592,
+  "scratch_ranges": 135,
+  "gpu_scratch": "position followed by index temps, private across whole step. extend GPU credit descriptor lifetime to [2,8), disjoint new_normal."
+}

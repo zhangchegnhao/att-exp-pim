@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "7e43482f7b5a91cecabd1f7e0ea5e8af08a335feb833256a77e4c8d77bb5ed9c",
+  "cases": 30,
+  "blind_waves": 696,
+  "EXP_pairs": {
+    "preserved": 8,
+    "tie_split": 16,
+    "inverted": 8
+  },
+  "status": "PASS",
+  "layers": 4608,
+  "boundaries": 4512,
+  "cold_rows": 711123,
+  "queued_casts": 262,
+  "replay_executed": false
+}

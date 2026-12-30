@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "events": 1165083,
+  "batches": [
+    {
+      "batch": "K1-00",
+      "events": 37550,
+      "barriers": 768,
+      "steps": 16,
+      "total_ps": 4127012385608,
+      "intervals_sha256": "a06dffc2b1315bdaf41301d4fb871f2442c232de54eea1ba9cdaf6e7d54dee1b"
+    },
+    {
+      "batch": "K2-00",
+      "events": 160390,
+      "barriers": 768,
+      "steps": 16,
+      "total_ps": 49036308843608,
+      "intervals_sha256": "0ab42d8e6f1d3bce3a051f8f82e3ba022305ef4fec3f705a67ff9e46d7846c5e"
+    },
+    {
+      "batch": "K3-00",
+      "events": 79769,
+      "barriers": 768,
+      "steps": 16,
+      "total_ps": 13652371043920,
+      "intervals_sha256": "89b48a20a66168db5ef475dd5ed2e462063b5eb6bacebe8460a189e302a89f0c"
+    },
+    {
+      "batch": "K4-00",
+      "events": 251634,
+      "barriers": 768,
+      "steps": 16,
+      "total_ps": 68615637975903,
+      "intervals_sha256": "2736641caf13daf8ad08bbe209d4666d7b5ea0f0d9af2fb8ff41bfe4aaedd625"
+    },
+    {
+      "batch": "K5-00",
+      "events": 126694,
+      "barriers": 768,
+      "steps": 16,
+      "total_ps": 25293987617025,
+      "intervals_sha256": "1218ca57363170ad3ee28c8494257ffe6a49a52559009697002fbd960e579c2b"
+    },
+    {
+      "batch": "K6-00",
+      "events": 509046,
+      "barriers": 768,
+      "steps": 16,
+      "total_ps": 151576592613686,
+      "intervals_sha256": "bad8d5653a72e0de5b72fc935b00d33f300a286f0212c20a32e1d9c3de5af60c"
+    }
+  ]
+}

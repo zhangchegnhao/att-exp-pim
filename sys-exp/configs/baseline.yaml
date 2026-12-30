@@ -1,0 +1,13 @@
+name: Hetero-PIM-Base-v1
+status: NO-GO
+scheduling: layer_wise_blocking
+execution: isolated_diagnostics_only
+additional_system_optimization: false
+model: configs/qwen3_30b_a3b.yaml
+attention: att_dram/results/ATT-EXP-06/20261224T102857833884Z/final_att_dram.yaml
+expert_candidates: results/expert_v4_phase_b/20261215T144924626842343Z/candidate_architectures.csv
+diagnostic_fixture: Balanced
+hot_cold_partition: null
+gpu_operator_profile: null
+B: [[1,1,128,2],[1,4,128,4],[2,1,256,8],[2,4,256,8],[48,1,512,8],[48,4,512,8]]
+F: {batch_sizes: [1,4,8], input_lengths: [512,2048], output_length: 16}

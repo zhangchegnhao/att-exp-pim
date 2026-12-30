@@ -1,0 +1,16 @@
+{
+  "stack_count": 6,
+  "channels_per_stack": 16,
+  "PC_per_channel": 2,
+  "slices_per_channel": 4,
+  "banks_per_slice": 16,
+  "ECG_per_EXP": 4,
+  "credit_per_slice": 1,
+  "active_context_per_ATT": 1,
+  "per_layer_peak_EXP_slices": 2,
+  "per_kind_total_slices": 96,
+  "physical": "CA and refresh per channel, DQ/TSV per PC, S0 per ATT slice, L32 per bank, shared GPU and stack ports",
+  "B1": "fixed head per slice; two independent channels maximum, no simultaneous transfer or same-channel PU pair",
+  "domain": "hbm_domain/topology.yaml + runtime_00c_run03/contract.py",
+  "frozen": "87ac0dfaafbffca80dd858fd3588ce7b3bec4d96feaf15471f39897660a04796"
+}

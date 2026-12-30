@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "cases": {
+    "bypass": {
+      "records": 1,
+      "pages": 64,
+      "first_core_ps": 273852000,
+      "latch_peak": 1,
+      "wait": 0
+    },
+    "train": {
+      "records": 5,
+      "pages": 320,
+      "first_core_ps": 273898000,
+      "latch_peak": 1,
+      "wait": 0
+    },
+    "slow": {
+      "records": 1,
+      "pages": 64,
+      "first_core_ps": 278608000,
+      "latch_peak": 2,
+      "wait": 8192
+    },
+    "blind": {
+      "records": 14,
+      "pages": 1408,
+      "first_core_ps": 273296000,
+      "latch_peak": 1,
+      "wait": 0
+    },
+    "extra": {
+      "records": 30,
+      "pages": 320,
+      "first_core_ps": 274788000,
+      "latch_peak": 1,
+      "wait": 0
+    }
+  },
+  "original_equals_bypass": true,
+  "normal_minus_original_ps": 46000,
+  "slow_minus_normal_ps": 4710000,
+  "verified_segment_acks": 1632,
+  "detail_fast_identical_tasks": 67,
+  "lengths": [
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    2049,
+    2050,
+    2051,
+    2052,
+    2053,
+    2054,
+    2055,
+    2056,
+    2057,
+    2058,
+    2059,
+    2060,
+    2061,
+    2062,
+    2063
+  ],
+  "vtb_drain": true
+}

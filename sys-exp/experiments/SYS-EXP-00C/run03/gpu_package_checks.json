@@ -1,0 +1,41 @@
+{
+  "targets": {
+    "status": "CPU_CHECK_ONLY",
+    "passed": 1304,
+    "operators": [
+      "ColdInputCast",
+      "DispatchIndices",
+      "KVToATT",
+      "PositionEmbedding",
+      "QKVToATT",
+      "RouterWeightCast",
+      "RouterWeightWiden"
+    ]
+  },
+  "holdout": {
+    "status": "CPU_CHECK_ONLY",
+    "passed": 7,
+    "operators": [
+      "ColdInputCast",
+      "DispatchIndices",
+      "KVToATT",
+      "PositionEmbedding",
+      "QKVToATT",
+      "RouterWeightCast",
+      "RouterWeightWiden"
+    ]
+  },
+  "reference": {
+    "batches": [
+      "K1-00",
+      "K2-00",
+      "K3-00",
+      "K4-00",
+      "K5-00",
+      "K6-00"
+    ],
+    "requests": 26,
+    "GPU": false
+  },
+  "CUDA": "NOT_RUN"
+}

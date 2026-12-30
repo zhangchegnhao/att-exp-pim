@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "blocked_credit_requests": 18,
+  "segments": 32,
+  "negative": [
+    "offset",
+    "incomplete",
+    "duplicate",
+    "invisible",
+    "holding port",
+    "wrong producer ACK",
+    "TX full",
+    "early GPU release",
+    "stale ACK",
+    "wrong scatter",
+    "replayed uid"
+  ]
+}

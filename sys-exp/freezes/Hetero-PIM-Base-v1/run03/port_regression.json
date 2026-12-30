@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "wire_intervals": 1953,
+  "producer_ACKs_checked": 4480,
+  "stress_cases": 9,
+  "rejected": [
+    "queue full",
+    "pre-ACK retire",
+    "overlap",
+    "VTB dirty"
+  ],
+  "scope": "single-message exclusive service excluding PU. Native output ledger separately. Queue stress only outside baseline."
+}

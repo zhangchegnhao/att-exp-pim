@@ -1,0 +1,22 @@
+{
+  "scope": "same layer and generation step; B1 strictly non-pipelined",
+  "required": [
+    "KV visibility and attention of own request",
+    "O, residual, norm, router, top-8, gather",
+    "Hot before Cold in B1",
+    "all expert returns before scatter and weighted combine",
+    "next step consumes sampled token"
+  ],
+  "forbidden": [
+    "same token ATT and dependent EXP",
+    "unproduced routing",
+    "reuse of live scratch",
+    "second active credit or context"
+  ],
+  "candidate_layer_steps": 817,
+  "co_ready_pairs": 0,
+  "actual_overlap_ps": 0,
+  "conditional": "different request IDs only. No timing claim for splitting a mixed group or batch kernel.",
+  "upper_bound": "sum over candidate layer-steps of min(B1 ATT core union, B1 EXP core union) for fixed durations only. Includes KV stores in Prefill. Ignores microbatch costs and extra conflicts. Excludes cross-layer and cross-step overlap.",
+  "witnesses": "distinct_request_witnesses.csv"
+}

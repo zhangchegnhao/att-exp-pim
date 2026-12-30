@@ -1,0 +1,1093 @@
+{
+  "scope": "architecture simulation",
+  "cases": [
+    {
+      "group": "A",
+      "case": "normal",
+      "scope": "two PUs / same-stack joint replay",
+      "tasks": 36,
+      "messages": 72,
+      "wire_fragments": 864,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 17919936,
+      "busy_ps": 13892071000,
+      "raw_evidence": [
+        {
+          "group": "A",
+          "case": "normal",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 88435,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 0,
+              "local_busy_ps": 48000,
+              "command_busy_ps": 3076,
+              "queue_to_issue_ps": 2436192,
+              "arbitration_ps": 133806,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "A",
+      "case": "conflict",
+      "scope": "two PUs / same-stack joint replay",
+      "tasks": 18,
+      "messages": 36,
+      "wire_fragments": 432,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 8959968,
+      "busy_ps": 6962042000,
+      "raw_evidence": [
+        {
+          "group": "A",
+          "case": "conflict",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 1149655,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 48,
+              "PRE": 46,
+              "local_busy_ps": 48000,
+              "command_busy_ps": 109198,
+              "queue_to_issue_ps": 27905472,
+              "arbitration_ps": 2185498,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "A",
+      "case": "late",
+      "scope": "two PUs / same-stack joint replay",
+      "tasks": 18,
+      "messages": 36,
+      "wire_fragments": 432,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 8959968,
+      "busy_ps": 6975776000,
+      "raw_evidence": [
+        {
+          "group": "A",
+          "case": "late",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 1405655,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 48,
+              "PRE": 46,
+              "local_busy_ps": 48000,
+              "command_busy_ps": 109198,
+              "queue_to_issue_ps": 27905472,
+              "arbitration_ps": 2185498,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "B",
+      "case": "normal",
+      "scope": "credit exclusion / BG heads only",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 48,
+      "credit_pregrant_wait_ps": 388966104,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 771833000,
+      "raw_evidence": [
+        {
+          "group": "B",
+          "case": "normal",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 89204,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 0,
+              "local_busy_ps": 48000,
+              "command_busy_ps": 3076,
+              "queue_to_issue_ps": 2011704,
+              "arbitration_ps": 135344,
+              "rejected": 53
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "B",
+      "case": "conflict",
+      "scope": "credit exclusion / BG heads only",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 48,
+      "credit_pregrant_wait_ps": 394943000,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 779104000,
+      "raw_evidence": [
+        {
+          "group": "B",
+          "case": "conflict",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 1150424,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 48,
+              "PRE": 46,
+              "local_busy_ps": 48000,
+              "command_busy_ps": 109198,
+              "queue_to_issue_ps": 24897144,
+              "arbitration_ps": 2187036,
+              "rejected": 473
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "B",
+      "case": "late",
+      "scope": "credit exclusion / BG heads only",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 48,
+      "credit_pregrant_wait_ps": 393464000,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 780277000,
+      "raw_evidence": [
+        {
+          "group": "B",
+          "case": "late",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 1406424,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 48,
+              "PRE": 46,
+              "local_busy_ps": 48000,
+              "command_busy_ps": 109198,
+              "queue_to_issue_ps": 24897144,
+              "arbitration_ps": 2187036,
+              "rejected": 473
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "C",
+      "case": "normal",
+      "scope": "two stacks / independent EXP stimuli from L0 and L8",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 48,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 995552,
+      "busy_ps": 771421000,
+      "raw_evidence": [],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "C",
+      "case": "conflict",
+      "scope": "two stacks / independent EXP stimuli from L0 and L8",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 48,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 995552,
+      "busy_ps": 771754000,
+      "raw_evidence": [],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "C",
+      "case": "late",
+      "scope": "two stacks / independent EXP stimuli from L0 and L8",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 48,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 995552,
+      "busy_ps": 773616000,
+      "raw_evidence": [],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "D",
+      "case": "normal",
+      "scope": "two ATT stacks / one active per Slice",
+      "tasks": 34,
+      "messages": 68,
+      "wire_fragments": 1768,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 73454960,
+      "busy_ps": 12412744000,
+      "raw_evidence": [
+        {
+          "group": "D",
+          "case": "normal",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 158414,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 0,
+              "local_busy_ps": 192000,
+              "command_busy_ps": 3076,
+              "queue_to_issue_ps": 4006490,
+              "arbitration_ps": 266074,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "D",
+      "case": "conflict",
+      "scope": "two ATT stacks / one active per Slice",
+      "tasks": 10,
+      "messages": 20,
+      "wire_fragments": 520,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 21604400,
+      "busy_ps": 5761452000,
+      "raw_evidence": [
+        {
+          "group": "D",
+          "case": "conflict",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 1152731,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 48,
+              "PRE": 46,
+              "local_busy_ps": 192000,
+              "command_busy_ps": 109198,
+              "queue_to_issue_ps": 27905472,
+              "arbitration_ps": 2185498,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "D",
+      "case": "late",
+      "scope": "two ATT stacks / one active per Slice",
+      "tasks": 10,
+      "messages": 20,
+      "wire_fragments": 520,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 21604400,
+      "busy_ps": 5834260000,
+      "raw_evidence": [
+        {
+          "group": "D",
+          "case": "late",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 1408731,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 48,
+              "PRE": 46,
+              "local_busy_ps": 192000,
+              "command_busy_ps": 109198,
+              "queue_to_issue_ps": 27905472,
+              "arbitration_ps": 2185498,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "E",
+      "case": "normal",
+      "scope": "context switch after drain",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 104,
+      "credit_pregrant_wait_ps": 284844208,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 548878000,
+      "raw_evidence": [
+        {
+          "group": "E",
+          "case": "normal",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 302217,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 0,
+              "local_busy_ps": 192000,
+              "command_busy_ps": 3076,
+              "queue_to_issue_ps": 6413460,
+              "arbitration_ps": 548297,
+              "rejected": 144
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "E",
+      "case": "conflict",
+      "scope": "context switch after drain",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 104,
+      "credit_pregrant_wait_ps": 285854000,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 552014000,
+      "raw_evidence": [
+        {
+          "group": "E",
+          "case": "conflict",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 1158114,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 48,
+              "PRE": 46,
+              "local_busy_ps": 192000,
+              "command_busy_ps": 109198,
+              "queue_to_issue_ps": 24900220,
+              "arbitration_ps": 2190881,
+              "rejected": 482
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "E",
+      "case": "late",
+      "scope": "context switch after drain",
+      "tasks": 2,
+      "messages": 4,
+      "wire_fragments": 104,
+      "credit_pregrant_wait_ps": 291158000,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 564260000,
+      "raw_evidence": [
+        {
+          "group": "E",
+          "case": "late",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 1414114,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 48,
+              "PRE": 46,
+              "local_busy_ps": 192000,
+              "command_busy_ps": 109198,
+              "queue_to_issue_ps": 24900220,
+              "arbitration_ps": 2190881,
+              "rejected": 482
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "pu_joint.csv / ack_joint.csv"
+    },
+    {
+      "group": "F",
+      "case": "normal",
+      "scope": "local requests only",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "F",
+          "case": "normal",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 542914,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 0,
+              "local_busy_ps": 120000,
+              "command_busy_ps": 3076,
+              "queue_to_issue_ps": 7640015,
+              "arbitration_ps": 568291,
+              "rejected": 0
+            },
+            {
+              "begin": 542914,
+              "finish": 548297,
+              "completed": 1,
+              "refresh": 0,
+              "ACT": 0,
+              "PRE": 0,
+              "local_busy_ps": 4000,
+              "command_busy_ps": 0,
+              "queue_to_issue_ps": 769,
+              "arbitration_ps": 0,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "controller_fast.csv"
+    },
+    {
+      "group": "F",
+      "case": "conflict",
+      "scope": "local requests only",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "F",
+          "case": "conflict",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 542914,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 0,
+              "local_busy_ps": 120000,
+              "command_busy_ps": 3076,
+              "queue_to_issue_ps": 7038657,
+              "arbitration_ps": 569829,
+              "rejected": 76
+            },
+            {
+              "begin": 542914,
+              "finish": 548297,
+              "completed": 1,
+              "refresh": 0,
+              "ACT": 0,
+              "PRE": 0,
+              "local_busy_ps": 4000,
+              "command_busy_ps": 0,
+              "queue_to_issue_ps": 769,
+              "arbitration_ps": 0,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "controller_fast.csv"
+    },
+    {
+      "group": "F",
+      "case": "late",
+      "scope": "local requests only",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "F",
+          "case": "late",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 798914,
+              "completed": 48,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 0,
+              "local_busy_ps": 120000,
+              "command_busy_ps": 3076,
+              "queue_to_issue_ps": 7038657,
+              "arbitration_ps": 569829,
+              "rejected": 76
+            },
+            {
+              "begin": 798914,
+              "finish": 804374,
+              "completed": 1,
+              "refresh": 0,
+              "ACT": 0,
+              "PRE": 0,
+              "local_busy_ps": 4000,
+              "command_busy_ps": 0,
+              "queue_to_issue_ps": 77,
+              "arbitration_ps": 0,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "BLOCKED",
+      "data": "controller_fast.csv"
+    },
+    {
+      "group": "G",
+      "case": "normal",
+      "scope": "GPU shared B3 FIFO",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "G",
+          "case": "normal",
+          "kind": "B3 fragment stress + independent PEI test",
+          "admitted": 2,
+          "poll_lag": 0,
+          "rejections": 0,
+          "max_queue": 58444,
+          "credit_end": 0
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "bus_fast.csv"
+    },
+    {
+      "group": "G",
+      "case": "conflict",
+      "scope": "GPU shared B3 FIFO",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "G",
+          "case": "conflict",
+          "kind": "B3 fragment stress + independent PEI test",
+          "admitted": 9,
+          "poll_lag": 0,
+          "rejections": 2,
+          "max_queue": 409108,
+          "credit_end": 0
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "bus_fast.csv"
+    },
+    {
+      "group": "G",
+      "case": "late",
+      "scope": "GPU shared B3 FIFO",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "G",
+          "case": "late",
+          "kind": "B3 fragment stress + independent PEI test",
+          "admitted": 9,
+          "poll_lag": 256000,
+          "rejections": 2,
+          "max_queue": 409108,
+          "credit_end": 0
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "bus_fast.csv"
+    },
+    {
+      "group": "H",
+      "case": "normal",
+      "scope": "finite FIFO + PEI checks",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "H",
+          "case": "normal",
+          "kind": "B3 fragment stress + independent PEI test",
+          "admitted": 2,
+          "poll_lag": 0,
+          "rejections": 0,
+          "max_queue": 58444,
+          "credit_end": 0
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "bus_fast.csv"
+    },
+    {
+      "group": "H",
+      "case": "conflict",
+      "scope": "finite FIFO + PEI checks",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "H",
+          "case": "conflict",
+          "kind": "B3 fragment stress + independent PEI test",
+          "admitted": 5,
+          "poll_lag": 0,
+          "rejections": 2,
+          "max_queue": 175332,
+          "credit_end": 0
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "bus_fast.csv"
+    },
+    {
+      "group": "H",
+      "case": "late",
+      "scope": "finite FIFO + PEI checks",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "H",
+          "case": "late",
+          "kind": "B3 fragment stress + independent PEI test",
+          "admitted": 5,
+          "poll_lag": 256000,
+          "rejections": 2,
+          "max_queue": 175332,
+          "credit_end": 0
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "bus_fast.csv"
+    },
+    {
+      "group": "I",
+      "case": "normal",
+      "scope": "refresh boundary + RAW",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "I",
+          "case": "normal",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 3891140,
+              "finish": 4334084,
+              "completed": 2,
+              "refresh": 32,
+              "ACT": 2,
+              "PRE": 1,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 28453,
+              "queue_to_issue_ps": 853590,
+              "arbitration_ps": 40757,
+              "rejected": 0
+            },
+            {
+              "begin": 4334084,
+              "finish": 4346388,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 0,
+              "PRE": 0,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 0,
+              "queue_to_issue_ps": 6921,
+              "arbitration_ps": 4614,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "controller_fast.csv"
+    },
+    {
+      "group": "I",
+      "case": "conflict",
+      "scope": "refresh boundary + RAW",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "I",
+          "case": "conflict",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 3891140,
+              "finish": 4334084,
+              "completed": 2,
+              "refresh": 32,
+              "ACT": 2,
+              "PRE": 1,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 28453,
+              "queue_to_issue_ps": 853590,
+              "arbitration_ps": 40757,
+              "rejected": 0
+            },
+            {
+              "begin": 4334084,
+              "finish": 4418674,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 2,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 4614,
+              "queue_to_issue_ps": 109198,
+              "arbitration_ps": 74593,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "controller_fast.csv"
+    },
+    {
+      "group": "I",
+      "case": "late",
+      "scope": "refresh boundary + RAW",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "I",
+          "case": "late",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 3891140,
+              "finish": 4590084,
+              "completed": 2,
+              "refresh": 32,
+              "ACT": 2,
+              "PRE": 1,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 28453,
+              "queue_to_issue_ps": 853590,
+              "arbitration_ps": 40757,
+              "rejected": 0
+            },
+            {
+              "begin": 4590084,
+              "finish": 4930751,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 2,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 4614,
+              "queue_to_issue_ps": 107814,
+              "arbitration_ps": 74593,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "controller_fast.csv"
+    },
+    {
+      "group": "J",
+      "case": "normal",
+      "scope": "continuous bank state + RAW",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "J",
+          "case": "normal",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 42295,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 1,
+              "PRE": 0,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 1538,
+              "queue_to_issue_ps": 52292,
+              "arbitration_ps": 34605,
+              "rejected": 0
+            },
+            {
+              "begin": 42295,
+              "finish": 54599,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 0,
+              "PRE": 0,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 0,
+              "queue_to_issue_ps": 6921,
+              "arbitration_ps": 4614,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "controller_fast.csv"
+    },
+    {
+      "group": "J",
+      "case": "conflict",
+      "scope": "continuous bank state + RAW",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "J",
+          "case": "conflict",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 42295,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 1,
+              "PRE": 0,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 1538,
+              "queue_to_issue_ps": 52292,
+              "arbitration_ps": 34605,
+              "rejected": 0
+            },
+            {
+              "begin": 42295,
+              "finish": 126116,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 2,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 4614,
+              "queue_to_issue_ps": 109198,
+              "arbitration_ps": 74593,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "controller_fast.csv"
+    },
+    {
+      "group": "J",
+      "case": "late",
+      "scope": "continuous bank state + RAW",
+      "tasks": 0,
+      "messages": 0,
+      "wire_fragments": 0,
+      "credit_pregrant_wait_ps": 0,
+      "ingress_serial_wait_ps": 0,
+      "busy_ps": 0,
+      "raw_evidence": [
+        {
+          "group": "J",
+          "case": "late",
+          "kind": "controller",
+          "intervals": [
+            {
+              "begin": 0,
+              "finish": 298295,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 1,
+              "PRE": 0,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 1538,
+              "queue_to_issue_ps": 52292,
+              "arbitration_ps": 34605,
+              "rejected": 0
+            },
+            {
+              "begin": 298295,
+              "finish": 638193,
+              "completed": 2,
+              "refresh": 0,
+              "ACT": 2,
+              "PRE": 2,
+              "local_busy_ps": 8000,
+              "command_busy_ps": 4614,
+              "queue_to_issue_ps": 107814,
+              "arbitration_ps": 74593,
+              "rejected": 0
+            }
+          ]
+        }
+      ],
+      "check": "PASS",
+      "parallel_scope": "restricted",
+      "data": "controller_fast.csv"
+    }
+  ],
+  "detailed_fast_equal": 142,
+  "fast_observer_equal": 288,
+  "joint_returns_checked": 21233664,
+  "pu_transactions": 1830,
+  "verified_producer_acks": 5312,
+  "controller_records": 747,
+  "bus_records": 32,
+  "groups": "C uses simultaneous independent layers only as synthetic releases. Conflict = common ingress/ordered egress for PU pairs; extra controller row alternation in A/B/D/E. No same-layer cross-stack EXP assumed.",
+  "blocked": [
+    "two PEI owners per Slice",
+    "two live contexts on same Slice",
+    "same channel simultaneous full ATT and EXP",
+    "GPU weight-bank interference"
+  ]
+}

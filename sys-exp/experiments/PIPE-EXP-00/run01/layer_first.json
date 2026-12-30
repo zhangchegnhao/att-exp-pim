@@ -1,0 +1,104 @@
+[
+  {
+    "batch": "K1-00",
+    "grade": "EXPLORATORY_CONDITIONAL_MODEL_RESULT",
+    "steps_ps": [
+      121308682988,
+      2503521459
+    ],
+    "total_ps": 123812204447,
+    "waves_incl_gpu": 533,
+    "fragments": 13812,
+    "GPU": 200,
+    "gpu_ps": 16954957119,
+    "PAGE": 64,
+    "grant": 553,
+    "EXP": 488,
+    "ATT": 1
+  },
+  {
+    "batch": "K2-00",
+    "grade": "EXPLORATORY_CONDITIONAL_MODEL_RESULT",
+    "steps_ps": [
+      332651827626,
+      2629585996
+    ],
+    "total_ps": 335281413622,
+    "waves_incl_gpu": 1261,
+    "fragments": 45036,
+    "GPU": 207,
+    "gpu_ps": 15600085537,
+    "PAGE": 256,
+    "grant": 1790,
+    "EXP": 1533,
+    "ATT": 1
+  },
+  {
+    "batch": "K3-00",
+    "grade": "EXPLORATORY_CONDITIONAL_MODEL_RESULT",
+    "steps_ps": [
+      252099093624,
+      4588793443
+    ],
+    "total_ps": 256687887067,
+    "waves_incl_gpu": 953,
+    "fragments": 34224,
+    "GPU": 223,
+    "gpu_ps": 16939815741,
+    "PAGE": 256,
+    "grant": 1336,
+    "EXP": 1076,
+    "ATT": 4
+  },
+  {
+    "batch": "K4-00",
+    "grade": "EXPLORATORY_CONDITIONAL_MODEL_RESULT",
+    "steps_ps": [
+      1313183674211,
+      6138826856
+    ],
+    "total_ps": 1319322501067,
+    "waves_incl_gpu": 4000,
+    "fragments": 171216,
+    "GPU": 224,
+    "gpu_ps": 21399354217,
+    "PAGE": 1024,
+    "grant": 6788,
+    "EXP": 5760,
+    "ATT": 4
+  },
+  {
+    "batch": "K5-00",
+    "grade": "EXPLORATORY_CONDITIONAL_MODEL_RESULT",
+    "steps_ps": [
+      472694884133,
+      5996071891
+    ],
+    "total_ps": 478690956024,
+    "waves_incl_gpu": 1635,
+    "fragments": 68808,
+    "GPU": 223,
+    "gpu_ps": 17917712141,
+    "PAGE": 512,
+    "grant": 2687,
+    "EXP": 2167,
+    "ATT": 8
+  },
+  {
+    "batch": "K6-00",
+    "grade": "EXPLORATORY_CONDITIONAL_MODEL_RESULT",
+    "steps_ps": [
+      2694866855370,
+      9111210654
+    ],
+    "total_ps": 2703978066024,
+    "waves_incl_gpu": 7981,
+    "fragments": 359424,
+    "GPU": 228,
+    "gpu_ps": 29866165590,
+    "PAGE": 2048,
+    "grant": 14284,
+    "EXP": 12228,
+    "ATT": 8
+  }
+]

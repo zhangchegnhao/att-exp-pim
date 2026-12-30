@@ -1,0 +1,66 @@
+{
+  "name": "Hetero-PIM-Base-v1",
+  "date": "2026-12-29",
+  "authority": "研究者在 SYS-EXP FINAL FREEZE & PIPE-EXP-00 第 1、3、4 节明确批准。原候选状态文件作为历史保留。",
+  "FUNCTIONAL_ARCHITECTURE_FREEZE": "FROZEN",
+  "STRICT_BLOCKING_EXPLORATORY_BASELINE_FREEZE": "FROZEN",
+  "CONCURRENT_TIMING_MODEL_READINESS": "NOT_APPROVED",
+  "FORMAL_PERFORMANCE_READINESS": "NOT_APPROVED",
+  "configuration": "3cfa51cd9a4d2ab68f6ea696b0af57b3d296d2fc23d374b991d7f9b925290951",
+  "source_manifest": "13320cbd307ba119203c99a428097a533b4afedd0006ec96ed241b4e444510d5",
+  "scope": "freeze_scope.md",
+  "regression": {
+    "status": "PASS",
+    "history": {
+      "initial-att_dram-tests": 15,
+      "final-tests": 203,
+      "initial-tests": 203,
+      "final-att-extra": 12,
+      "initial-att-extra": 12,
+      "final-att_dram-tests": 15
+    },
+    "run02": "7738dee644e15a683e5b9512e053fda65faf1cf3e41f5eade6b7cfd2a247a467",
+    "repeat_files": 99,
+    "native_L1_L2_tasks": 74,
+    "tagged_rows": [
+      1,
+      46,
+      2226,
+      2903
+    ],
+    "port_checks": {
+      "status": "PASS",
+      "wire_intervals": 1953,
+      "producer_ACKs_checked": 4480,
+      "stress_cases": 9,
+      "rejected": [
+        "queue full",
+        "pre-ACK retire",
+        "overlap",
+        "VTB dirty"
+      ],
+      "scope": "single-message exclusive service excluding PU. Native output ledger separately. Queue stress only outside baseline."
+    },
+    "events": 1165083,
+    "artifacts": [
+      "functional_execution_validation_v3.json",
+      "att_context_on_demand_tests.json",
+      "synthetic_gqa.json",
+      "runtime_capacity_validation_v3.json",
+      "fast_system_mode_readiness.json",
+      "gpu_package_checks.json",
+      "independent_ledger_validation.json",
+      "source_protection.json"
+    ],
+    "scope": "run03 only, prior two 230-test epochs verified by provenance"
+  },
+  "rechecked": [
+    "delivery",
+    "99 deterministic hashes",
+    "event ledger",
+    "port arbitration",
+    "capacity",
+    "deployment",
+    "slot limits"
+  ]
+}

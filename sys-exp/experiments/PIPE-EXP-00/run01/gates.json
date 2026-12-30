@@ -1,0 +1,240 @@
+{
+  "restricted_wave_pass": true,
+  "general_concurrency": "NO_GO",
+  "stats": {
+    "all": {
+      "core_pct": {
+        "n": 1392,
+        "mean": 1.494520831156798,
+        "p95": 3.0613830613830606,
+        "maximum": 3.0613830613830606
+      },
+      "transaction_pct": {
+        "n": 1392,
+        "mean": 0.9065743798260437,
+        "p95": 2.077424449239973,
+        "maximum": 2.077424449239973
+      },
+      "cumulative_pct": {
+        "n": 1392,
+        "mean": 0.23413368607691334,
+        "p95": 0.29873819670760415,
+        "maximum": 0.7244859607626442
+      },
+      "local_busy_ps": {
+        "total": 32727552000,
+        "sum_abs": 0,
+        "pct": 0.0
+      },
+      "command_busy_ps": {
+        "total": 2126014312,
+        "sum_abs": 25618466,
+        "pct": 1.2049996961638516
+      },
+      "refresh": {
+        "total": 525308,
+        "sum_abs": 23036,
+        "pct": 4.385236851523297
+      },
+      "ACT": {
+        "total": 746964,
+        "sum_abs": 3842,
+        "pct": 0.5143487504083195
+      },
+      "PRE": {
+        "total": 745412,
+        "sum_abs": 4002,
+        "pct": 0.5368843002259154
+      },
+      "barrier_wait": {
+        "total": 50780000,
+        "sum_abs": 70820000,
+        "pct": 139.46435604568728
+      },
+      "tx_wait_cycles": {
+        "total": 196608,
+        "sum_abs": 0,
+        "pct": 0.0
+      },
+      "row_mismatch": 18,
+      "order_mismatch": 24
+    },
+    "EXP": {
+      "core_pct": {
+        "n": 64,
+        "mean": 0.4525474022598702,
+        "p95": 0.957127762141493,
+        "maximum": 0.9594754728209587
+      },
+      "transaction_pct": {
+        "n": 64,
+        "mean": 0.4325605610755359,
+        "p95": 0.9345299179961497,
+        "maximum": 0.934795580175618
+      },
+      "cumulative_pct": {
+        "n": 64,
+        "mean": 0.43614809768543483,
+        "p95": 0.7244859607626442,
+        "maximum": 0.7244859607626442
+      },
+      "local_busy_ps": {
+        "total": 18874368000,
+        "sum_abs": 0,
+        "pct": 0.0
+      },
+      "command_busy_ps": {
+        "total": 1566379176,
+        "sum_abs": 2374672,
+        "pct": 0.15160262830256113
+      },
+      "refresh": {
+        "total": 202752,
+        "sum_abs": 1536,
+        "pct": 0.7575757575757576
+      },
+      "ACT": {
+        "total": 611456,
+        "sum_abs": 592,
+        "pct": 0.09681808666527109
+      },
+      "PRE": {
+        "total": 611240,
+        "sum_abs": 752,
+        "pct": 0.1230285976048688
+      },
+      "barrier_wait": {
+        "total": 50780000,
+        "sum_abs": 70820000,
+        "pct": 139.46435604568728
+      },
+      "tx_wait_cycles": {
+        "total": 131072,
+        "sum_abs": 0,
+        "pct": 0.0
+      },
+      "row_mismatch": 16,
+      "order_mismatch": 24
+    },
+    "PAGE": {
+      "core_pct": {
+        "n": 1280,
+        "mean": 1.5886863768094854,
+        "p95": 3.0613830613830606,
+        "maximum": 3.0613830613830606
+      },
+      "transaction_pct": {
+        "n": 1280,
+        "mean": 0.9509106346478813,
+        "p95": 2.077424449239973,
+        "maximum": 2.077424449239973
+      },
+      "cumulative_pct": {
+        "n": 1280,
+        "mean": 0.22460408829658923,
+        "p95": 0.25235450374305746,
+        "maximum": 0.32042598907002784
+      },
+      "local_busy_ps": {
+        "total": 2621440000,
+        "sum_abs": 0,
+        "pct": 0.0
+      },
+      "command_busy_ps": {
+        "total": 163215636,
+        "sum_abs": 17622404,
+        "pct": 10.797007218107462
+      },
+      "refresh": {
+        "total": 139136,
+        "sum_abs": 20864,
+        "pct": 14.99540018399264
+      },
+      "ACT": {
+        "total": 24796,
+        "sum_abs": 684,
+        "pct": 2.758509437005969
+      },
+      "PRE": {
+        "total": 23516,
+        "sum_abs": 684,
+        "pct": 2.908657935022963
+      },
+      "barrier_wait": {
+        "total": 0,
+        "sum_abs": 0,
+        "pct": null
+      },
+      "tx_wait_cycles": {
+        "total": 0,
+        "sum_abs": 0,
+        "pct": null
+      },
+      "row_mismatch": 0,
+      "order_mismatch": 0
+    },
+    "ATT": {
+      "core_pct": {
+        "n": 48,
+        "mean": 0.37273751894770596,
+        "p95": 1.0145551267488395,
+        "maximum": 1.0145551267488395
+      },
+      "transaction_pct": {
+        "n": 48,
+        "mean": 0.35629267624438343,
+        "p95": 0.965304356838792,
+        "maximum": 0.9677382710256088
+      },
+      "cumulative_pct": {
+        "n": 48,
+        "mean": 0.21890374474086335,
+        "p95": 0.28425168312160576,
+        "maximum": 0.29641887712952286
+      },
+      "local_busy_ps": {
+        "total": 11231744000,
+        "sum_abs": 0,
+        "pct": 0.0
+      },
+      "command_busy_ps": {
+        "total": 396419500,
+        "sum_abs": 5621390,
+        "pct": 1.4180407371483996
+      },
+      "refresh": {
+        "total": 183420,
+        "sum_abs": 636,
+        "pct": 0.346745175008178
+      },
+      "ACT": {
+        "total": 110712,
+        "sum_abs": 2566,
+        "pct": 2.3177252691668473
+      },
+      "PRE": {
+        "total": 110656,
+        "sum_abs": 2566,
+        "pct": 2.318898207056102
+      },
+      "barrier_wait": {
+        "total": 0,
+        "sum_abs": 0,
+        "pct": null
+      },
+      "tx_wait_cycles": {
+        "total": 65536,
+        "sum_abs": 0,
+        "pct": 0.0
+      },
+      "row_mismatch": 2,
+      "order_mismatch": 0
+    }
+  },
+  "blind": 1392,
+  "train": 288,
+  "external_order": "PASS",
+  "independent_cores": "joint replay checked",
+  "queue": "B3 independently checked; no queued issue in B1",
+  "fallback": "Detailed only for bank queues, per-bank row state, asynchronous returns and same-channel competition"
+}

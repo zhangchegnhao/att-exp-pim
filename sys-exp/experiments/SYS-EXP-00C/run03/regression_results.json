@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "history": {
+    "initial-att_dram-tests": 15,
+    "final-tests": 203,
+    "initial-tests": 203,
+    "final-att-extra": 12,
+    "initial-att-extra": 12,
+    "final-att_dram-tests": 15
+  },
+  "run02": "7738dee644e15a683e5b9512e053fda65faf1cf3e41f5eade6b7cfd2a247a467",
+  "repeat_files": 99,
+  "native_L1_L2_tasks": 74,
+  "tagged_rows": [
+    1,
+    46,
+    2226,
+    2903
+  ],
+  "port_checks": {
+    "status": "PASS",
+    "wire_intervals": 1953,
+    "producer_ACKs_checked": 4480,
+    "stress_cases": 9,
+    "rejected": [
+      "queue full",
+      "pre-ACK retire",
+      "overlap",
+      "VTB dirty"
+    ],
+    "scope": "single-message exclusive service excluding PU. Native output ledger separately. Queue stress only outside baseline."
+  },
+  "events": 1165083,
+  "artifacts": [
+    "functional_execution_validation_v3.json",
+    "att_context_on_demand_tests.json",
+    "synthetic_gqa.json",
+    "runtime_capacity_validation_v3.json",
+    "fast_system_mode_readiness.json",
+    "gpu_package_checks.json",
+    "independent_ledger_validation.json",
+    "source_protection.json"
+  ],
+  "scope": "run03 only, prior two 230-test epochs verified by provenance"
+}

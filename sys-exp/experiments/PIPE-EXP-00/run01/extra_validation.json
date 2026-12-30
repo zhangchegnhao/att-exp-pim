@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "core_pct": {
+      "n": 43,
+      "mean": 0.6537808762257642,
+      "p95": 1.1626352218269285,
+      "maximum": 1.3261664652181482
+    },
+    "barrier_pct": {
+      "n": 43,
+      "mean": 0.5935631943064739,
+      "p95": 1.0575688434912855,
+      "maximum": 1.1568285111755117
+    },
+    "cumulative_pct": {
+      "n": 43,
+      "mean": 0.5299822505710357,
+      "p95": 0.8171687399859184,
+      "maximum": 1.1568285111755117
+    }
+  },
+  "passed": true,
+  "description": "additional release phases and actual dispatch prefixes. Only PU and B3, excludes GPU casts. No refit."
+}

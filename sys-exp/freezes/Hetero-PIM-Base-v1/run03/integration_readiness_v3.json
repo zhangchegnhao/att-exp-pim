@@ -1,0 +1,61 @@
+{
+  "frozen": false,
+  "review": "PENDING",
+  "decisions": [
+    {
+      "item": "EXP_ENDPOINT_IMPLEMENTATION",
+      "decision": "GO",
+      "basis": "逐行、四 ECG、布局 B 分段重排、延迟 ACK 和 2903 行最大组通过"
+    },
+    {
+      "item": "ATT_ENDPOINT_IMPLEMENTATION",
+      "decision": "GO",
+      "basis": "按需交付，1/2/4 Context、RAW、VTB 排空与 32 头回收通过"
+    },
+    {
+      "item": "ENDPOINT_PHYSICAL_RESOURCE_CLOSURE",
+      "decision": "GO",
+      "basis": "在已登记端口、地址、信用和容量的架构模型范围内闭合"
+    },
+    {
+      "item": "UPDATED_AREA_CAPACITY_VALIDATION",
+      "decision": "GO",
+      "basis": "三档面积代理检查通过，原 E3 和 KV 地址全部保留"
+    },
+    {
+      "item": "FULL_SYSTEM_FUNCTIONAL_EXECUTION",
+      "decision": "GO",
+      "basis": "六批真实路由与带标签载荷通过，无端点残留"
+    },
+    {
+      "item": "FUNCTIONAL_BASE_FREEZE",
+      "decision": "CONDITIONAL_GO",
+      "basis": "候选可提交研究者审批，需认可接口和物理代理假设"
+    },
+    {
+      "item": "STATE_AWARE_SYSTEM_MODEL_READINESS",
+      "decision": "CONDITIONAL_GO",
+      "basis": "只适用单信用严格阻塞和已验证工作负载族"
+    },
+    {
+      "item": "FULL_SYSTEM_EXPLORATORY_TIMING_EXECUTION",
+      "decision": "GO",
+      "basis": "完成六个代表批次，均为探索性条件结果"
+    },
+    {
+      "item": "CONDITIONAL_TIMING_BASE_FREEZE",
+      "decision": "CONDITIONAL_GO",
+      "basis": "须锁定假设、适用范围和误差口径后由研究者决定"
+    },
+    {
+      "item": "FORMAL_PERFORMANCE_READINESS",
+      "decision": "NO_GO",
+      "basis": "GPU 缺测、链路与外围端口未标定，缺少真实数值及系统外部验证"
+    },
+    {
+      "item": "PIPE_EXP_IMPLEMENTATION_READINESS",
+      "decision": "NO_GO",
+      "basis": "未验证重叠、争用和队列行为，未授权启动"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "batches": 6,
+  "steps": 96,
+  "combines": 4608,
+  "identical_GPU_calls": true,
+  "identical_node_endpoint_multiplicity": true,
+  "wire_bytes": 13290002688,
+  "B1_events": 1165083
+}

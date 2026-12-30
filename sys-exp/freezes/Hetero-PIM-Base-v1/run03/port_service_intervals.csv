@@ -1,0 +1,1954 @@
+scenario,op,uid,port,i,action,begin_ps,end_ps
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,B,0,116888
+conservative,PAGE,S0.D4.Slice1,control,0,decode,116888,118888
+conservative,PAGE,S0.D4.Slice1,control,0,stage,118888,150888
+conservative,PAGE,S0.D4.Slice1,control,0,drain,150888,182888
+conservative,PAGE,S0.D4.Slice1,rx,0,write RX,182888,214888
+conservative,PAGE,S0.D4.Slice1,control,0,ACK commit,214888,216888
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,B,216888,333776
+conservative,PAGE,S0.D4.Slice1,control,1,decode,333776,335776
+conservative,PAGE,S0.D4.Slice1,control,1,stage,335776,367776
+conservative,PAGE,S0.D4.Slice1,control,1,drain,367776,399776
+conservative,PAGE,S0.D4.Slice1,rx,1,write RX,399776,431776
+conservative,PAGE,S0.D4.Slice1,control,1,ACK commit,431776,433776
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,B,433776,550664
+conservative,PAGE,S0.D4.Slice1,control,2,decode,550664,552664
+conservative,PAGE,S0.D4.Slice1,control,2,stage,552664,584664
+conservative,PAGE,S0.D4.Slice1,control,2,drain,584664,616664
+conservative,PAGE,S0.D4.Slice1,rx,2,write RX,616664,648664
+conservative,PAGE,S0.D4.Slice1,control,2,ACK commit,648664,650664
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,B,650664,767552
+conservative,PAGE,S0.D4.Slice1,control,3,decode,767552,769552
+conservative,PAGE,S0.D4.Slice1,control,3,stage,769552,801552
+conservative,PAGE,S0.D4.Slice1,control,3,drain,801552,833552
+conservative,PAGE,S0.D4.Slice1,rx,3,write RX,833552,865552
+conservative,PAGE,S0.D4.Slice1,control,3,ACK commit,865552,867552
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,B,867552,984440
+conservative,PAGE,S0.D4.Slice1,control,4,decode,984440,986440
+conservative,PAGE,S0.D4.Slice1,control,4,stage,986440,1018440
+conservative,PAGE,S0.D4.Slice1,control,4,drain,1018440,1050440
+conservative,PAGE,S0.D4.Slice1,rx,4,write RX,1050440,1082440
+conservative,PAGE,S0.D4.Slice1,control,4,ACK commit,1082440,1084440
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,B,1084440,1201328
+conservative,PAGE,S0.D4.Slice1,control,5,decode,1201328,1203328
+conservative,PAGE,S0.D4.Slice1,control,5,stage,1203328,1235328
+conservative,PAGE,S0.D4.Slice1,control,5,drain,1235328,1267328
+conservative,PAGE,S0.D4.Slice1,rx,5,write RX,1267328,1299328
+conservative,PAGE,S0.D4.Slice1,control,5,ACK commit,1299328,1301328
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,B,1301328,1418216
+conservative,PAGE,S0.D4.Slice1,control,6,decode,1418216,1420216
+conservative,PAGE,S0.D4.Slice1,control,6,stage,1420216,1452216
+conservative,PAGE,S0.D4.Slice1,control,6,drain,1452216,1484216
+conservative,PAGE,S0.D4.Slice1,rx,6,write RX,1484216,1516216
+conservative,PAGE,S0.D4.Slice1,control,6,ACK commit,1516216,1518216
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,B,1518216,1635104
+conservative,PAGE,S0.D4.Slice1,control,7,decode,1635104,1637104
+conservative,PAGE,S0.D4.Slice1,control,7,stage,1637104,1669104
+conservative,PAGE,S0.D4.Slice1,control,7,drain,1669104,1701104
+conservative,PAGE,S0.D4.Slice1,rx,7,write RX,1701104,1733104
+conservative,PAGE,S0.D4.Slice1,control,7,ACK commit,1733104,1735104
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,B,1735104,1851992
+conservative,PAGE,S0.D4.Slice1,control,8,decode,1851992,1853992
+conservative,PAGE,S0.D4.Slice1,control,8,stage,1853992,1885992
+conservative,PAGE,S0.D4.Slice1,control,8,drain,1885992,1917992
+conservative,PAGE,S0.D4.Slice1,rx,8,write RX,1917992,1949992
+conservative,PAGE,S0.D4.Slice1,control,8,ACK commit,1949992,1951992
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,B,1951992,2068880
+conservative,PAGE,S0.D4.Slice1,control,9,decode,2068880,2070880
+conservative,PAGE,S0.D4.Slice1,control,9,stage,2070880,2102880
+conservative,PAGE,S0.D4.Slice1,control,9,drain,2102880,2134880
+conservative,PAGE,S0.D4.Slice1,rx,9,write RX,2134880,2166880
+conservative,PAGE,S0.D4.Slice1,control,9,ACK commit,2166880,2168880
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,B,2168880,2285768
+conservative,PAGE,S0.D4.Slice1,control,10,decode,2285768,2287768
+conservative,PAGE,S0.D4.Slice1,control,10,stage,2287768,2319768
+conservative,PAGE,S0.D4.Slice1,control,10,drain,2319768,2351768
+conservative,PAGE,S0.D4.Slice1,rx,10,write RX,2351768,2383768
+conservative,PAGE,S0.D4.Slice1,control,10,ACK commit,2383768,2385768
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,B,2385768,2502656
+conservative,PAGE,S0.D4.Slice1,control,11,decode,2502656,2504656
+conservative,PAGE,S0.D4.Slice1,control,11,stage,2504656,2536656
+conservative,PAGE,S0.D4.Slice1,control,11,drain,2536656,2568656
+conservative,PAGE,S0.D4.Slice1,rx,11,write RX,2568656,2600656
+conservative,PAGE,S0.D4.Slice1,control,11,ACK commit,2600656,2602656
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,B,2602656,2719544
+conservative,PAGE,S0.D4.Slice1,control,12,decode,2719544,2721544
+conservative,PAGE,S0.D4.Slice1,control,12,stage,2721544,2753544
+conservative,PAGE,S0.D4.Slice1,control,12,drain,2753544,2785544
+conservative,PAGE,S0.D4.Slice1,rx,12,write RX,2785544,2817544
+conservative,PAGE,S0.D4.Slice1,control,12,ACK commit,2817544,2819544
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,B,2819544,2936432
+conservative,PAGE,S0.D4.Slice1,control,13,decode,2936432,2938432
+conservative,PAGE,S0.D4.Slice1,control,13,stage,2938432,2970432
+conservative,PAGE,S0.D4.Slice1,control,13,drain,2970432,3002432
+conservative,PAGE,S0.D4.Slice1,rx,13,write RX,3002432,3034432
+conservative,PAGE,S0.D4.Slice1,control,13,ACK commit,3034432,3036432
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,B,3036432,3153320
+conservative,PAGE,S0.D4.Slice1,control,14,decode,3153320,3155320
+conservative,PAGE,S0.D4.Slice1,control,14,stage,3155320,3187320
+conservative,PAGE,S0.D4.Slice1,control,14,drain,3187320,3219320
+conservative,PAGE,S0.D4.Slice1,rx,14,write RX,3219320,3251320
+conservative,PAGE,S0.D4.Slice1,control,14,ACK commit,3251320,3253320
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,B,3253320,3370208
+conservative,PAGE,S0.D4.Slice1,control,15,decode,3370208,3372208
+conservative,PAGE,S0.D4.Slice1,control,15,stage,3372208,3404208
+conservative,PAGE,S0.D4.Slice1,control,15,drain,3404208,3436208
+conservative,PAGE,S0.D4.Slice1,rx,15,write RX,3436208,3468208
+conservative,PAGE,S0.D4.Slice1,control,15,ACK commit,3468208,3470208
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,B,3470208,3587096
+conservative,PAGE,S0.D4.Slice1,control,16,decode,3587096,3589096
+conservative,PAGE,S0.D4.Slice1,control,16,stage,3589096,3621096
+conservative,PAGE,S0.D4.Slice1,control,16,drain,3621096,3653096
+conservative,PAGE,S0.D4.Slice1,rx,16,write RX,3653096,3685096
+conservative,PAGE,S0.D4.Slice1,control,16,ACK commit,3685096,3687096
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,B,3687096,3803984
+conservative,PAGE,S0.D4.Slice1,control,17,decode,3803984,3805984
+conservative,PAGE,S0.D4.Slice1,control,17,stage,3805984,3837984
+conservative,PAGE,S0.D4.Slice1,control,17,drain,3837984,3869984
+conservative,PAGE,S0.D4.Slice1,rx,17,write RX,3869984,3901984
+conservative,PAGE,S0.D4.Slice1,control,17,ACK commit,3901984,3903984
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,B,3903984,4020872
+conservative,PAGE,S0.D4.Slice1,control,18,decode,4020872,4022872
+conservative,PAGE,S0.D4.Slice1,control,18,stage,4022872,4054872
+conservative,PAGE,S0.D4.Slice1,control,18,drain,4054872,4086872
+conservative,PAGE,S0.D4.Slice1,rx,18,write RX,4086872,4118872
+conservative,PAGE,S0.D4.Slice1,control,18,ACK commit,4118872,4120872
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,B,4120872,4237760
+conservative,PAGE,S0.D4.Slice1,control,19,decode,4237760,4239760
+conservative,PAGE,S0.D4.Slice1,control,19,stage,4239760,4271760
+conservative,PAGE,S0.D4.Slice1,control,19,drain,4271760,4303760
+conservative,PAGE,S0.D4.Slice1,rx,19,write RX,4303760,4335760
+conservative,PAGE,S0.D4.Slice1,control,19,ACK commit,4335760,4337760
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,20,B,4337760,4454648
+conservative,PAGE,S0.D4.Slice1,control,20,decode,4454648,4456648
+conservative,PAGE,S0.D4.Slice1,control,20,stage,4456648,4488648
+conservative,PAGE,S0.D4.Slice1,control,20,drain,4488648,4520648
+conservative,PAGE,S0.D4.Slice1,rx,20,write RX,4520648,4552648
+conservative,PAGE,S0.D4.Slice1,control,20,ACK commit,4552648,4554648
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,21,B,4554648,4671536
+conservative,PAGE,S0.D4.Slice1,control,21,decode,4671536,4673536
+conservative,PAGE,S0.D4.Slice1,control,21,stage,4673536,4705536
+conservative,PAGE,S0.D4.Slice1,control,21,drain,4705536,4737536
+conservative,PAGE,S0.D4.Slice1,rx,21,write RX,4737536,4769536
+conservative,PAGE,S0.D4.Slice1,control,21,ACK commit,4769536,4771536
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,22,B,4771536,4888424
+conservative,PAGE,S0.D4.Slice1,control,22,decode,4888424,4890424
+conservative,PAGE,S0.D4.Slice1,control,22,stage,4890424,4922424
+conservative,PAGE,S0.D4.Slice1,control,22,drain,4922424,4954424
+conservative,PAGE,S0.D4.Slice1,rx,22,write RX,4954424,4986424
+conservative,PAGE,S0.D4.Slice1,control,22,ACK commit,4986424,4988424
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,23,B,4988424,5105312
+conservative,PAGE,S0.D4.Slice1,control,23,decode,5105312,5107312
+conservative,PAGE,S0.D4.Slice1,control,23,stage,5107312,5139312
+conservative,PAGE,S0.D4.Slice1,control,23,drain,5139312,5171312
+conservative,PAGE,S0.D4.Slice1,rx,23,write RX,5171312,5203312
+conservative,PAGE,S0.D4.Slice1,control,23,ACK commit,5203312,5205312
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,24,B,5205312,5322200
+conservative,PAGE,S0.D4.Slice1,control,24,decode,5322200,5324200
+conservative,PAGE,S0.D4.Slice1,control,24,stage,5324200,5356200
+conservative,PAGE,S0.D4.Slice1,control,24,drain,5356200,5388200
+conservative,PAGE,S0.D4.Slice1,rx,24,write RX,5388200,5420200
+conservative,PAGE,S0.D4.Slice1,control,24,ACK commit,5420200,5422200
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,25,B,5422200,5539088
+conservative,PAGE,S0.D4.Slice1,control,25,decode,5539088,5541088
+conservative,PAGE,S0.D4.Slice1,control,25,stage,5541088,5573088
+conservative,PAGE,S0.D4.Slice1,control,25,drain,5573088,5605088
+conservative,PAGE,S0.D4.Slice1,rx,25,write RX,5605088,5637088
+conservative,PAGE,S0.D4.Slice1,control,25,ACK commit,5637088,5639088
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,26,B,5639088,5755976
+conservative,PAGE,S0.D4.Slice1,control,26,decode,5755976,5757976
+conservative,PAGE,S0.D4.Slice1,control,26,stage,5757976,5789976
+conservative,PAGE,S0.D4.Slice1,control,26,drain,5789976,5821976
+conservative,PAGE,S0.D4.Slice1,rx,26,write RX,5821976,5853976
+conservative,PAGE,S0.D4.Slice1,control,26,ACK commit,5853976,5855976
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,27,B,5855976,5972864
+conservative,PAGE,S0.D4.Slice1,control,27,decode,5972864,5974864
+conservative,PAGE,S0.D4.Slice1,control,27,stage,5974864,6006864
+conservative,PAGE,S0.D4.Slice1,control,27,drain,6006864,6038864
+conservative,PAGE,S0.D4.Slice1,rx,27,write RX,6038864,6070864
+conservative,PAGE,S0.D4.Slice1,control,27,ACK commit,6070864,6072864
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,28,B,6072864,6189752
+conservative,PAGE,S0.D4.Slice1,control,28,decode,6189752,6191752
+conservative,PAGE,S0.D4.Slice1,control,28,stage,6191752,6223752
+conservative,PAGE,S0.D4.Slice1,control,28,drain,6223752,6255752
+conservative,PAGE,S0.D4.Slice1,rx,28,write RX,6255752,6287752
+conservative,PAGE,S0.D4.Slice1,control,28,ACK commit,6287752,6289752
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,29,B,6289752,6406640
+conservative,PAGE,S0.D4.Slice1,control,29,decode,6406640,6408640
+conservative,PAGE,S0.D4.Slice1,control,29,stage,6408640,6440640
+conservative,PAGE,S0.D4.Slice1,control,29,drain,6440640,6472640
+conservative,PAGE,S0.D4.Slice1,rx,29,write RX,6472640,6504640
+conservative,PAGE,S0.D4.Slice1,control,29,ACK commit,6504640,6506640
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,30,B,6506640,6623528
+conservative,PAGE,S0.D4.Slice1,control,30,decode,6623528,6625528
+conservative,PAGE,S0.D4.Slice1,control,30,stage,6625528,6657528
+conservative,PAGE,S0.D4.Slice1,control,30,drain,6657528,6689528
+conservative,PAGE,S0.D4.Slice1,rx,30,write RX,6689528,6721528
+conservative,PAGE,S0.D4.Slice1,control,30,ACK commit,6721528,6723528
+conservative,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,31,B,6723528,6840416
+conservative,PAGE,S0.D4.Slice1,control,31,decode,6840416,6842416
+conservative,PAGE,S0.D4.Slice1,control,31,stage,6842416,6874416
+conservative,PAGE,S0.D4.Slice1,control,31,drain,6874416,6906416
+conservative,PAGE,S0.D4.Slice1,rx,31,write RX,6906416,6938416
+conservative,PAGE,S0.D4.Slice1,control,31,ACK commit,6938416,6940416
+conservative,PAGE,S0.D4.Slice1,rx,0,paced reads into original input interface,6940416,7964416
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,B,0,116888
+conservative,ATT,S0.D4.Slice1,control,0,decode,116888,118888
+conservative,ATT,S0.D4.Slice1,control,0,stage,118888,150888
+conservative,ATT,S0.D4.Slice1,control,0,drain,150888,182888
+conservative,ATT,S0.D4.Slice1,rx,0,write RX,182888,214888
+conservative,ATT,S0.D4.Slice1,control,0,ACK commit,214888,216888
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,B,216888,333776
+conservative,ATT,S0.D4.Slice1,control,1,decode,333776,335776
+conservative,ATT,S0.D4.Slice1,control,1,stage,335776,367776
+conservative,ATT,S0.D4.Slice1,control,1,drain,367776,399776
+conservative,ATT,S0.D4.Slice1,rx,1,write RX,399776,431776
+conservative,ATT,S0.D4.Slice1,control,1,ACK commit,431776,433776
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,B,433776,550664
+conservative,ATT,S0.D4.Slice1,control,2,decode,550664,552664
+conservative,ATT,S0.D4.Slice1,control,2,stage,552664,584664
+conservative,ATT,S0.D4.Slice1,control,2,drain,584664,616664
+conservative,ATT,S0.D4.Slice1,rx,2,write RX,616664,648664
+conservative,ATT,S0.D4.Slice1,control,2,ACK commit,648664,650664
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,B,650664,767552
+conservative,ATT,S0.D4.Slice1,control,3,decode,767552,769552
+conservative,ATT,S0.D4.Slice1,control,3,stage,769552,801552
+conservative,ATT,S0.D4.Slice1,control,3,drain,801552,833552
+conservative,ATT,S0.D4.Slice1,rx,3,write RX,833552,865552
+conservative,ATT,S0.D4.Slice1,control,3,ACK commit,865552,867552
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,B,867552,984440
+conservative,ATT,S0.D4.Slice1,control,4,decode,984440,986440
+conservative,ATT,S0.D4.Slice1,control,4,stage,986440,1018440
+conservative,ATT,S0.D4.Slice1,control,4,drain,1018440,1050440
+conservative,ATT,S0.D4.Slice1,rx,4,write RX,1050440,1082440
+conservative,ATT,S0.D4.Slice1,control,4,ACK commit,1082440,1084440
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,B,1084440,1201328
+conservative,ATT,S0.D4.Slice1,control,5,decode,1201328,1203328
+conservative,ATT,S0.D4.Slice1,control,5,stage,1203328,1235328
+conservative,ATT,S0.D4.Slice1,control,5,drain,1235328,1267328
+conservative,ATT,S0.D4.Slice1,rx,5,write RX,1267328,1299328
+conservative,ATT,S0.D4.Slice1,control,5,ACK commit,1299328,1301328
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,B,1301328,1418216
+conservative,ATT,S0.D4.Slice1,control,6,decode,1418216,1420216
+conservative,ATT,S0.D4.Slice1,control,6,stage,1420216,1452216
+conservative,ATT,S0.D4.Slice1,control,6,drain,1452216,1484216
+conservative,ATT,S0.D4.Slice1,rx,6,write RX,1484216,1516216
+conservative,ATT,S0.D4.Slice1,control,6,ACK commit,1516216,1518216
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,B,1518216,1635104
+conservative,ATT,S0.D4.Slice1,control,7,decode,1635104,1637104
+conservative,ATT,S0.D4.Slice1,control,7,stage,1637104,1669104
+conservative,ATT,S0.D4.Slice1,control,7,drain,1669104,1701104
+conservative,ATT,S0.D4.Slice1,rx,7,write RX,1701104,1733104
+conservative,ATT,S0.D4.Slice1,control,7,ACK commit,1733104,1735104
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,B,1735104,1851992
+conservative,ATT,S0.D4.Slice1,control,8,decode,1851992,1853992
+conservative,ATT,S0.D4.Slice1,control,8,stage,1853992,1885992
+conservative,ATT,S0.D4.Slice1,control,8,drain,1885992,1917992
+conservative,ATT,S0.D4.Slice1,rx,8,write RX,1917992,1949992
+conservative,ATT,S0.D4.Slice1,control,8,ACK commit,1949992,1951992
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,B,1951992,2068880
+conservative,ATT,S0.D4.Slice1,control,9,decode,2068880,2070880
+conservative,ATT,S0.D4.Slice1,control,9,stage,2070880,2102880
+conservative,ATT,S0.D4.Slice1,control,9,drain,2102880,2134880
+conservative,ATT,S0.D4.Slice1,rx,9,write RX,2134880,2166880
+conservative,ATT,S0.D4.Slice1,control,9,ACK commit,2166880,2168880
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,B,2168880,2285768
+conservative,ATT,S0.D4.Slice1,control,10,decode,2285768,2287768
+conservative,ATT,S0.D4.Slice1,control,10,stage,2287768,2319768
+conservative,ATT,S0.D4.Slice1,control,10,drain,2319768,2351768
+conservative,ATT,S0.D4.Slice1,rx,10,write RX,2351768,2383768
+conservative,ATT,S0.D4.Slice1,control,10,ACK commit,2383768,2385768
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,B,2385768,2502656
+conservative,ATT,S0.D4.Slice1,control,11,decode,2502656,2504656
+conservative,ATT,S0.D4.Slice1,control,11,stage,2504656,2536656
+conservative,ATT,S0.D4.Slice1,control,11,drain,2536656,2568656
+conservative,ATT,S0.D4.Slice1,rx,11,write RX,2568656,2600656
+conservative,ATT,S0.D4.Slice1,control,11,ACK commit,2600656,2602656
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,B,2602656,2719544
+conservative,ATT,S0.D4.Slice1,control,12,decode,2719544,2721544
+conservative,ATT,S0.D4.Slice1,control,12,stage,2721544,2753544
+conservative,ATT,S0.D4.Slice1,control,12,drain,2753544,2785544
+conservative,ATT,S0.D4.Slice1,rx,12,write RX,2785544,2817544
+conservative,ATT,S0.D4.Slice1,control,12,ACK commit,2817544,2819544
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,B,2819544,2936432
+conservative,ATT,S0.D4.Slice1,control,13,decode,2936432,2938432
+conservative,ATT,S0.D4.Slice1,control,13,stage,2938432,2970432
+conservative,ATT,S0.D4.Slice1,control,13,drain,2970432,3002432
+conservative,ATT,S0.D4.Slice1,rx,13,write RX,3002432,3034432
+conservative,ATT,S0.D4.Slice1,control,13,ACK commit,3034432,3036432
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,B,3036432,3153320
+conservative,ATT,S0.D4.Slice1,control,14,decode,3153320,3155320
+conservative,ATT,S0.D4.Slice1,control,14,stage,3155320,3187320
+conservative,ATT,S0.D4.Slice1,control,14,drain,3187320,3219320
+conservative,ATT,S0.D4.Slice1,rx,14,write RX,3219320,3251320
+conservative,ATT,S0.D4.Slice1,control,14,ACK commit,3251320,3253320
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,B,3253320,3370208
+conservative,ATT,S0.D4.Slice1,control,15,decode,3370208,3372208
+conservative,ATT,S0.D4.Slice1,control,15,stage,3372208,3404208
+conservative,ATT,S0.D4.Slice1,control,15,drain,3404208,3436208
+conservative,ATT,S0.D4.Slice1,rx,15,write RX,3436208,3468208
+conservative,ATT,S0.D4.Slice1,control,15,ACK commit,3468208,3470208
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,B,3470208,3587096
+conservative,ATT,S0.D4.Slice1,control,16,decode,3587096,3589096
+conservative,ATT,S0.D4.Slice1,control,16,stage,3589096,3621096
+conservative,ATT,S0.D4.Slice1,control,16,drain,3621096,3653096
+conservative,ATT,S0.D4.Slice1,rx,16,write RX,3653096,3685096
+conservative,ATT,S0.D4.Slice1,control,16,ACK commit,3685096,3687096
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,B,3687096,3803984
+conservative,ATT,S0.D4.Slice1,control,17,decode,3803984,3805984
+conservative,ATT,S0.D4.Slice1,control,17,stage,3805984,3837984
+conservative,ATT,S0.D4.Slice1,control,17,drain,3837984,3869984
+conservative,ATT,S0.D4.Slice1,rx,17,write RX,3869984,3901984
+conservative,ATT,S0.D4.Slice1,control,17,ACK commit,3901984,3903984
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,B,3903984,4020872
+conservative,ATT,S0.D4.Slice1,control,18,decode,4020872,4022872
+conservative,ATT,S0.D4.Slice1,control,18,stage,4022872,4054872
+conservative,ATT,S0.D4.Slice1,control,18,drain,4054872,4086872
+conservative,ATT,S0.D4.Slice1,rx,18,write RX,4086872,4118872
+conservative,ATT,S0.D4.Slice1,control,18,ACK commit,4118872,4120872
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,B,4120872,4237760
+conservative,ATT,S0.D4.Slice1,control,19,decode,4237760,4239760
+conservative,ATT,S0.D4.Slice1,control,19,stage,4239760,4271760
+conservative,ATT,S0.D4.Slice1,control,19,drain,4271760,4303760
+conservative,ATT,S0.D4.Slice1,rx,19,write RX,4303760,4335760
+conservative,ATT,S0.D4.Slice1,control,19,ACK commit,4335760,4337760
+conservative,ATT,S0.D4.Slice1,rx,0,paced reads into original input interface,4337760,5489760
+conservative,ATT,S0.D4.Slice1,tx,0,read TX,5489760,5521760
+conservative,ATT,S0.D4.Slice1,control,0,stage,5521760,5553760
+conservative,ATT,S0.D4.Slice1,control,0,header,5553760,5555760
+conservative,ATT,S0.D4.Slice1,control,0,drain,5555760,5587760
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,C,5587760,5704648
+conservative,ATT,S0.D4.Slice1,control,0,ACK commit,5704648,5706648
+conservative,ATT,S0.D4.Slice1,tx,1,read TX,5706648,5738648
+conservative,ATT,S0.D4.Slice1,control,1,stage,5738648,5770648
+conservative,ATT,S0.D4.Slice1,control,1,header,5770648,5772648
+conservative,ATT,S0.D4.Slice1,control,1,drain,5772648,5804648
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,C,5804648,5921536
+conservative,ATT,S0.D4.Slice1,control,1,ACK commit,5921536,5923536
+conservative,ATT,S0.D4.Slice1,tx,2,read TX,5923536,5955536
+conservative,ATT,S0.D4.Slice1,control,2,stage,5955536,5987536
+conservative,ATT,S0.D4.Slice1,control,2,header,5987536,5989536
+conservative,ATT,S0.D4.Slice1,control,2,drain,5989536,6021536
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,C,6021536,6138424
+conservative,ATT,S0.D4.Slice1,control,2,ACK commit,6138424,6140424
+conservative,ATT,S0.D4.Slice1,tx,3,read TX,6140424,6172424
+conservative,ATT,S0.D4.Slice1,control,3,stage,6172424,6204424
+conservative,ATT,S0.D4.Slice1,control,3,header,6204424,6206424
+conservative,ATT,S0.D4.Slice1,control,3,drain,6206424,6238424
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,C,6238424,6355312
+conservative,ATT,S0.D4.Slice1,control,3,ACK commit,6355312,6357312
+conservative,ATT,S0.D4.Slice1,tx,4,read TX,6357312,6389312
+conservative,ATT,S0.D4.Slice1,control,4,stage,6389312,6421312
+conservative,ATT,S0.D4.Slice1,control,4,header,6421312,6423312
+conservative,ATT,S0.D4.Slice1,control,4,drain,6423312,6455312
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,C,6455312,6572200
+conservative,ATT,S0.D4.Slice1,control,4,ACK commit,6572200,6574200
+conservative,ATT,S0.D4.Slice1,tx,5,read TX,6574200,6606200
+conservative,ATT,S0.D4.Slice1,control,5,stage,6606200,6638200
+conservative,ATT,S0.D4.Slice1,control,5,header,6638200,6640200
+conservative,ATT,S0.D4.Slice1,control,5,drain,6640200,6672200
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,C,6672200,6789088
+conservative,ATT,S0.D4.Slice1,control,5,ACK commit,6789088,6791088
+conservative,ATT,S0.D4.Slice1,tx,6,read TX,6791088,6823088
+conservative,ATT,S0.D4.Slice1,control,6,stage,6823088,6855088
+conservative,ATT,S0.D4.Slice1,control,6,header,6855088,6857088
+conservative,ATT,S0.D4.Slice1,control,6,drain,6857088,6889088
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,C,6889088,7005976
+conservative,ATT,S0.D4.Slice1,control,6,ACK commit,7005976,7007976
+conservative,ATT,S0.D4.Slice1,tx,7,read TX,7007976,7039976
+conservative,ATT,S0.D4.Slice1,control,7,stage,7039976,7071976
+conservative,ATT,S0.D4.Slice1,control,7,header,7071976,7073976
+conservative,ATT,S0.D4.Slice1,control,7,drain,7073976,7105976
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,C,7105976,7222864
+conservative,ATT,S0.D4.Slice1,control,7,ACK commit,7222864,7224864
+conservative,ATT,S0.D4.Slice1,tx,8,read TX,7224864,7256864
+conservative,ATT,S0.D4.Slice1,control,8,stage,7256864,7288864
+conservative,ATT,S0.D4.Slice1,control,8,header,7288864,7290864
+conservative,ATT,S0.D4.Slice1,control,8,drain,7290864,7322864
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,C,7322864,7439752
+conservative,ATT,S0.D4.Slice1,control,8,ACK commit,7439752,7441752
+conservative,ATT,S0.D4.Slice1,tx,9,read TX,7441752,7473752
+conservative,ATT,S0.D4.Slice1,control,9,stage,7473752,7505752
+conservative,ATT,S0.D4.Slice1,control,9,header,7505752,7507752
+conservative,ATT,S0.D4.Slice1,control,9,drain,7507752,7539752
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,C,7539752,7656640
+conservative,ATT,S0.D4.Slice1,control,9,ACK commit,7656640,7658640
+conservative,ATT,S0.D4.Slice1,tx,10,read TX,7658640,7690640
+conservative,ATT,S0.D4.Slice1,control,10,stage,7690640,7722640
+conservative,ATT,S0.D4.Slice1,control,10,header,7722640,7724640
+conservative,ATT,S0.D4.Slice1,control,10,drain,7724640,7756640
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,C,7756640,7873528
+conservative,ATT,S0.D4.Slice1,control,10,ACK commit,7873528,7875528
+conservative,ATT,S0.D4.Slice1,tx,11,read TX,7875528,7907528
+conservative,ATT,S0.D4.Slice1,control,11,stage,7907528,7939528
+conservative,ATT,S0.D4.Slice1,control,11,header,7939528,7941528
+conservative,ATT,S0.D4.Slice1,control,11,drain,7941528,7973528
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,C,7973528,8090416
+conservative,ATT,S0.D4.Slice1,control,11,ACK commit,8090416,8092416
+conservative,ATT,S0.D4.Slice1,tx,12,read TX,8092416,8124416
+conservative,ATT,S0.D4.Slice1,control,12,stage,8124416,8156416
+conservative,ATT,S0.D4.Slice1,control,12,header,8156416,8158416
+conservative,ATT,S0.D4.Slice1,control,12,drain,8158416,8190416
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,C,8190416,8307304
+conservative,ATT,S0.D4.Slice1,control,12,ACK commit,8307304,8309304
+conservative,ATT,S0.D4.Slice1,tx,13,read TX,8309304,8341304
+conservative,ATT,S0.D4.Slice1,control,13,stage,8341304,8373304
+conservative,ATT,S0.D4.Slice1,control,13,header,8373304,8375304
+conservative,ATT,S0.D4.Slice1,control,13,drain,8375304,8407304
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,C,8407304,8524192
+conservative,ATT,S0.D4.Slice1,control,13,ACK commit,8524192,8526192
+conservative,ATT,S0.D4.Slice1,tx,14,read TX,8526192,8558192
+conservative,ATT,S0.D4.Slice1,control,14,stage,8558192,8590192
+conservative,ATT,S0.D4.Slice1,control,14,header,8590192,8592192
+conservative,ATT,S0.D4.Slice1,control,14,drain,8592192,8624192
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,C,8624192,8741080
+conservative,ATT,S0.D4.Slice1,control,14,ACK commit,8741080,8743080
+conservative,ATT,S0.D4.Slice1,tx,15,read TX,8743080,8775080
+conservative,ATT,S0.D4.Slice1,control,15,stage,8775080,8807080
+conservative,ATT,S0.D4.Slice1,control,15,header,8807080,8809080
+conservative,ATT,S0.D4.Slice1,control,15,drain,8809080,8841080
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,C,8841080,8957968
+conservative,ATT,S0.D4.Slice1,control,15,ACK commit,8957968,8959968
+conservative,ATT,S0.D4.Slice1,tx,16,read TX,8959968,8991968
+conservative,ATT,S0.D4.Slice1,control,16,stage,8991968,9023968
+conservative,ATT,S0.D4.Slice1,control,16,header,9023968,9025968
+conservative,ATT,S0.D4.Slice1,control,16,drain,9025968,9057968
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,C,9057968,9174856
+conservative,ATT,S0.D4.Slice1,control,16,ACK commit,9174856,9176856
+conservative,ATT,S0.D4.Slice1,tx,17,read TX,9176856,9208856
+conservative,ATT,S0.D4.Slice1,control,17,stage,9208856,9240856
+conservative,ATT,S0.D4.Slice1,control,17,header,9240856,9242856
+conservative,ATT,S0.D4.Slice1,control,17,drain,9242856,9274856
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,C,9274856,9391744
+conservative,ATT,S0.D4.Slice1,control,17,ACK commit,9391744,9393744
+conservative,ATT,S0.D4.Slice1,tx,18,read TX,9393744,9425744
+conservative,ATT,S0.D4.Slice1,control,18,stage,9425744,9457744
+conservative,ATT,S0.D4.Slice1,control,18,header,9457744,9459744
+conservative,ATT,S0.D4.Slice1,control,18,drain,9459744,9491744
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,C,9491744,9608632
+conservative,ATT,S0.D4.Slice1,control,18,ACK commit,9608632,9610632
+conservative,ATT,S0.D4.Slice1,tx,19,read TX,9610632,9642632
+conservative,ATT,S0.D4.Slice1,control,19,stage,9642632,9674632
+conservative,ATT,S0.D4.Slice1,control,19,header,9674632,9676632
+conservative,ATT,S0.D4.Slice1,control,19,drain,9676632,9708632
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,C,9708632,9825520
+conservative,ATT,S0.D4.Slice1,control,19,ACK commit,9825520,9827520
+conservative,ATT,S0.D4.Slice1,tx,20,read TX,9827520,9859520
+conservative,ATT,S0.D4.Slice1,control,20,stage,9859520,9891520
+conservative,ATT,S0.D4.Slice1,control,20,header,9891520,9893520
+conservative,ATT,S0.D4.Slice1,control,20,drain,9893520,9925520
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,20,C,9925520,10042408
+conservative,ATT,S0.D4.Slice1,control,20,ACK commit,10042408,10044408
+conservative,ATT,S0.D4.Slice1,tx,21,read TX,10044408,10076408
+conservative,ATT,S0.D4.Slice1,control,21,stage,10076408,10108408
+conservative,ATT,S0.D4.Slice1,control,21,header,10108408,10110408
+conservative,ATT,S0.D4.Slice1,control,21,drain,10110408,10142408
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,21,C,10142408,10259296
+conservative,ATT,S0.D4.Slice1,control,21,ACK commit,10259296,10261296
+conservative,ATT,S0.D4.Slice1,tx,22,read TX,10261296,10293296
+conservative,ATT,S0.D4.Slice1,control,22,stage,10293296,10325296
+conservative,ATT,S0.D4.Slice1,control,22,header,10325296,10327296
+conservative,ATT,S0.D4.Slice1,control,22,drain,10327296,10359296
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,22,C,10359296,10476184
+conservative,ATT,S0.D4.Slice1,control,22,ACK commit,10476184,10478184
+conservative,ATT,S0.D4.Slice1,tx,23,read TX,10478184,10510184
+conservative,ATT,S0.D4.Slice1,control,23,stage,10510184,10542184
+conservative,ATT,S0.D4.Slice1,control,23,header,10542184,10544184
+conservative,ATT,S0.D4.Slice1,control,23,drain,10544184,10576184
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,23,C,10576184,10693072
+conservative,ATT,S0.D4.Slice1,control,23,ACK commit,10693072,10695072
+conservative,ATT,S0.D4.Slice1,tx,24,read TX,10695072,10727072
+conservative,ATT,S0.D4.Slice1,control,24,stage,10727072,10759072
+conservative,ATT,S0.D4.Slice1,control,24,header,10759072,10761072
+conservative,ATT,S0.D4.Slice1,control,24,drain,10761072,10793072
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,24,C,10793072,10909960
+conservative,ATT,S0.D4.Slice1,control,24,ACK commit,10909960,10911960
+conservative,ATT,S0.D4.Slice1,tx,25,read TX,10911960,10943960
+conservative,ATT,S0.D4.Slice1,control,25,stage,10943960,10975960
+conservative,ATT,S0.D4.Slice1,control,25,header,10975960,10977960
+conservative,ATT,S0.D4.Slice1,control,25,drain,10977960,11009960
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,25,C,11009960,11126848
+conservative,ATT,S0.D4.Slice1,control,25,ACK commit,11126848,11128848
+conservative,ATT,S0.D4.Slice1,tx,26,read TX,11128848,11160848
+conservative,ATT,S0.D4.Slice1,control,26,stage,11160848,11192848
+conservative,ATT,S0.D4.Slice1,control,26,header,11192848,11194848
+conservative,ATT,S0.D4.Slice1,control,26,drain,11194848,11226848
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,26,C,11226848,11343736
+conservative,ATT,S0.D4.Slice1,control,26,ACK commit,11343736,11345736
+conservative,ATT,S0.D4.Slice1,tx,27,read TX,11345736,11377736
+conservative,ATT,S0.D4.Slice1,control,27,stage,11377736,11409736
+conservative,ATT,S0.D4.Slice1,control,27,header,11409736,11411736
+conservative,ATT,S0.D4.Slice1,control,27,drain,11411736,11443736
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,27,C,11443736,11560624
+conservative,ATT,S0.D4.Slice1,control,27,ACK commit,11560624,11562624
+conservative,ATT,S0.D4.Slice1,tx,28,read TX,11562624,11594624
+conservative,ATT,S0.D4.Slice1,control,28,stage,11594624,11626624
+conservative,ATT,S0.D4.Slice1,control,28,header,11626624,11628624
+conservative,ATT,S0.D4.Slice1,control,28,drain,11628624,11660624
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,28,C,11660624,11777512
+conservative,ATT,S0.D4.Slice1,control,28,ACK commit,11777512,11779512
+conservative,ATT,S0.D4.Slice1,tx,29,read TX,11779512,11811512
+conservative,ATT,S0.D4.Slice1,control,29,stage,11811512,11843512
+conservative,ATT,S0.D4.Slice1,control,29,header,11843512,11845512
+conservative,ATT,S0.D4.Slice1,control,29,drain,11845512,11877512
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,29,C,11877512,11994400
+conservative,ATT,S0.D4.Slice1,control,29,ACK commit,11994400,11996400
+conservative,ATT,S0.D4.Slice1,tx,30,read TX,11996400,12028400
+conservative,ATT,S0.D4.Slice1,control,30,stage,12028400,12060400
+conservative,ATT,S0.D4.Slice1,control,30,header,12060400,12062400
+conservative,ATT,S0.D4.Slice1,control,30,drain,12062400,12094400
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,30,C,12094400,12211288
+conservative,ATT,S0.D4.Slice1,control,30,ACK commit,12211288,12213288
+conservative,ATT,S0.D4.Slice1,tx,31,read TX,12213288,12245288
+conservative,ATT,S0.D4.Slice1,control,31,stage,12245288,12277288
+conservative,ATT,S0.D4.Slice1,control,31,header,12277288,12279288
+conservative,ATT,S0.D4.Slice1,control,31,drain,12279288,12311288
+conservative,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,31,C,12311288,12428176
+conservative,ATT,S0.D4.Slice1,control,31,ACK commit,12428176,12430176
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,0,D,0,116888
+conservative,EXP,S0.D6.Slice3,control,0,decode,116888,117888
+conservative,EXP,S0.D6.Slice3,control,0,stage,117888,133888
+conservative,EXP,S0.D6.Slice3,control,0,drain,133888,149888
+conservative,EXP,S0.D6.Slice3,rx,0,write RX,149888,165888
+conservative,EXP,S0.D6.Slice3,control,0,ACK commit,165888,166888
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,1,D,166888,283776
+conservative,EXP,S0.D6.Slice3,control,1,decode,283776,284776
+conservative,EXP,S0.D6.Slice3,control,1,stage,284776,300776
+conservative,EXP,S0.D6.Slice3,control,1,drain,300776,316776
+conservative,EXP,S0.D6.Slice3,rx,1,write RX,316776,332776
+conservative,EXP,S0.D6.Slice3,control,1,ACK commit,332776,333776
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,2,D,333776,450664
+conservative,EXP,S0.D6.Slice3,control,2,decode,450664,451664
+conservative,EXP,S0.D6.Slice3,control,2,stage,451664,467664
+conservative,EXP,S0.D6.Slice3,control,2,drain,467664,483664
+conservative,EXP,S0.D6.Slice3,rx,2,write RX,483664,499664
+conservative,EXP,S0.D6.Slice3,control,2,ACK commit,499664,500664
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,3,D,500664,617552
+conservative,EXP,S0.D6.Slice3,control,3,decode,617552,618552
+conservative,EXP,S0.D6.Slice3,control,3,stage,618552,634552
+conservative,EXP,S0.D6.Slice3,control,3,drain,634552,650552
+conservative,EXP,S0.D6.Slice3,rx,3,write RX,650552,666552
+conservative,EXP,S0.D6.Slice3,control,3,ACK commit,666552,667552
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,4,D,667552,784440
+conservative,EXP,S0.D6.Slice3,control,4,decode,784440,785440
+conservative,EXP,S0.D6.Slice3,control,4,stage,785440,801440
+conservative,EXP,S0.D6.Slice3,control,4,drain,801440,817440
+conservative,EXP,S0.D6.Slice3,rx,4,write RX,817440,833440
+conservative,EXP,S0.D6.Slice3,control,4,ACK commit,833440,834440
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,5,D,834440,951328
+conservative,EXP,S0.D6.Slice3,control,5,decode,951328,952328
+conservative,EXP,S0.D6.Slice3,control,5,stage,952328,968328
+conservative,EXP,S0.D6.Slice3,control,5,drain,968328,984328
+conservative,EXP,S0.D6.Slice3,rx,5,write RX,984328,1000328
+conservative,EXP,S0.D6.Slice3,control,5,ACK commit,1000328,1001328
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,6,D,1001328,1118216
+conservative,EXP,S0.D6.Slice3,control,6,decode,1118216,1119216
+conservative,EXP,S0.D6.Slice3,control,6,stage,1119216,1135216
+conservative,EXP,S0.D6.Slice3,control,6,drain,1135216,1151216
+conservative,EXP,S0.D6.Slice3,rx,6,write RX,1151216,1167216
+conservative,EXP,S0.D6.Slice3,control,6,ACK commit,1167216,1168216
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,7,D,1168216,1285104
+conservative,EXP,S0.D6.Slice3,control,7,decode,1285104,1286104
+conservative,EXP,S0.D6.Slice3,control,7,stage,1286104,1302104
+conservative,EXP,S0.D6.Slice3,control,7,drain,1302104,1318104
+conservative,EXP,S0.D6.Slice3,rx,7,write RX,1318104,1334104
+conservative,EXP,S0.D6.Slice3,control,7,ACK commit,1334104,1335104
+conservative,EXP,S0.D6.Slice3,rx,0,paced reads into original input interface,1335104,1463104
+conservative,EXP,S0.D6.Slice3,tx,0,read TX,1463104,1479104
+conservative,EXP,S0.D6.Slice3,control,0,stage,1479104,1495104
+conservative,EXP,S0.D6.Slice3,control,0,header,1495104,1496104
+conservative,EXP,S0.D6.Slice3,control,0,drain,1496104,1512104
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,0,E,1512104,1628992
+conservative,EXP,S0.D6.Slice3,control,0,ACK commit,1628992,1629992
+conservative,EXP,S0.D6.Slice3,tx,1,read TX,1629992,1645992
+conservative,EXP,S0.D6.Slice3,control,1,stage,1645992,1661992
+conservative,EXP,S0.D6.Slice3,control,1,header,1661992,1662992
+conservative,EXP,S0.D6.Slice3,control,1,drain,1662992,1678992
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,1,E,1678992,1795880
+conservative,EXP,S0.D6.Slice3,control,1,ACK commit,1795880,1796880
+conservative,EXP,S0.D6.Slice3,tx,2,read TX,1796880,1812880
+conservative,EXP,S0.D6.Slice3,control,2,stage,1812880,1828880
+conservative,EXP,S0.D6.Slice3,control,2,header,1828880,1829880
+conservative,EXP,S0.D6.Slice3,control,2,drain,1829880,1845880
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,2,E,1845880,1962768
+conservative,EXP,S0.D6.Slice3,control,2,ACK commit,1962768,1963768
+conservative,EXP,S0.D6.Slice3,tx,3,read TX,1963768,1979768
+conservative,EXP,S0.D6.Slice3,control,3,stage,1979768,1995768
+conservative,EXP,S0.D6.Slice3,control,3,header,1995768,1996768
+conservative,EXP,S0.D6.Slice3,control,3,drain,1996768,2012768
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,3,E,2012768,2129656
+conservative,EXP,S0.D6.Slice3,control,3,ACK commit,2129656,2130656
+conservative,EXP,S0.D6.Slice3,tx,4,read TX,2130656,2146656
+conservative,EXP,S0.D6.Slice3,control,4,stage,2146656,2162656
+conservative,EXP,S0.D6.Slice3,control,4,header,2162656,2163656
+conservative,EXP,S0.D6.Slice3,control,4,drain,2163656,2179656
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,4,E,2179656,2296544
+conservative,EXP,S0.D6.Slice3,control,4,ACK commit,2296544,2297544
+conservative,EXP,S0.D6.Slice3,tx,5,read TX,2297544,2313544
+conservative,EXP,S0.D6.Slice3,control,5,stage,2313544,2329544
+conservative,EXP,S0.D6.Slice3,control,5,header,2329544,2330544
+conservative,EXP,S0.D6.Slice3,control,5,drain,2330544,2346544
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,5,E,2346544,2463432
+conservative,EXP,S0.D6.Slice3,control,5,ACK commit,2463432,2464432
+conservative,EXP,S0.D6.Slice3,tx,6,read TX,2464432,2480432
+conservative,EXP,S0.D6.Slice3,control,6,stage,2480432,2496432
+conservative,EXP,S0.D6.Slice3,control,6,header,2496432,2497432
+conservative,EXP,S0.D6.Slice3,control,6,drain,2497432,2513432
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,6,E,2513432,2630320
+conservative,EXP,S0.D6.Slice3,control,6,ACK commit,2630320,2631320
+conservative,EXP,S0.D6.Slice3,tx,7,read TX,2631320,2647320
+conservative,EXP,S0.D6.Slice3,control,7,stage,2647320,2663320
+conservative,EXP,S0.D6.Slice3,control,7,header,2663320,2664320
+conservative,EXP,S0.D6.Slice3,control,7,drain,2664320,2680320
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,7,E,2680320,2797208
+conservative,EXP,S0.D6.Slice3,control,7,ACK commit,2797208,2798208
+conservative,EXP,S0.D6.Slice3,tx,8,read TX,2798208,2814208
+conservative,EXP,S0.D6.Slice3,control,8,stage,2814208,2830208
+conservative,EXP,S0.D6.Slice3,control,8,header,2830208,2831208
+conservative,EXP,S0.D6.Slice3,control,8,drain,2831208,2847208
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,8,E,2847208,2964096
+conservative,EXP,S0.D6.Slice3,control,8,ACK commit,2964096,2965096
+conservative,EXP,S0.D6.Slice3,tx,9,read TX,2965096,2981096
+conservative,EXP,S0.D6.Slice3,control,9,stage,2981096,2997096
+conservative,EXP,S0.D6.Slice3,control,9,header,2997096,2998096
+conservative,EXP,S0.D6.Slice3,control,9,drain,2998096,3014096
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,9,E,3014096,3130984
+conservative,EXP,S0.D6.Slice3,control,9,ACK commit,3130984,3131984
+conservative,EXP,S0.D6.Slice3,tx,10,read TX,3131984,3147984
+conservative,EXP,S0.D6.Slice3,control,10,stage,3147984,3163984
+conservative,EXP,S0.D6.Slice3,control,10,header,3163984,3164984
+conservative,EXP,S0.D6.Slice3,control,10,drain,3164984,3180984
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,10,E,3180984,3297872
+conservative,EXP,S0.D6.Slice3,control,10,ACK commit,3297872,3298872
+conservative,EXP,S0.D6.Slice3,tx,11,read TX,3298872,3314872
+conservative,EXP,S0.D6.Slice3,control,11,stage,3314872,3330872
+conservative,EXP,S0.D6.Slice3,control,11,header,3330872,3331872
+conservative,EXP,S0.D6.Slice3,control,11,drain,3331872,3347872
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,11,E,3347872,3464760
+conservative,EXP,S0.D6.Slice3,control,11,ACK commit,3464760,3465760
+conservative,EXP,S0.D6.Slice3,tx,12,read TX,3465760,3481760
+conservative,EXP,S0.D6.Slice3,control,12,stage,3481760,3497760
+conservative,EXP,S0.D6.Slice3,control,12,header,3497760,3498760
+conservative,EXP,S0.D6.Slice3,control,12,drain,3498760,3514760
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,12,E,3514760,3631648
+conservative,EXP,S0.D6.Slice3,control,12,ACK commit,3631648,3632648
+conservative,EXP,S0.D6.Slice3,tx,13,read TX,3632648,3648648
+conservative,EXP,S0.D6.Slice3,control,13,stage,3648648,3664648
+conservative,EXP,S0.D6.Slice3,control,13,header,3664648,3665648
+conservative,EXP,S0.D6.Slice3,control,13,drain,3665648,3681648
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,13,E,3681648,3798536
+conservative,EXP,S0.D6.Slice3,control,13,ACK commit,3798536,3799536
+conservative,EXP,S0.D6.Slice3,tx,14,read TX,3799536,3815536
+conservative,EXP,S0.D6.Slice3,control,14,stage,3815536,3831536
+conservative,EXP,S0.D6.Slice3,control,14,header,3831536,3832536
+conservative,EXP,S0.D6.Slice3,control,14,drain,3832536,3848536
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,14,E,3848536,3965424
+conservative,EXP,S0.D6.Slice3,control,14,ACK commit,3965424,3966424
+conservative,EXP,S0.D6.Slice3,tx,15,read TX,3966424,3982424
+conservative,EXP,S0.D6.Slice3,control,15,stage,3982424,3998424
+conservative,EXP,S0.D6.Slice3,control,15,header,3998424,3999424
+conservative,EXP,S0.D6.Slice3,control,15,drain,3999424,4015424
+conservative,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,15,E,4015424,4132312
+conservative,EXP,S0.D6.Slice3,control,15,ACK commit,4132312,4133312
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,B,0,58444
+reference,PAGE,S0.D4.Slice1,control,0,decode,58444,60444
+reference,PAGE,S0.D4.Slice1,control,0,stage,60444,92444
+reference,PAGE,S0.D4.Slice1,control,0,drain,92444,124444
+reference,PAGE,S0.D4.Slice1,rx,0,write RX,124444,156444
+reference,PAGE,S0.D4.Slice1,control,0,ACK commit,156444,158444
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,B,158444,216888
+reference,PAGE,S0.D4.Slice1,control,1,decode,216888,218888
+reference,PAGE,S0.D4.Slice1,control,1,stage,218888,250888
+reference,PAGE,S0.D4.Slice1,control,1,drain,250888,282888
+reference,PAGE,S0.D4.Slice1,rx,1,write RX,282888,314888
+reference,PAGE,S0.D4.Slice1,control,1,ACK commit,314888,316888
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,B,316888,375332
+reference,PAGE,S0.D4.Slice1,control,2,decode,375332,377332
+reference,PAGE,S0.D4.Slice1,control,2,stage,377332,409332
+reference,PAGE,S0.D4.Slice1,control,2,drain,409332,441332
+reference,PAGE,S0.D4.Slice1,rx,2,write RX,441332,473332
+reference,PAGE,S0.D4.Slice1,control,2,ACK commit,473332,475332
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,B,475332,533776
+reference,PAGE,S0.D4.Slice1,control,3,decode,533776,535776
+reference,PAGE,S0.D4.Slice1,control,3,stage,535776,567776
+reference,PAGE,S0.D4.Slice1,control,3,drain,567776,599776
+reference,PAGE,S0.D4.Slice1,rx,3,write RX,599776,631776
+reference,PAGE,S0.D4.Slice1,control,3,ACK commit,631776,633776
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,B,633776,692220
+reference,PAGE,S0.D4.Slice1,control,4,decode,692220,694220
+reference,PAGE,S0.D4.Slice1,control,4,stage,694220,726220
+reference,PAGE,S0.D4.Slice1,control,4,drain,726220,758220
+reference,PAGE,S0.D4.Slice1,rx,4,write RX,758220,790220
+reference,PAGE,S0.D4.Slice1,control,4,ACK commit,790220,792220
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,B,792220,850664
+reference,PAGE,S0.D4.Slice1,control,5,decode,850664,852664
+reference,PAGE,S0.D4.Slice1,control,5,stage,852664,884664
+reference,PAGE,S0.D4.Slice1,control,5,drain,884664,916664
+reference,PAGE,S0.D4.Slice1,rx,5,write RX,916664,948664
+reference,PAGE,S0.D4.Slice1,control,5,ACK commit,948664,950664
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,B,950664,1009108
+reference,PAGE,S0.D4.Slice1,control,6,decode,1009108,1011108
+reference,PAGE,S0.D4.Slice1,control,6,stage,1011108,1043108
+reference,PAGE,S0.D4.Slice1,control,6,drain,1043108,1075108
+reference,PAGE,S0.D4.Slice1,rx,6,write RX,1075108,1107108
+reference,PAGE,S0.D4.Slice1,control,6,ACK commit,1107108,1109108
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,B,1109108,1167552
+reference,PAGE,S0.D4.Slice1,control,7,decode,1167552,1169552
+reference,PAGE,S0.D4.Slice1,control,7,stage,1169552,1201552
+reference,PAGE,S0.D4.Slice1,control,7,drain,1201552,1233552
+reference,PAGE,S0.D4.Slice1,rx,7,write RX,1233552,1265552
+reference,PAGE,S0.D4.Slice1,control,7,ACK commit,1265552,1267552
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,B,1267552,1325996
+reference,PAGE,S0.D4.Slice1,control,8,decode,1325996,1327996
+reference,PAGE,S0.D4.Slice1,control,8,stage,1327996,1359996
+reference,PAGE,S0.D4.Slice1,control,8,drain,1359996,1391996
+reference,PAGE,S0.D4.Slice1,rx,8,write RX,1391996,1423996
+reference,PAGE,S0.D4.Slice1,control,8,ACK commit,1423996,1425996
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,B,1425996,1484440
+reference,PAGE,S0.D4.Slice1,control,9,decode,1484440,1486440
+reference,PAGE,S0.D4.Slice1,control,9,stage,1486440,1518440
+reference,PAGE,S0.D4.Slice1,control,9,drain,1518440,1550440
+reference,PAGE,S0.D4.Slice1,rx,9,write RX,1550440,1582440
+reference,PAGE,S0.D4.Slice1,control,9,ACK commit,1582440,1584440
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,B,1584440,1642884
+reference,PAGE,S0.D4.Slice1,control,10,decode,1642884,1644884
+reference,PAGE,S0.D4.Slice1,control,10,stage,1644884,1676884
+reference,PAGE,S0.D4.Slice1,control,10,drain,1676884,1708884
+reference,PAGE,S0.D4.Slice1,rx,10,write RX,1708884,1740884
+reference,PAGE,S0.D4.Slice1,control,10,ACK commit,1740884,1742884
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,B,1742884,1801328
+reference,PAGE,S0.D4.Slice1,control,11,decode,1801328,1803328
+reference,PAGE,S0.D4.Slice1,control,11,stage,1803328,1835328
+reference,PAGE,S0.D4.Slice1,control,11,drain,1835328,1867328
+reference,PAGE,S0.D4.Slice1,rx,11,write RX,1867328,1899328
+reference,PAGE,S0.D4.Slice1,control,11,ACK commit,1899328,1901328
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,B,1901328,1959772
+reference,PAGE,S0.D4.Slice1,control,12,decode,1959772,1961772
+reference,PAGE,S0.D4.Slice1,control,12,stage,1961772,1993772
+reference,PAGE,S0.D4.Slice1,control,12,drain,1993772,2025772
+reference,PAGE,S0.D4.Slice1,rx,12,write RX,2025772,2057772
+reference,PAGE,S0.D4.Slice1,control,12,ACK commit,2057772,2059772
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,B,2059772,2118216
+reference,PAGE,S0.D4.Slice1,control,13,decode,2118216,2120216
+reference,PAGE,S0.D4.Slice1,control,13,stage,2120216,2152216
+reference,PAGE,S0.D4.Slice1,control,13,drain,2152216,2184216
+reference,PAGE,S0.D4.Slice1,rx,13,write RX,2184216,2216216
+reference,PAGE,S0.D4.Slice1,control,13,ACK commit,2216216,2218216
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,B,2218216,2276660
+reference,PAGE,S0.D4.Slice1,control,14,decode,2276660,2278660
+reference,PAGE,S0.D4.Slice1,control,14,stage,2278660,2310660
+reference,PAGE,S0.D4.Slice1,control,14,drain,2310660,2342660
+reference,PAGE,S0.D4.Slice1,rx,14,write RX,2342660,2374660
+reference,PAGE,S0.D4.Slice1,control,14,ACK commit,2374660,2376660
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,B,2376660,2435104
+reference,PAGE,S0.D4.Slice1,control,15,decode,2435104,2437104
+reference,PAGE,S0.D4.Slice1,control,15,stage,2437104,2469104
+reference,PAGE,S0.D4.Slice1,control,15,drain,2469104,2501104
+reference,PAGE,S0.D4.Slice1,rx,15,write RX,2501104,2533104
+reference,PAGE,S0.D4.Slice1,control,15,ACK commit,2533104,2535104
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,B,2535104,2593548
+reference,PAGE,S0.D4.Slice1,control,16,decode,2593548,2595548
+reference,PAGE,S0.D4.Slice1,control,16,stage,2595548,2627548
+reference,PAGE,S0.D4.Slice1,control,16,drain,2627548,2659548
+reference,PAGE,S0.D4.Slice1,rx,16,write RX,2659548,2691548
+reference,PAGE,S0.D4.Slice1,control,16,ACK commit,2691548,2693548
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,B,2693548,2751992
+reference,PAGE,S0.D4.Slice1,control,17,decode,2751992,2753992
+reference,PAGE,S0.D4.Slice1,control,17,stage,2753992,2785992
+reference,PAGE,S0.D4.Slice1,control,17,drain,2785992,2817992
+reference,PAGE,S0.D4.Slice1,rx,17,write RX,2817992,2849992
+reference,PAGE,S0.D4.Slice1,control,17,ACK commit,2849992,2851992
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,B,2851992,2910436
+reference,PAGE,S0.D4.Slice1,control,18,decode,2910436,2912436
+reference,PAGE,S0.D4.Slice1,control,18,stage,2912436,2944436
+reference,PAGE,S0.D4.Slice1,control,18,drain,2944436,2976436
+reference,PAGE,S0.D4.Slice1,rx,18,write RX,2976436,3008436
+reference,PAGE,S0.D4.Slice1,control,18,ACK commit,3008436,3010436
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,B,3010436,3068880
+reference,PAGE,S0.D4.Slice1,control,19,decode,3068880,3070880
+reference,PAGE,S0.D4.Slice1,control,19,stage,3070880,3102880
+reference,PAGE,S0.D4.Slice1,control,19,drain,3102880,3134880
+reference,PAGE,S0.D4.Slice1,rx,19,write RX,3134880,3166880
+reference,PAGE,S0.D4.Slice1,control,19,ACK commit,3166880,3168880
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,20,B,3168880,3227324
+reference,PAGE,S0.D4.Slice1,control,20,decode,3227324,3229324
+reference,PAGE,S0.D4.Slice1,control,20,stage,3229324,3261324
+reference,PAGE,S0.D4.Slice1,control,20,drain,3261324,3293324
+reference,PAGE,S0.D4.Slice1,rx,20,write RX,3293324,3325324
+reference,PAGE,S0.D4.Slice1,control,20,ACK commit,3325324,3327324
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,21,B,3327324,3385768
+reference,PAGE,S0.D4.Slice1,control,21,decode,3385768,3387768
+reference,PAGE,S0.D4.Slice1,control,21,stage,3387768,3419768
+reference,PAGE,S0.D4.Slice1,control,21,drain,3419768,3451768
+reference,PAGE,S0.D4.Slice1,rx,21,write RX,3451768,3483768
+reference,PAGE,S0.D4.Slice1,control,21,ACK commit,3483768,3485768
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,22,B,3485768,3544212
+reference,PAGE,S0.D4.Slice1,control,22,decode,3544212,3546212
+reference,PAGE,S0.D4.Slice1,control,22,stage,3546212,3578212
+reference,PAGE,S0.D4.Slice1,control,22,drain,3578212,3610212
+reference,PAGE,S0.D4.Slice1,rx,22,write RX,3610212,3642212
+reference,PAGE,S0.D4.Slice1,control,22,ACK commit,3642212,3644212
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,23,B,3644212,3702656
+reference,PAGE,S0.D4.Slice1,control,23,decode,3702656,3704656
+reference,PAGE,S0.D4.Slice1,control,23,stage,3704656,3736656
+reference,PAGE,S0.D4.Slice1,control,23,drain,3736656,3768656
+reference,PAGE,S0.D4.Slice1,rx,23,write RX,3768656,3800656
+reference,PAGE,S0.D4.Slice1,control,23,ACK commit,3800656,3802656
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,24,B,3802656,3861100
+reference,PAGE,S0.D4.Slice1,control,24,decode,3861100,3863100
+reference,PAGE,S0.D4.Slice1,control,24,stage,3863100,3895100
+reference,PAGE,S0.D4.Slice1,control,24,drain,3895100,3927100
+reference,PAGE,S0.D4.Slice1,rx,24,write RX,3927100,3959100
+reference,PAGE,S0.D4.Slice1,control,24,ACK commit,3959100,3961100
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,25,B,3961100,4019544
+reference,PAGE,S0.D4.Slice1,control,25,decode,4019544,4021544
+reference,PAGE,S0.D4.Slice1,control,25,stage,4021544,4053544
+reference,PAGE,S0.D4.Slice1,control,25,drain,4053544,4085544
+reference,PAGE,S0.D4.Slice1,rx,25,write RX,4085544,4117544
+reference,PAGE,S0.D4.Slice1,control,25,ACK commit,4117544,4119544
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,26,B,4119544,4177988
+reference,PAGE,S0.D4.Slice1,control,26,decode,4177988,4179988
+reference,PAGE,S0.D4.Slice1,control,26,stage,4179988,4211988
+reference,PAGE,S0.D4.Slice1,control,26,drain,4211988,4243988
+reference,PAGE,S0.D4.Slice1,rx,26,write RX,4243988,4275988
+reference,PAGE,S0.D4.Slice1,control,26,ACK commit,4275988,4277988
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,27,B,4277988,4336432
+reference,PAGE,S0.D4.Slice1,control,27,decode,4336432,4338432
+reference,PAGE,S0.D4.Slice1,control,27,stage,4338432,4370432
+reference,PAGE,S0.D4.Slice1,control,27,drain,4370432,4402432
+reference,PAGE,S0.D4.Slice1,rx,27,write RX,4402432,4434432
+reference,PAGE,S0.D4.Slice1,control,27,ACK commit,4434432,4436432
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,28,B,4436432,4494876
+reference,PAGE,S0.D4.Slice1,control,28,decode,4494876,4496876
+reference,PAGE,S0.D4.Slice1,control,28,stage,4496876,4528876
+reference,PAGE,S0.D4.Slice1,control,28,drain,4528876,4560876
+reference,PAGE,S0.D4.Slice1,rx,28,write RX,4560876,4592876
+reference,PAGE,S0.D4.Slice1,control,28,ACK commit,4592876,4594876
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,29,B,4594876,4653320
+reference,PAGE,S0.D4.Slice1,control,29,decode,4653320,4655320
+reference,PAGE,S0.D4.Slice1,control,29,stage,4655320,4687320
+reference,PAGE,S0.D4.Slice1,control,29,drain,4687320,4719320
+reference,PAGE,S0.D4.Slice1,rx,29,write RX,4719320,4751320
+reference,PAGE,S0.D4.Slice1,control,29,ACK commit,4751320,4753320
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,30,B,4753320,4811764
+reference,PAGE,S0.D4.Slice1,control,30,decode,4811764,4813764
+reference,PAGE,S0.D4.Slice1,control,30,stage,4813764,4845764
+reference,PAGE,S0.D4.Slice1,control,30,drain,4845764,4877764
+reference,PAGE,S0.D4.Slice1,rx,30,write RX,4877764,4909764
+reference,PAGE,S0.D4.Slice1,control,30,ACK commit,4909764,4911764
+reference,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,31,B,4911764,4970208
+reference,PAGE,S0.D4.Slice1,control,31,decode,4970208,4972208
+reference,PAGE,S0.D4.Slice1,control,31,stage,4972208,5004208
+reference,PAGE,S0.D4.Slice1,control,31,drain,5004208,5036208
+reference,PAGE,S0.D4.Slice1,rx,31,write RX,5036208,5068208
+reference,PAGE,S0.D4.Slice1,control,31,ACK commit,5068208,5070208
+reference,PAGE,S0.D4.Slice1,rx,0,paced reads into original input interface,5070208,6094208
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,B,0,58444
+reference,ATT,S0.D4.Slice1,control,0,decode,58444,60444
+reference,ATT,S0.D4.Slice1,control,0,stage,60444,92444
+reference,ATT,S0.D4.Slice1,control,0,drain,92444,124444
+reference,ATT,S0.D4.Slice1,rx,0,write RX,124444,156444
+reference,ATT,S0.D4.Slice1,control,0,ACK commit,156444,158444
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,B,158444,216888
+reference,ATT,S0.D4.Slice1,control,1,decode,216888,218888
+reference,ATT,S0.D4.Slice1,control,1,stage,218888,250888
+reference,ATT,S0.D4.Slice1,control,1,drain,250888,282888
+reference,ATT,S0.D4.Slice1,rx,1,write RX,282888,314888
+reference,ATT,S0.D4.Slice1,control,1,ACK commit,314888,316888
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,B,316888,375332
+reference,ATT,S0.D4.Slice1,control,2,decode,375332,377332
+reference,ATT,S0.D4.Slice1,control,2,stage,377332,409332
+reference,ATT,S0.D4.Slice1,control,2,drain,409332,441332
+reference,ATT,S0.D4.Slice1,rx,2,write RX,441332,473332
+reference,ATT,S0.D4.Slice1,control,2,ACK commit,473332,475332
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,B,475332,533776
+reference,ATT,S0.D4.Slice1,control,3,decode,533776,535776
+reference,ATT,S0.D4.Slice1,control,3,stage,535776,567776
+reference,ATT,S0.D4.Slice1,control,3,drain,567776,599776
+reference,ATT,S0.D4.Slice1,rx,3,write RX,599776,631776
+reference,ATT,S0.D4.Slice1,control,3,ACK commit,631776,633776
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,B,633776,692220
+reference,ATT,S0.D4.Slice1,control,4,decode,692220,694220
+reference,ATT,S0.D4.Slice1,control,4,stage,694220,726220
+reference,ATT,S0.D4.Slice1,control,4,drain,726220,758220
+reference,ATT,S0.D4.Slice1,rx,4,write RX,758220,790220
+reference,ATT,S0.D4.Slice1,control,4,ACK commit,790220,792220
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,B,792220,850664
+reference,ATT,S0.D4.Slice1,control,5,decode,850664,852664
+reference,ATT,S0.D4.Slice1,control,5,stage,852664,884664
+reference,ATT,S0.D4.Slice1,control,5,drain,884664,916664
+reference,ATT,S0.D4.Slice1,rx,5,write RX,916664,948664
+reference,ATT,S0.D4.Slice1,control,5,ACK commit,948664,950664
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,B,950664,1009108
+reference,ATT,S0.D4.Slice1,control,6,decode,1009108,1011108
+reference,ATT,S0.D4.Slice1,control,6,stage,1011108,1043108
+reference,ATT,S0.D4.Slice1,control,6,drain,1043108,1075108
+reference,ATT,S0.D4.Slice1,rx,6,write RX,1075108,1107108
+reference,ATT,S0.D4.Slice1,control,6,ACK commit,1107108,1109108
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,B,1109108,1167552
+reference,ATT,S0.D4.Slice1,control,7,decode,1167552,1169552
+reference,ATT,S0.D4.Slice1,control,7,stage,1169552,1201552
+reference,ATT,S0.D4.Slice1,control,7,drain,1201552,1233552
+reference,ATT,S0.D4.Slice1,rx,7,write RX,1233552,1265552
+reference,ATT,S0.D4.Slice1,control,7,ACK commit,1265552,1267552
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,B,1267552,1325996
+reference,ATT,S0.D4.Slice1,control,8,decode,1325996,1327996
+reference,ATT,S0.D4.Slice1,control,8,stage,1327996,1359996
+reference,ATT,S0.D4.Slice1,control,8,drain,1359996,1391996
+reference,ATT,S0.D4.Slice1,rx,8,write RX,1391996,1423996
+reference,ATT,S0.D4.Slice1,control,8,ACK commit,1423996,1425996
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,B,1425996,1484440
+reference,ATT,S0.D4.Slice1,control,9,decode,1484440,1486440
+reference,ATT,S0.D4.Slice1,control,9,stage,1486440,1518440
+reference,ATT,S0.D4.Slice1,control,9,drain,1518440,1550440
+reference,ATT,S0.D4.Slice1,rx,9,write RX,1550440,1582440
+reference,ATT,S0.D4.Slice1,control,9,ACK commit,1582440,1584440
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,B,1584440,1642884
+reference,ATT,S0.D4.Slice1,control,10,decode,1642884,1644884
+reference,ATT,S0.D4.Slice1,control,10,stage,1644884,1676884
+reference,ATT,S0.D4.Slice1,control,10,drain,1676884,1708884
+reference,ATT,S0.D4.Slice1,rx,10,write RX,1708884,1740884
+reference,ATT,S0.D4.Slice1,control,10,ACK commit,1740884,1742884
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,B,1742884,1801328
+reference,ATT,S0.D4.Slice1,control,11,decode,1801328,1803328
+reference,ATT,S0.D4.Slice1,control,11,stage,1803328,1835328
+reference,ATT,S0.D4.Slice1,control,11,drain,1835328,1867328
+reference,ATT,S0.D4.Slice1,rx,11,write RX,1867328,1899328
+reference,ATT,S0.D4.Slice1,control,11,ACK commit,1899328,1901328
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,B,1901328,1959772
+reference,ATT,S0.D4.Slice1,control,12,decode,1959772,1961772
+reference,ATT,S0.D4.Slice1,control,12,stage,1961772,1993772
+reference,ATT,S0.D4.Slice1,control,12,drain,1993772,2025772
+reference,ATT,S0.D4.Slice1,rx,12,write RX,2025772,2057772
+reference,ATT,S0.D4.Slice1,control,12,ACK commit,2057772,2059772
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,B,2059772,2118216
+reference,ATT,S0.D4.Slice1,control,13,decode,2118216,2120216
+reference,ATT,S0.D4.Slice1,control,13,stage,2120216,2152216
+reference,ATT,S0.D4.Slice1,control,13,drain,2152216,2184216
+reference,ATT,S0.D4.Slice1,rx,13,write RX,2184216,2216216
+reference,ATT,S0.D4.Slice1,control,13,ACK commit,2216216,2218216
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,B,2218216,2276660
+reference,ATT,S0.D4.Slice1,control,14,decode,2276660,2278660
+reference,ATT,S0.D4.Slice1,control,14,stage,2278660,2310660
+reference,ATT,S0.D4.Slice1,control,14,drain,2310660,2342660
+reference,ATT,S0.D4.Slice1,rx,14,write RX,2342660,2374660
+reference,ATT,S0.D4.Slice1,control,14,ACK commit,2374660,2376660
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,B,2376660,2435104
+reference,ATT,S0.D4.Slice1,control,15,decode,2435104,2437104
+reference,ATT,S0.D4.Slice1,control,15,stage,2437104,2469104
+reference,ATT,S0.D4.Slice1,control,15,drain,2469104,2501104
+reference,ATT,S0.D4.Slice1,rx,15,write RX,2501104,2533104
+reference,ATT,S0.D4.Slice1,control,15,ACK commit,2533104,2535104
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,B,2535104,2593548
+reference,ATT,S0.D4.Slice1,control,16,decode,2593548,2595548
+reference,ATT,S0.D4.Slice1,control,16,stage,2595548,2627548
+reference,ATT,S0.D4.Slice1,control,16,drain,2627548,2659548
+reference,ATT,S0.D4.Slice1,rx,16,write RX,2659548,2691548
+reference,ATT,S0.D4.Slice1,control,16,ACK commit,2691548,2693548
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,B,2693548,2751992
+reference,ATT,S0.D4.Slice1,control,17,decode,2751992,2753992
+reference,ATT,S0.D4.Slice1,control,17,stage,2753992,2785992
+reference,ATT,S0.D4.Slice1,control,17,drain,2785992,2817992
+reference,ATT,S0.D4.Slice1,rx,17,write RX,2817992,2849992
+reference,ATT,S0.D4.Slice1,control,17,ACK commit,2849992,2851992
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,B,2851992,2910436
+reference,ATT,S0.D4.Slice1,control,18,decode,2910436,2912436
+reference,ATT,S0.D4.Slice1,control,18,stage,2912436,2944436
+reference,ATT,S0.D4.Slice1,control,18,drain,2944436,2976436
+reference,ATT,S0.D4.Slice1,rx,18,write RX,2976436,3008436
+reference,ATT,S0.D4.Slice1,control,18,ACK commit,3008436,3010436
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,B,3010436,3068880
+reference,ATT,S0.D4.Slice1,control,19,decode,3068880,3070880
+reference,ATT,S0.D4.Slice1,control,19,stage,3070880,3102880
+reference,ATT,S0.D4.Slice1,control,19,drain,3102880,3134880
+reference,ATT,S0.D4.Slice1,rx,19,write RX,3134880,3166880
+reference,ATT,S0.D4.Slice1,control,19,ACK commit,3166880,3168880
+reference,ATT,S0.D4.Slice1,rx,0,paced reads into original input interface,3168880,4320880
+reference,ATT,S0.D4.Slice1,tx,0,read TX,4320880,4352880
+reference,ATT,S0.D4.Slice1,control,0,stage,4352880,4384880
+reference,ATT,S0.D4.Slice1,control,0,header,4384880,4386880
+reference,ATT,S0.D4.Slice1,control,0,drain,4386880,4418880
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,C,4418880,4477324
+reference,ATT,S0.D4.Slice1,control,0,ACK commit,4477324,4479324
+reference,ATT,S0.D4.Slice1,tx,1,read TX,4479324,4511324
+reference,ATT,S0.D4.Slice1,control,1,stage,4511324,4543324
+reference,ATT,S0.D4.Slice1,control,1,header,4543324,4545324
+reference,ATT,S0.D4.Slice1,control,1,drain,4545324,4577324
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,C,4577324,4635768
+reference,ATT,S0.D4.Slice1,control,1,ACK commit,4635768,4637768
+reference,ATT,S0.D4.Slice1,tx,2,read TX,4637768,4669768
+reference,ATT,S0.D4.Slice1,control,2,stage,4669768,4701768
+reference,ATT,S0.D4.Slice1,control,2,header,4701768,4703768
+reference,ATT,S0.D4.Slice1,control,2,drain,4703768,4735768
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,C,4735768,4794212
+reference,ATT,S0.D4.Slice1,control,2,ACK commit,4794212,4796212
+reference,ATT,S0.D4.Slice1,tx,3,read TX,4796212,4828212
+reference,ATT,S0.D4.Slice1,control,3,stage,4828212,4860212
+reference,ATT,S0.D4.Slice1,control,3,header,4860212,4862212
+reference,ATT,S0.D4.Slice1,control,3,drain,4862212,4894212
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,C,4894212,4952656
+reference,ATT,S0.D4.Slice1,control,3,ACK commit,4952656,4954656
+reference,ATT,S0.D4.Slice1,tx,4,read TX,4954656,4986656
+reference,ATT,S0.D4.Slice1,control,4,stage,4986656,5018656
+reference,ATT,S0.D4.Slice1,control,4,header,5018656,5020656
+reference,ATT,S0.D4.Slice1,control,4,drain,5020656,5052656
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,C,5052656,5111100
+reference,ATT,S0.D4.Slice1,control,4,ACK commit,5111100,5113100
+reference,ATT,S0.D4.Slice1,tx,5,read TX,5113100,5145100
+reference,ATT,S0.D4.Slice1,control,5,stage,5145100,5177100
+reference,ATT,S0.D4.Slice1,control,5,header,5177100,5179100
+reference,ATT,S0.D4.Slice1,control,5,drain,5179100,5211100
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,C,5211100,5269544
+reference,ATT,S0.D4.Slice1,control,5,ACK commit,5269544,5271544
+reference,ATT,S0.D4.Slice1,tx,6,read TX,5271544,5303544
+reference,ATT,S0.D4.Slice1,control,6,stage,5303544,5335544
+reference,ATT,S0.D4.Slice1,control,6,header,5335544,5337544
+reference,ATT,S0.D4.Slice1,control,6,drain,5337544,5369544
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,C,5369544,5427988
+reference,ATT,S0.D4.Slice1,control,6,ACK commit,5427988,5429988
+reference,ATT,S0.D4.Slice1,tx,7,read TX,5429988,5461988
+reference,ATT,S0.D4.Slice1,control,7,stage,5461988,5493988
+reference,ATT,S0.D4.Slice1,control,7,header,5493988,5495988
+reference,ATT,S0.D4.Slice1,control,7,drain,5495988,5527988
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,C,5527988,5586432
+reference,ATT,S0.D4.Slice1,control,7,ACK commit,5586432,5588432
+reference,ATT,S0.D4.Slice1,tx,8,read TX,5588432,5620432
+reference,ATT,S0.D4.Slice1,control,8,stage,5620432,5652432
+reference,ATT,S0.D4.Slice1,control,8,header,5652432,5654432
+reference,ATT,S0.D4.Slice1,control,8,drain,5654432,5686432
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,C,5686432,5744876
+reference,ATT,S0.D4.Slice1,control,8,ACK commit,5744876,5746876
+reference,ATT,S0.D4.Slice1,tx,9,read TX,5746876,5778876
+reference,ATT,S0.D4.Slice1,control,9,stage,5778876,5810876
+reference,ATT,S0.D4.Slice1,control,9,header,5810876,5812876
+reference,ATT,S0.D4.Slice1,control,9,drain,5812876,5844876
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,C,5844876,5903320
+reference,ATT,S0.D4.Slice1,control,9,ACK commit,5903320,5905320
+reference,ATT,S0.D4.Slice1,tx,10,read TX,5905320,5937320
+reference,ATT,S0.D4.Slice1,control,10,stage,5937320,5969320
+reference,ATT,S0.D4.Slice1,control,10,header,5969320,5971320
+reference,ATT,S0.D4.Slice1,control,10,drain,5971320,6003320
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,C,6003320,6061764
+reference,ATT,S0.D4.Slice1,control,10,ACK commit,6061764,6063764
+reference,ATT,S0.D4.Slice1,tx,11,read TX,6063764,6095764
+reference,ATT,S0.D4.Slice1,control,11,stage,6095764,6127764
+reference,ATT,S0.D4.Slice1,control,11,header,6127764,6129764
+reference,ATT,S0.D4.Slice1,control,11,drain,6129764,6161764
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,C,6161764,6220208
+reference,ATT,S0.D4.Slice1,control,11,ACK commit,6220208,6222208
+reference,ATT,S0.D4.Slice1,tx,12,read TX,6222208,6254208
+reference,ATT,S0.D4.Slice1,control,12,stage,6254208,6286208
+reference,ATT,S0.D4.Slice1,control,12,header,6286208,6288208
+reference,ATT,S0.D4.Slice1,control,12,drain,6288208,6320208
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,C,6320208,6378652
+reference,ATT,S0.D4.Slice1,control,12,ACK commit,6378652,6380652
+reference,ATT,S0.D4.Slice1,tx,13,read TX,6380652,6412652
+reference,ATT,S0.D4.Slice1,control,13,stage,6412652,6444652
+reference,ATT,S0.D4.Slice1,control,13,header,6444652,6446652
+reference,ATT,S0.D4.Slice1,control,13,drain,6446652,6478652
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,C,6478652,6537096
+reference,ATT,S0.D4.Slice1,control,13,ACK commit,6537096,6539096
+reference,ATT,S0.D4.Slice1,tx,14,read TX,6539096,6571096
+reference,ATT,S0.D4.Slice1,control,14,stage,6571096,6603096
+reference,ATT,S0.D4.Slice1,control,14,header,6603096,6605096
+reference,ATT,S0.D4.Slice1,control,14,drain,6605096,6637096
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,C,6637096,6695540
+reference,ATT,S0.D4.Slice1,control,14,ACK commit,6695540,6697540
+reference,ATT,S0.D4.Slice1,tx,15,read TX,6697540,6729540
+reference,ATT,S0.D4.Slice1,control,15,stage,6729540,6761540
+reference,ATT,S0.D4.Slice1,control,15,header,6761540,6763540
+reference,ATT,S0.D4.Slice1,control,15,drain,6763540,6795540
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,C,6795540,6853984
+reference,ATT,S0.D4.Slice1,control,15,ACK commit,6853984,6855984
+reference,ATT,S0.D4.Slice1,tx,16,read TX,6855984,6887984
+reference,ATT,S0.D4.Slice1,control,16,stage,6887984,6919984
+reference,ATT,S0.D4.Slice1,control,16,header,6919984,6921984
+reference,ATT,S0.D4.Slice1,control,16,drain,6921984,6953984
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,C,6953984,7012428
+reference,ATT,S0.D4.Slice1,control,16,ACK commit,7012428,7014428
+reference,ATT,S0.D4.Slice1,tx,17,read TX,7014428,7046428
+reference,ATT,S0.D4.Slice1,control,17,stage,7046428,7078428
+reference,ATT,S0.D4.Slice1,control,17,header,7078428,7080428
+reference,ATT,S0.D4.Slice1,control,17,drain,7080428,7112428
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,C,7112428,7170872
+reference,ATT,S0.D4.Slice1,control,17,ACK commit,7170872,7172872
+reference,ATT,S0.D4.Slice1,tx,18,read TX,7172872,7204872
+reference,ATT,S0.D4.Slice1,control,18,stage,7204872,7236872
+reference,ATT,S0.D4.Slice1,control,18,header,7236872,7238872
+reference,ATT,S0.D4.Slice1,control,18,drain,7238872,7270872
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,C,7270872,7329316
+reference,ATT,S0.D4.Slice1,control,18,ACK commit,7329316,7331316
+reference,ATT,S0.D4.Slice1,tx,19,read TX,7331316,7363316
+reference,ATT,S0.D4.Slice1,control,19,stage,7363316,7395316
+reference,ATT,S0.D4.Slice1,control,19,header,7395316,7397316
+reference,ATT,S0.D4.Slice1,control,19,drain,7397316,7429316
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,C,7429316,7487760
+reference,ATT,S0.D4.Slice1,control,19,ACK commit,7487760,7489760
+reference,ATT,S0.D4.Slice1,tx,20,read TX,7489760,7521760
+reference,ATT,S0.D4.Slice1,control,20,stage,7521760,7553760
+reference,ATT,S0.D4.Slice1,control,20,header,7553760,7555760
+reference,ATT,S0.D4.Slice1,control,20,drain,7555760,7587760
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,20,C,7587760,7646204
+reference,ATT,S0.D4.Slice1,control,20,ACK commit,7646204,7648204
+reference,ATT,S0.D4.Slice1,tx,21,read TX,7648204,7680204
+reference,ATT,S0.D4.Slice1,control,21,stage,7680204,7712204
+reference,ATT,S0.D4.Slice1,control,21,header,7712204,7714204
+reference,ATT,S0.D4.Slice1,control,21,drain,7714204,7746204
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,21,C,7746204,7804648
+reference,ATT,S0.D4.Slice1,control,21,ACK commit,7804648,7806648
+reference,ATT,S0.D4.Slice1,tx,22,read TX,7806648,7838648
+reference,ATT,S0.D4.Slice1,control,22,stage,7838648,7870648
+reference,ATT,S0.D4.Slice1,control,22,header,7870648,7872648
+reference,ATT,S0.D4.Slice1,control,22,drain,7872648,7904648
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,22,C,7904648,7963092
+reference,ATT,S0.D4.Slice1,control,22,ACK commit,7963092,7965092
+reference,ATT,S0.D4.Slice1,tx,23,read TX,7965092,7997092
+reference,ATT,S0.D4.Slice1,control,23,stage,7997092,8029092
+reference,ATT,S0.D4.Slice1,control,23,header,8029092,8031092
+reference,ATT,S0.D4.Slice1,control,23,drain,8031092,8063092
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,23,C,8063092,8121536
+reference,ATT,S0.D4.Slice1,control,23,ACK commit,8121536,8123536
+reference,ATT,S0.D4.Slice1,tx,24,read TX,8123536,8155536
+reference,ATT,S0.D4.Slice1,control,24,stage,8155536,8187536
+reference,ATT,S0.D4.Slice1,control,24,header,8187536,8189536
+reference,ATT,S0.D4.Slice1,control,24,drain,8189536,8221536
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,24,C,8221536,8279980
+reference,ATT,S0.D4.Slice1,control,24,ACK commit,8279980,8281980
+reference,ATT,S0.D4.Slice1,tx,25,read TX,8281980,8313980
+reference,ATT,S0.D4.Slice1,control,25,stage,8313980,8345980
+reference,ATT,S0.D4.Slice1,control,25,header,8345980,8347980
+reference,ATT,S0.D4.Slice1,control,25,drain,8347980,8379980
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,25,C,8379980,8438424
+reference,ATT,S0.D4.Slice1,control,25,ACK commit,8438424,8440424
+reference,ATT,S0.D4.Slice1,tx,26,read TX,8440424,8472424
+reference,ATT,S0.D4.Slice1,control,26,stage,8472424,8504424
+reference,ATT,S0.D4.Slice1,control,26,header,8504424,8506424
+reference,ATT,S0.D4.Slice1,control,26,drain,8506424,8538424
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,26,C,8538424,8596868
+reference,ATT,S0.D4.Slice1,control,26,ACK commit,8596868,8598868
+reference,ATT,S0.D4.Slice1,tx,27,read TX,8598868,8630868
+reference,ATT,S0.D4.Slice1,control,27,stage,8630868,8662868
+reference,ATT,S0.D4.Slice1,control,27,header,8662868,8664868
+reference,ATT,S0.D4.Slice1,control,27,drain,8664868,8696868
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,27,C,8696868,8755312
+reference,ATT,S0.D4.Slice1,control,27,ACK commit,8755312,8757312
+reference,ATT,S0.D4.Slice1,tx,28,read TX,8757312,8789312
+reference,ATT,S0.D4.Slice1,control,28,stage,8789312,8821312
+reference,ATT,S0.D4.Slice1,control,28,header,8821312,8823312
+reference,ATT,S0.D4.Slice1,control,28,drain,8823312,8855312
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,28,C,8855312,8913756
+reference,ATT,S0.D4.Slice1,control,28,ACK commit,8913756,8915756
+reference,ATT,S0.D4.Slice1,tx,29,read TX,8915756,8947756
+reference,ATT,S0.D4.Slice1,control,29,stage,8947756,8979756
+reference,ATT,S0.D4.Slice1,control,29,header,8979756,8981756
+reference,ATT,S0.D4.Slice1,control,29,drain,8981756,9013756
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,29,C,9013756,9072200
+reference,ATT,S0.D4.Slice1,control,29,ACK commit,9072200,9074200
+reference,ATT,S0.D4.Slice1,tx,30,read TX,9074200,9106200
+reference,ATT,S0.D4.Slice1,control,30,stage,9106200,9138200
+reference,ATT,S0.D4.Slice1,control,30,header,9138200,9140200
+reference,ATT,S0.D4.Slice1,control,30,drain,9140200,9172200
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,30,C,9172200,9230644
+reference,ATT,S0.D4.Slice1,control,30,ACK commit,9230644,9232644
+reference,ATT,S0.D4.Slice1,tx,31,read TX,9232644,9264644
+reference,ATT,S0.D4.Slice1,control,31,stage,9264644,9296644
+reference,ATT,S0.D4.Slice1,control,31,header,9296644,9298644
+reference,ATT,S0.D4.Slice1,control,31,drain,9298644,9330644
+reference,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,31,C,9330644,9389088
+reference,ATT,S0.D4.Slice1,control,31,ACK commit,9389088,9391088
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,0,D,0,58444
+reference,EXP,S0.D6.Slice3,control,0,decode,58444,59444
+reference,EXP,S0.D6.Slice3,control,0,stage,59444,75444
+reference,EXP,S0.D6.Slice3,control,0,drain,75444,91444
+reference,EXP,S0.D6.Slice3,rx,0,write RX,91444,107444
+reference,EXP,S0.D6.Slice3,control,0,ACK commit,107444,108444
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,1,D,108444,166888
+reference,EXP,S0.D6.Slice3,control,1,decode,166888,167888
+reference,EXP,S0.D6.Slice3,control,1,stage,167888,183888
+reference,EXP,S0.D6.Slice3,control,1,drain,183888,199888
+reference,EXP,S0.D6.Slice3,rx,1,write RX,199888,215888
+reference,EXP,S0.D6.Slice3,control,1,ACK commit,215888,216888
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,2,D,216888,275332
+reference,EXP,S0.D6.Slice3,control,2,decode,275332,276332
+reference,EXP,S0.D6.Slice3,control,2,stage,276332,292332
+reference,EXP,S0.D6.Slice3,control,2,drain,292332,308332
+reference,EXP,S0.D6.Slice3,rx,2,write RX,308332,324332
+reference,EXP,S0.D6.Slice3,control,2,ACK commit,324332,325332
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,3,D,325332,383776
+reference,EXP,S0.D6.Slice3,control,3,decode,383776,384776
+reference,EXP,S0.D6.Slice3,control,3,stage,384776,400776
+reference,EXP,S0.D6.Slice3,control,3,drain,400776,416776
+reference,EXP,S0.D6.Slice3,rx,3,write RX,416776,432776
+reference,EXP,S0.D6.Slice3,control,3,ACK commit,432776,433776
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,4,D,433776,492220
+reference,EXP,S0.D6.Slice3,control,4,decode,492220,493220
+reference,EXP,S0.D6.Slice3,control,4,stage,493220,509220
+reference,EXP,S0.D6.Slice3,control,4,drain,509220,525220
+reference,EXP,S0.D6.Slice3,rx,4,write RX,525220,541220
+reference,EXP,S0.D6.Slice3,control,4,ACK commit,541220,542220
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,5,D,542220,600664
+reference,EXP,S0.D6.Slice3,control,5,decode,600664,601664
+reference,EXP,S0.D6.Slice3,control,5,stage,601664,617664
+reference,EXP,S0.D6.Slice3,control,5,drain,617664,633664
+reference,EXP,S0.D6.Slice3,rx,5,write RX,633664,649664
+reference,EXP,S0.D6.Slice3,control,5,ACK commit,649664,650664
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,6,D,650664,709108
+reference,EXP,S0.D6.Slice3,control,6,decode,709108,710108
+reference,EXP,S0.D6.Slice3,control,6,stage,710108,726108
+reference,EXP,S0.D6.Slice3,control,6,drain,726108,742108
+reference,EXP,S0.D6.Slice3,rx,6,write RX,742108,758108
+reference,EXP,S0.D6.Slice3,control,6,ACK commit,758108,759108
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,7,D,759108,817552
+reference,EXP,S0.D6.Slice3,control,7,decode,817552,818552
+reference,EXP,S0.D6.Slice3,control,7,stage,818552,834552
+reference,EXP,S0.D6.Slice3,control,7,drain,834552,850552
+reference,EXP,S0.D6.Slice3,rx,7,write RX,850552,866552
+reference,EXP,S0.D6.Slice3,control,7,ACK commit,866552,867552
+reference,EXP,S0.D6.Slice3,rx,0,paced reads into original input interface,867552,995552
+reference,EXP,S0.D6.Slice3,tx,0,read TX,995552,1011552
+reference,EXP,S0.D6.Slice3,control,0,stage,1011552,1027552
+reference,EXP,S0.D6.Slice3,control,0,header,1027552,1028552
+reference,EXP,S0.D6.Slice3,control,0,drain,1028552,1044552
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,0,E,1044552,1102996
+reference,EXP,S0.D6.Slice3,control,0,ACK commit,1102996,1103996
+reference,EXP,S0.D6.Slice3,tx,1,read TX,1103996,1119996
+reference,EXP,S0.D6.Slice3,control,1,stage,1119996,1135996
+reference,EXP,S0.D6.Slice3,control,1,header,1135996,1136996
+reference,EXP,S0.D6.Slice3,control,1,drain,1136996,1152996
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,1,E,1152996,1211440
+reference,EXP,S0.D6.Slice3,control,1,ACK commit,1211440,1212440
+reference,EXP,S0.D6.Slice3,tx,2,read TX,1212440,1228440
+reference,EXP,S0.D6.Slice3,control,2,stage,1228440,1244440
+reference,EXP,S0.D6.Slice3,control,2,header,1244440,1245440
+reference,EXP,S0.D6.Slice3,control,2,drain,1245440,1261440
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,2,E,1261440,1319884
+reference,EXP,S0.D6.Slice3,control,2,ACK commit,1319884,1320884
+reference,EXP,S0.D6.Slice3,tx,3,read TX,1320884,1336884
+reference,EXP,S0.D6.Slice3,control,3,stage,1336884,1352884
+reference,EXP,S0.D6.Slice3,control,3,header,1352884,1353884
+reference,EXP,S0.D6.Slice3,control,3,drain,1353884,1369884
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,3,E,1369884,1428328
+reference,EXP,S0.D6.Slice3,control,3,ACK commit,1428328,1429328
+reference,EXP,S0.D6.Slice3,tx,4,read TX,1429328,1445328
+reference,EXP,S0.D6.Slice3,control,4,stage,1445328,1461328
+reference,EXP,S0.D6.Slice3,control,4,header,1461328,1462328
+reference,EXP,S0.D6.Slice3,control,4,drain,1462328,1478328
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,4,E,1478328,1536772
+reference,EXP,S0.D6.Slice3,control,4,ACK commit,1536772,1537772
+reference,EXP,S0.D6.Slice3,tx,5,read TX,1537772,1553772
+reference,EXP,S0.D6.Slice3,control,5,stage,1553772,1569772
+reference,EXP,S0.D6.Slice3,control,5,header,1569772,1570772
+reference,EXP,S0.D6.Slice3,control,5,drain,1570772,1586772
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,5,E,1586772,1645216
+reference,EXP,S0.D6.Slice3,control,5,ACK commit,1645216,1646216
+reference,EXP,S0.D6.Slice3,tx,6,read TX,1646216,1662216
+reference,EXP,S0.D6.Slice3,control,6,stage,1662216,1678216
+reference,EXP,S0.D6.Slice3,control,6,header,1678216,1679216
+reference,EXP,S0.D6.Slice3,control,6,drain,1679216,1695216
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,6,E,1695216,1753660
+reference,EXP,S0.D6.Slice3,control,6,ACK commit,1753660,1754660
+reference,EXP,S0.D6.Slice3,tx,7,read TX,1754660,1770660
+reference,EXP,S0.D6.Slice3,control,7,stage,1770660,1786660
+reference,EXP,S0.D6.Slice3,control,7,header,1786660,1787660
+reference,EXP,S0.D6.Slice3,control,7,drain,1787660,1803660
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,7,E,1803660,1862104
+reference,EXP,S0.D6.Slice3,control,7,ACK commit,1862104,1863104
+reference,EXP,S0.D6.Slice3,tx,8,read TX,1863104,1879104
+reference,EXP,S0.D6.Slice3,control,8,stage,1879104,1895104
+reference,EXP,S0.D6.Slice3,control,8,header,1895104,1896104
+reference,EXP,S0.D6.Slice3,control,8,drain,1896104,1912104
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,8,E,1912104,1970548
+reference,EXP,S0.D6.Slice3,control,8,ACK commit,1970548,1971548
+reference,EXP,S0.D6.Slice3,tx,9,read TX,1971548,1987548
+reference,EXP,S0.D6.Slice3,control,9,stage,1987548,2003548
+reference,EXP,S0.D6.Slice3,control,9,header,2003548,2004548
+reference,EXP,S0.D6.Slice3,control,9,drain,2004548,2020548
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,9,E,2020548,2078992
+reference,EXP,S0.D6.Slice3,control,9,ACK commit,2078992,2079992
+reference,EXP,S0.D6.Slice3,tx,10,read TX,2079992,2095992
+reference,EXP,S0.D6.Slice3,control,10,stage,2095992,2111992
+reference,EXP,S0.D6.Slice3,control,10,header,2111992,2112992
+reference,EXP,S0.D6.Slice3,control,10,drain,2112992,2128992
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,10,E,2128992,2187436
+reference,EXP,S0.D6.Slice3,control,10,ACK commit,2187436,2188436
+reference,EXP,S0.D6.Slice3,tx,11,read TX,2188436,2204436
+reference,EXP,S0.D6.Slice3,control,11,stage,2204436,2220436
+reference,EXP,S0.D6.Slice3,control,11,header,2220436,2221436
+reference,EXP,S0.D6.Slice3,control,11,drain,2221436,2237436
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,11,E,2237436,2295880
+reference,EXP,S0.D6.Slice3,control,11,ACK commit,2295880,2296880
+reference,EXP,S0.D6.Slice3,tx,12,read TX,2296880,2312880
+reference,EXP,S0.D6.Slice3,control,12,stage,2312880,2328880
+reference,EXP,S0.D6.Slice3,control,12,header,2328880,2329880
+reference,EXP,S0.D6.Slice3,control,12,drain,2329880,2345880
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,12,E,2345880,2404324
+reference,EXP,S0.D6.Slice3,control,12,ACK commit,2404324,2405324
+reference,EXP,S0.D6.Slice3,tx,13,read TX,2405324,2421324
+reference,EXP,S0.D6.Slice3,control,13,stage,2421324,2437324
+reference,EXP,S0.D6.Slice3,control,13,header,2437324,2438324
+reference,EXP,S0.D6.Slice3,control,13,drain,2438324,2454324
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,13,E,2454324,2512768
+reference,EXP,S0.D6.Slice3,control,13,ACK commit,2512768,2513768
+reference,EXP,S0.D6.Slice3,tx,14,read TX,2513768,2529768
+reference,EXP,S0.D6.Slice3,control,14,stage,2529768,2545768
+reference,EXP,S0.D6.Slice3,control,14,header,2545768,2546768
+reference,EXP,S0.D6.Slice3,control,14,drain,2546768,2562768
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,14,E,2562768,2621212
+reference,EXP,S0.D6.Slice3,control,14,ACK commit,2621212,2622212
+reference,EXP,S0.D6.Slice3,tx,15,read TX,2622212,2638212
+reference,EXP,S0.D6.Slice3,control,15,stage,2638212,2654212
+reference,EXP,S0.D6.Slice3,control,15,header,2654212,2655212
+reference,EXP,S0.D6.Slice3,control,15,drain,2655212,2671212
+reference,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,15,E,2671212,2729656
+reference,EXP,S0.D6.Slice3,control,15,ACK commit,2729656,2730656
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,B,0,29222
+optimistic,PAGE,S0.D4.Slice1,control,0,decode,29222,31222
+optimistic,PAGE,S0.D4.Slice1,control,0,stage,31222,63222
+optimistic,PAGE,S0.D4.Slice1,control,0,drain,63222,95222
+optimistic,PAGE,S0.D4.Slice1,rx,0,write RX,95222,127222
+optimistic,PAGE,S0.D4.Slice1,control,0,ACK commit,127222,129222
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,B,129222,158444
+optimistic,PAGE,S0.D4.Slice1,control,1,decode,158444,160444
+optimistic,PAGE,S0.D4.Slice1,control,1,stage,160444,192444
+optimistic,PAGE,S0.D4.Slice1,control,1,drain,192444,224444
+optimistic,PAGE,S0.D4.Slice1,rx,1,write RX,224444,256444
+optimistic,PAGE,S0.D4.Slice1,control,1,ACK commit,256444,258444
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,B,258444,287666
+optimistic,PAGE,S0.D4.Slice1,control,2,decode,287666,289666
+optimistic,PAGE,S0.D4.Slice1,control,2,stage,289666,321666
+optimistic,PAGE,S0.D4.Slice1,control,2,drain,321666,353666
+optimistic,PAGE,S0.D4.Slice1,rx,2,write RX,353666,385666
+optimistic,PAGE,S0.D4.Slice1,control,2,ACK commit,385666,387666
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,B,387666,416888
+optimistic,PAGE,S0.D4.Slice1,control,3,decode,416888,418888
+optimistic,PAGE,S0.D4.Slice1,control,3,stage,418888,450888
+optimistic,PAGE,S0.D4.Slice1,control,3,drain,450888,482888
+optimistic,PAGE,S0.D4.Slice1,rx,3,write RX,482888,514888
+optimistic,PAGE,S0.D4.Slice1,control,3,ACK commit,514888,516888
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,B,516888,546110
+optimistic,PAGE,S0.D4.Slice1,control,4,decode,546110,548110
+optimistic,PAGE,S0.D4.Slice1,control,4,stage,548110,580110
+optimistic,PAGE,S0.D4.Slice1,control,4,drain,580110,612110
+optimistic,PAGE,S0.D4.Slice1,rx,4,write RX,612110,644110
+optimistic,PAGE,S0.D4.Slice1,control,4,ACK commit,644110,646110
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,B,646110,675332
+optimistic,PAGE,S0.D4.Slice1,control,5,decode,675332,677332
+optimistic,PAGE,S0.D4.Slice1,control,5,stage,677332,709332
+optimistic,PAGE,S0.D4.Slice1,control,5,drain,709332,741332
+optimistic,PAGE,S0.D4.Slice1,rx,5,write RX,741332,773332
+optimistic,PAGE,S0.D4.Slice1,control,5,ACK commit,773332,775332
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,B,775332,804554
+optimistic,PAGE,S0.D4.Slice1,control,6,decode,804554,806554
+optimistic,PAGE,S0.D4.Slice1,control,6,stage,806554,838554
+optimistic,PAGE,S0.D4.Slice1,control,6,drain,838554,870554
+optimistic,PAGE,S0.D4.Slice1,rx,6,write RX,870554,902554
+optimistic,PAGE,S0.D4.Slice1,control,6,ACK commit,902554,904554
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,B,904554,933776
+optimistic,PAGE,S0.D4.Slice1,control,7,decode,933776,935776
+optimistic,PAGE,S0.D4.Slice1,control,7,stage,935776,967776
+optimistic,PAGE,S0.D4.Slice1,control,7,drain,967776,999776
+optimistic,PAGE,S0.D4.Slice1,rx,7,write RX,999776,1031776
+optimistic,PAGE,S0.D4.Slice1,control,7,ACK commit,1031776,1033776
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,B,1033776,1062998
+optimistic,PAGE,S0.D4.Slice1,control,8,decode,1062998,1064998
+optimistic,PAGE,S0.D4.Slice1,control,8,stage,1064998,1096998
+optimistic,PAGE,S0.D4.Slice1,control,8,drain,1096998,1128998
+optimistic,PAGE,S0.D4.Slice1,rx,8,write RX,1128998,1160998
+optimistic,PAGE,S0.D4.Slice1,control,8,ACK commit,1160998,1162998
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,B,1162998,1192220
+optimistic,PAGE,S0.D4.Slice1,control,9,decode,1192220,1194220
+optimistic,PAGE,S0.D4.Slice1,control,9,stage,1194220,1226220
+optimistic,PAGE,S0.D4.Slice1,control,9,drain,1226220,1258220
+optimistic,PAGE,S0.D4.Slice1,rx,9,write RX,1258220,1290220
+optimistic,PAGE,S0.D4.Slice1,control,9,ACK commit,1290220,1292220
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,B,1292220,1321442
+optimistic,PAGE,S0.D4.Slice1,control,10,decode,1321442,1323442
+optimistic,PAGE,S0.D4.Slice1,control,10,stage,1323442,1355442
+optimistic,PAGE,S0.D4.Slice1,control,10,drain,1355442,1387442
+optimistic,PAGE,S0.D4.Slice1,rx,10,write RX,1387442,1419442
+optimistic,PAGE,S0.D4.Slice1,control,10,ACK commit,1419442,1421442
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,B,1421442,1450664
+optimistic,PAGE,S0.D4.Slice1,control,11,decode,1450664,1452664
+optimistic,PAGE,S0.D4.Slice1,control,11,stage,1452664,1484664
+optimistic,PAGE,S0.D4.Slice1,control,11,drain,1484664,1516664
+optimistic,PAGE,S0.D4.Slice1,rx,11,write RX,1516664,1548664
+optimistic,PAGE,S0.D4.Slice1,control,11,ACK commit,1548664,1550664
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,B,1550664,1579886
+optimistic,PAGE,S0.D4.Slice1,control,12,decode,1579886,1581886
+optimistic,PAGE,S0.D4.Slice1,control,12,stage,1581886,1613886
+optimistic,PAGE,S0.D4.Slice1,control,12,drain,1613886,1645886
+optimistic,PAGE,S0.D4.Slice1,rx,12,write RX,1645886,1677886
+optimistic,PAGE,S0.D4.Slice1,control,12,ACK commit,1677886,1679886
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,B,1679886,1709108
+optimistic,PAGE,S0.D4.Slice1,control,13,decode,1709108,1711108
+optimistic,PAGE,S0.D4.Slice1,control,13,stage,1711108,1743108
+optimistic,PAGE,S0.D4.Slice1,control,13,drain,1743108,1775108
+optimistic,PAGE,S0.D4.Slice1,rx,13,write RX,1775108,1807108
+optimistic,PAGE,S0.D4.Slice1,control,13,ACK commit,1807108,1809108
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,B,1809108,1838330
+optimistic,PAGE,S0.D4.Slice1,control,14,decode,1838330,1840330
+optimistic,PAGE,S0.D4.Slice1,control,14,stage,1840330,1872330
+optimistic,PAGE,S0.D4.Slice1,control,14,drain,1872330,1904330
+optimistic,PAGE,S0.D4.Slice1,rx,14,write RX,1904330,1936330
+optimistic,PAGE,S0.D4.Slice1,control,14,ACK commit,1936330,1938330
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,B,1938330,1967552
+optimistic,PAGE,S0.D4.Slice1,control,15,decode,1967552,1969552
+optimistic,PAGE,S0.D4.Slice1,control,15,stage,1969552,2001552
+optimistic,PAGE,S0.D4.Slice1,control,15,drain,2001552,2033552
+optimistic,PAGE,S0.D4.Slice1,rx,15,write RX,2033552,2065552
+optimistic,PAGE,S0.D4.Slice1,control,15,ACK commit,2065552,2067552
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,B,2067552,2096774
+optimistic,PAGE,S0.D4.Slice1,control,16,decode,2096774,2098774
+optimistic,PAGE,S0.D4.Slice1,control,16,stage,2098774,2130774
+optimistic,PAGE,S0.D4.Slice1,control,16,drain,2130774,2162774
+optimistic,PAGE,S0.D4.Slice1,rx,16,write RX,2162774,2194774
+optimistic,PAGE,S0.D4.Slice1,control,16,ACK commit,2194774,2196774
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,B,2196774,2225996
+optimistic,PAGE,S0.D4.Slice1,control,17,decode,2225996,2227996
+optimistic,PAGE,S0.D4.Slice1,control,17,stage,2227996,2259996
+optimistic,PAGE,S0.D4.Slice1,control,17,drain,2259996,2291996
+optimistic,PAGE,S0.D4.Slice1,rx,17,write RX,2291996,2323996
+optimistic,PAGE,S0.D4.Slice1,control,17,ACK commit,2323996,2325996
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,B,2325996,2355218
+optimistic,PAGE,S0.D4.Slice1,control,18,decode,2355218,2357218
+optimistic,PAGE,S0.D4.Slice1,control,18,stage,2357218,2389218
+optimistic,PAGE,S0.D4.Slice1,control,18,drain,2389218,2421218
+optimistic,PAGE,S0.D4.Slice1,rx,18,write RX,2421218,2453218
+optimistic,PAGE,S0.D4.Slice1,control,18,ACK commit,2453218,2455218
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,B,2455218,2484440
+optimistic,PAGE,S0.D4.Slice1,control,19,decode,2484440,2486440
+optimistic,PAGE,S0.D4.Slice1,control,19,stage,2486440,2518440
+optimistic,PAGE,S0.D4.Slice1,control,19,drain,2518440,2550440
+optimistic,PAGE,S0.D4.Slice1,rx,19,write RX,2550440,2582440
+optimistic,PAGE,S0.D4.Slice1,control,19,ACK commit,2582440,2584440
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,20,B,2584440,2613662
+optimistic,PAGE,S0.D4.Slice1,control,20,decode,2613662,2615662
+optimistic,PAGE,S0.D4.Slice1,control,20,stage,2615662,2647662
+optimistic,PAGE,S0.D4.Slice1,control,20,drain,2647662,2679662
+optimistic,PAGE,S0.D4.Slice1,rx,20,write RX,2679662,2711662
+optimistic,PAGE,S0.D4.Slice1,control,20,ACK commit,2711662,2713662
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,21,B,2713662,2742884
+optimistic,PAGE,S0.D4.Slice1,control,21,decode,2742884,2744884
+optimistic,PAGE,S0.D4.Slice1,control,21,stage,2744884,2776884
+optimistic,PAGE,S0.D4.Slice1,control,21,drain,2776884,2808884
+optimistic,PAGE,S0.D4.Slice1,rx,21,write RX,2808884,2840884
+optimistic,PAGE,S0.D4.Slice1,control,21,ACK commit,2840884,2842884
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,22,B,2842884,2872106
+optimistic,PAGE,S0.D4.Slice1,control,22,decode,2872106,2874106
+optimistic,PAGE,S0.D4.Slice1,control,22,stage,2874106,2906106
+optimistic,PAGE,S0.D4.Slice1,control,22,drain,2906106,2938106
+optimistic,PAGE,S0.D4.Slice1,rx,22,write RX,2938106,2970106
+optimistic,PAGE,S0.D4.Slice1,control,22,ACK commit,2970106,2972106
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,23,B,2972106,3001328
+optimistic,PAGE,S0.D4.Slice1,control,23,decode,3001328,3003328
+optimistic,PAGE,S0.D4.Slice1,control,23,stage,3003328,3035328
+optimistic,PAGE,S0.D4.Slice1,control,23,drain,3035328,3067328
+optimistic,PAGE,S0.D4.Slice1,rx,23,write RX,3067328,3099328
+optimistic,PAGE,S0.D4.Slice1,control,23,ACK commit,3099328,3101328
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,24,B,3101328,3130550
+optimistic,PAGE,S0.D4.Slice1,control,24,decode,3130550,3132550
+optimistic,PAGE,S0.D4.Slice1,control,24,stage,3132550,3164550
+optimistic,PAGE,S0.D4.Slice1,control,24,drain,3164550,3196550
+optimistic,PAGE,S0.D4.Slice1,rx,24,write RX,3196550,3228550
+optimistic,PAGE,S0.D4.Slice1,control,24,ACK commit,3228550,3230550
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,25,B,3230550,3259772
+optimistic,PAGE,S0.D4.Slice1,control,25,decode,3259772,3261772
+optimistic,PAGE,S0.D4.Slice1,control,25,stage,3261772,3293772
+optimistic,PAGE,S0.D4.Slice1,control,25,drain,3293772,3325772
+optimistic,PAGE,S0.D4.Slice1,rx,25,write RX,3325772,3357772
+optimistic,PAGE,S0.D4.Slice1,control,25,ACK commit,3357772,3359772
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,26,B,3359772,3388994
+optimistic,PAGE,S0.D4.Slice1,control,26,decode,3388994,3390994
+optimistic,PAGE,S0.D4.Slice1,control,26,stage,3390994,3422994
+optimistic,PAGE,S0.D4.Slice1,control,26,drain,3422994,3454994
+optimistic,PAGE,S0.D4.Slice1,rx,26,write RX,3454994,3486994
+optimistic,PAGE,S0.D4.Slice1,control,26,ACK commit,3486994,3488994
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,27,B,3488994,3518216
+optimistic,PAGE,S0.D4.Slice1,control,27,decode,3518216,3520216
+optimistic,PAGE,S0.D4.Slice1,control,27,stage,3520216,3552216
+optimistic,PAGE,S0.D4.Slice1,control,27,drain,3552216,3584216
+optimistic,PAGE,S0.D4.Slice1,rx,27,write RX,3584216,3616216
+optimistic,PAGE,S0.D4.Slice1,control,27,ACK commit,3616216,3618216
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,28,B,3618216,3647438
+optimistic,PAGE,S0.D4.Slice1,control,28,decode,3647438,3649438
+optimistic,PAGE,S0.D4.Slice1,control,28,stage,3649438,3681438
+optimistic,PAGE,S0.D4.Slice1,control,28,drain,3681438,3713438
+optimistic,PAGE,S0.D4.Slice1,rx,28,write RX,3713438,3745438
+optimistic,PAGE,S0.D4.Slice1,control,28,ACK commit,3745438,3747438
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,29,B,3747438,3776660
+optimistic,PAGE,S0.D4.Slice1,control,29,decode,3776660,3778660
+optimistic,PAGE,S0.D4.Slice1,control,29,stage,3778660,3810660
+optimistic,PAGE,S0.D4.Slice1,control,29,drain,3810660,3842660
+optimistic,PAGE,S0.D4.Slice1,rx,29,write RX,3842660,3874660
+optimistic,PAGE,S0.D4.Slice1,control,29,ACK commit,3874660,3876660
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,30,B,3876660,3905882
+optimistic,PAGE,S0.D4.Slice1,control,30,decode,3905882,3907882
+optimistic,PAGE,S0.D4.Slice1,control,30,stage,3907882,3939882
+optimistic,PAGE,S0.D4.Slice1,control,30,drain,3939882,3971882
+optimistic,PAGE,S0.D4.Slice1,rx,30,write RX,3971882,4003882
+optimistic,PAGE,S0.D4.Slice1,control,30,ACK commit,4003882,4005882
+optimistic,PAGE,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,31,B,4005882,4035104
+optimistic,PAGE,S0.D4.Slice1,control,31,decode,4035104,4037104
+optimistic,PAGE,S0.D4.Slice1,control,31,stage,4037104,4069104
+optimistic,PAGE,S0.D4.Slice1,control,31,drain,4069104,4101104
+optimistic,PAGE,S0.D4.Slice1,rx,31,write RX,4101104,4133104
+optimistic,PAGE,S0.D4.Slice1,control,31,ACK commit,4133104,4135104
+optimistic,PAGE,S0.D4.Slice1,rx,0,paced reads into original input interface,4135104,5159104
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,B,0,29222
+optimistic,ATT,S0.D4.Slice1,control,0,decode,29222,31222
+optimistic,ATT,S0.D4.Slice1,control,0,stage,31222,63222
+optimistic,ATT,S0.D4.Slice1,control,0,drain,63222,95222
+optimistic,ATT,S0.D4.Slice1,rx,0,write RX,95222,127222
+optimistic,ATT,S0.D4.Slice1,control,0,ACK commit,127222,129222
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,B,129222,158444
+optimistic,ATT,S0.D4.Slice1,control,1,decode,158444,160444
+optimistic,ATT,S0.D4.Slice1,control,1,stage,160444,192444
+optimistic,ATT,S0.D4.Slice1,control,1,drain,192444,224444
+optimistic,ATT,S0.D4.Slice1,rx,1,write RX,224444,256444
+optimistic,ATT,S0.D4.Slice1,control,1,ACK commit,256444,258444
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,B,258444,287666
+optimistic,ATT,S0.D4.Slice1,control,2,decode,287666,289666
+optimistic,ATT,S0.D4.Slice1,control,2,stage,289666,321666
+optimistic,ATT,S0.D4.Slice1,control,2,drain,321666,353666
+optimistic,ATT,S0.D4.Slice1,rx,2,write RX,353666,385666
+optimistic,ATT,S0.D4.Slice1,control,2,ACK commit,385666,387666
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,B,387666,416888
+optimistic,ATT,S0.D4.Slice1,control,3,decode,416888,418888
+optimistic,ATT,S0.D4.Slice1,control,3,stage,418888,450888
+optimistic,ATT,S0.D4.Slice1,control,3,drain,450888,482888
+optimistic,ATT,S0.D4.Slice1,rx,3,write RX,482888,514888
+optimistic,ATT,S0.D4.Slice1,control,3,ACK commit,514888,516888
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,B,516888,546110
+optimistic,ATT,S0.D4.Slice1,control,4,decode,546110,548110
+optimistic,ATT,S0.D4.Slice1,control,4,stage,548110,580110
+optimistic,ATT,S0.D4.Slice1,control,4,drain,580110,612110
+optimistic,ATT,S0.D4.Slice1,rx,4,write RX,612110,644110
+optimistic,ATT,S0.D4.Slice1,control,4,ACK commit,644110,646110
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,B,646110,675332
+optimistic,ATT,S0.D4.Slice1,control,5,decode,675332,677332
+optimistic,ATT,S0.D4.Slice1,control,5,stage,677332,709332
+optimistic,ATT,S0.D4.Slice1,control,5,drain,709332,741332
+optimistic,ATT,S0.D4.Slice1,rx,5,write RX,741332,773332
+optimistic,ATT,S0.D4.Slice1,control,5,ACK commit,773332,775332
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,B,775332,804554
+optimistic,ATT,S0.D4.Slice1,control,6,decode,804554,806554
+optimistic,ATT,S0.D4.Slice1,control,6,stage,806554,838554
+optimistic,ATT,S0.D4.Slice1,control,6,drain,838554,870554
+optimistic,ATT,S0.D4.Slice1,rx,6,write RX,870554,902554
+optimistic,ATT,S0.D4.Slice1,control,6,ACK commit,902554,904554
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,B,904554,933776
+optimistic,ATT,S0.D4.Slice1,control,7,decode,933776,935776
+optimistic,ATT,S0.D4.Slice1,control,7,stage,935776,967776
+optimistic,ATT,S0.D4.Slice1,control,7,drain,967776,999776
+optimistic,ATT,S0.D4.Slice1,rx,7,write RX,999776,1031776
+optimistic,ATT,S0.D4.Slice1,control,7,ACK commit,1031776,1033776
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,B,1033776,1062998
+optimistic,ATT,S0.D4.Slice1,control,8,decode,1062998,1064998
+optimistic,ATT,S0.D4.Slice1,control,8,stage,1064998,1096998
+optimistic,ATT,S0.D4.Slice1,control,8,drain,1096998,1128998
+optimistic,ATT,S0.D4.Slice1,rx,8,write RX,1128998,1160998
+optimistic,ATT,S0.D4.Slice1,control,8,ACK commit,1160998,1162998
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,B,1162998,1192220
+optimistic,ATT,S0.D4.Slice1,control,9,decode,1192220,1194220
+optimistic,ATT,S0.D4.Slice1,control,9,stage,1194220,1226220
+optimistic,ATT,S0.D4.Slice1,control,9,drain,1226220,1258220
+optimistic,ATT,S0.D4.Slice1,rx,9,write RX,1258220,1290220
+optimistic,ATT,S0.D4.Slice1,control,9,ACK commit,1290220,1292220
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,B,1292220,1321442
+optimistic,ATT,S0.D4.Slice1,control,10,decode,1321442,1323442
+optimistic,ATT,S0.D4.Slice1,control,10,stage,1323442,1355442
+optimistic,ATT,S0.D4.Slice1,control,10,drain,1355442,1387442
+optimistic,ATT,S0.D4.Slice1,rx,10,write RX,1387442,1419442
+optimistic,ATT,S0.D4.Slice1,control,10,ACK commit,1419442,1421442
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,B,1421442,1450664
+optimistic,ATT,S0.D4.Slice1,control,11,decode,1450664,1452664
+optimistic,ATT,S0.D4.Slice1,control,11,stage,1452664,1484664
+optimistic,ATT,S0.D4.Slice1,control,11,drain,1484664,1516664
+optimistic,ATT,S0.D4.Slice1,rx,11,write RX,1516664,1548664
+optimistic,ATT,S0.D4.Slice1,control,11,ACK commit,1548664,1550664
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,B,1550664,1579886
+optimistic,ATT,S0.D4.Slice1,control,12,decode,1579886,1581886
+optimistic,ATT,S0.D4.Slice1,control,12,stage,1581886,1613886
+optimistic,ATT,S0.D4.Slice1,control,12,drain,1613886,1645886
+optimistic,ATT,S0.D4.Slice1,rx,12,write RX,1645886,1677886
+optimistic,ATT,S0.D4.Slice1,control,12,ACK commit,1677886,1679886
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,B,1679886,1709108
+optimistic,ATT,S0.D4.Slice1,control,13,decode,1709108,1711108
+optimistic,ATT,S0.D4.Slice1,control,13,stage,1711108,1743108
+optimistic,ATT,S0.D4.Slice1,control,13,drain,1743108,1775108
+optimistic,ATT,S0.D4.Slice1,rx,13,write RX,1775108,1807108
+optimistic,ATT,S0.D4.Slice1,control,13,ACK commit,1807108,1809108
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,B,1809108,1838330
+optimistic,ATT,S0.D4.Slice1,control,14,decode,1838330,1840330
+optimistic,ATT,S0.D4.Slice1,control,14,stage,1840330,1872330
+optimistic,ATT,S0.D4.Slice1,control,14,drain,1872330,1904330
+optimistic,ATT,S0.D4.Slice1,rx,14,write RX,1904330,1936330
+optimistic,ATT,S0.D4.Slice1,control,14,ACK commit,1936330,1938330
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,B,1938330,1967552
+optimistic,ATT,S0.D4.Slice1,control,15,decode,1967552,1969552
+optimistic,ATT,S0.D4.Slice1,control,15,stage,1969552,2001552
+optimistic,ATT,S0.D4.Slice1,control,15,drain,2001552,2033552
+optimistic,ATT,S0.D4.Slice1,rx,15,write RX,2033552,2065552
+optimistic,ATT,S0.D4.Slice1,control,15,ACK commit,2065552,2067552
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,B,2067552,2096774
+optimistic,ATT,S0.D4.Slice1,control,16,decode,2096774,2098774
+optimistic,ATT,S0.D4.Slice1,control,16,stage,2098774,2130774
+optimistic,ATT,S0.D4.Slice1,control,16,drain,2130774,2162774
+optimistic,ATT,S0.D4.Slice1,rx,16,write RX,2162774,2194774
+optimistic,ATT,S0.D4.Slice1,control,16,ACK commit,2194774,2196774
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,B,2196774,2225996
+optimistic,ATT,S0.D4.Slice1,control,17,decode,2225996,2227996
+optimistic,ATT,S0.D4.Slice1,control,17,stage,2227996,2259996
+optimistic,ATT,S0.D4.Slice1,control,17,drain,2259996,2291996
+optimistic,ATT,S0.D4.Slice1,rx,17,write RX,2291996,2323996
+optimistic,ATT,S0.D4.Slice1,control,17,ACK commit,2323996,2325996
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,B,2325996,2355218
+optimistic,ATT,S0.D4.Slice1,control,18,decode,2355218,2357218
+optimistic,ATT,S0.D4.Slice1,control,18,stage,2357218,2389218
+optimistic,ATT,S0.D4.Slice1,control,18,drain,2389218,2421218
+optimistic,ATT,S0.D4.Slice1,rx,18,write RX,2421218,2453218
+optimistic,ATT,S0.D4.Slice1,control,18,ACK commit,2453218,2455218
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,B,2455218,2484440
+optimistic,ATT,S0.D4.Slice1,control,19,decode,2484440,2486440
+optimistic,ATT,S0.D4.Slice1,control,19,stage,2486440,2518440
+optimistic,ATT,S0.D4.Slice1,control,19,drain,2518440,2550440
+optimistic,ATT,S0.D4.Slice1,rx,19,write RX,2550440,2582440
+optimistic,ATT,S0.D4.Slice1,control,19,ACK commit,2582440,2584440
+optimistic,ATT,S0.D4.Slice1,rx,0,paced reads into original input interface,2584440,3736440
+optimistic,ATT,S0.D4.Slice1,tx,0,read TX,3736440,3768440
+optimistic,ATT,S0.D4.Slice1,control,0,stage,3768440,3800440
+optimistic,ATT,S0.D4.Slice1,control,0,header,3800440,3802440
+optimistic,ATT,S0.D4.Slice1,control,0,drain,3802440,3834440
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,0,C,3834440,3863662
+optimistic,ATT,S0.D4.Slice1,control,0,ACK commit,3863662,3865662
+optimistic,ATT,S0.D4.Slice1,tx,1,read TX,3865662,3897662
+optimistic,ATT,S0.D4.Slice1,control,1,stage,3897662,3929662
+optimistic,ATT,S0.D4.Slice1,control,1,header,3929662,3931662
+optimistic,ATT,S0.D4.Slice1,control,1,drain,3931662,3963662
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,1,C,3963662,3992884
+optimistic,ATT,S0.D4.Slice1,control,1,ACK commit,3992884,3994884
+optimistic,ATT,S0.D4.Slice1,tx,2,read TX,3994884,4026884
+optimistic,ATT,S0.D4.Slice1,control,2,stage,4026884,4058884
+optimistic,ATT,S0.D4.Slice1,control,2,header,4058884,4060884
+optimistic,ATT,S0.D4.Slice1,control,2,drain,4060884,4092884
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,2,C,4092884,4122106
+optimistic,ATT,S0.D4.Slice1,control,2,ACK commit,4122106,4124106
+optimistic,ATT,S0.D4.Slice1,tx,3,read TX,4124106,4156106
+optimistic,ATT,S0.D4.Slice1,control,3,stage,4156106,4188106
+optimistic,ATT,S0.D4.Slice1,control,3,header,4188106,4190106
+optimistic,ATT,S0.D4.Slice1,control,3,drain,4190106,4222106
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,3,C,4222106,4251328
+optimistic,ATT,S0.D4.Slice1,control,3,ACK commit,4251328,4253328
+optimistic,ATT,S0.D4.Slice1,tx,4,read TX,4253328,4285328
+optimistic,ATT,S0.D4.Slice1,control,4,stage,4285328,4317328
+optimistic,ATT,S0.D4.Slice1,control,4,header,4317328,4319328
+optimistic,ATT,S0.D4.Slice1,control,4,drain,4319328,4351328
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,4,C,4351328,4380550
+optimistic,ATT,S0.D4.Slice1,control,4,ACK commit,4380550,4382550
+optimistic,ATT,S0.D4.Slice1,tx,5,read TX,4382550,4414550
+optimistic,ATT,S0.D4.Slice1,control,5,stage,4414550,4446550
+optimistic,ATT,S0.D4.Slice1,control,5,header,4446550,4448550
+optimistic,ATT,S0.D4.Slice1,control,5,drain,4448550,4480550
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,5,C,4480550,4509772
+optimistic,ATT,S0.D4.Slice1,control,5,ACK commit,4509772,4511772
+optimistic,ATT,S0.D4.Slice1,tx,6,read TX,4511772,4543772
+optimistic,ATT,S0.D4.Slice1,control,6,stage,4543772,4575772
+optimistic,ATT,S0.D4.Slice1,control,6,header,4575772,4577772
+optimistic,ATT,S0.D4.Slice1,control,6,drain,4577772,4609772
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,6,C,4609772,4638994
+optimistic,ATT,S0.D4.Slice1,control,6,ACK commit,4638994,4640994
+optimistic,ATT,S0.D4.Slice1,tx,7,read TX,4640994,4672994
+optimistic,ATT,S0.D4.Slice1,control,7,stage,4672994,4704994
+optimistic,ATT,S0.D4.Slice1,control,7,header,4704994,4706994
+optimistic,ATT,S0.D4.Slice1,control,7,drain,4706994,4738994
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,7,C,4738994,4768216
+optimistic,ATT,S0.D4.Slice1,control,7,ACK commit,4768216,4770216
+optimistic,ATT,S0.D4.Slice1,tx,8,read TX,4770216,4802216
+optimistic,ATT,S0.D4.Slice1,control,8,stage,4802216,4834216
+optimistic,ATT,S0.D4.Slice1,control,8,header,4834216,4836216
+optimistic,ATT,S0.D4.Slice1,control,8,drain,4836216,4868216
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,8,C,4868216,4897438
+optimistic,ATT,S0.D4.Slice1,control,8,ACK commit,4897438,4899438
+optimistic,ATT,S0.D4.Slice1,tx,9,read TX,4899438,4931438
+optimistic,ATT,S0.D4.Slice1,control,9,stage,4931438,4963438
+optimistic,ATT,S0.D4.Slice1,control,9,header,4963438,4965438
+optimistic,ATT,S0.D4.Slice1,control,9,drain,4965438,4997438
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,9,C,4997438,5026660
+optimistic,ATT,S0.D4.Slice1,control,9,ACK commit,5026660,5028660
+optimistic,ATT,S0.D4.Slice1,tx,10,read TX,5028660,5060660
+optimistic,ATT,S0.D4.Slice1,control,10,stage,5060660,5092660
+optimistic,ATT,S0.D4.Slice1,control,10,header,5092660,5094660
+optimistic,ATT,S0.D4.Slice1,control,10,drain,5094660,5126660
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,10,C,5126660,5155882
+optimistic,ATT,S0.D4.Slice1,control,10,ACK commit,5155882,5157882
+optimistic,ATT,S0.D4.Slice1,tx,11,read TX,5157882,5189882
+optimistic,ATT,S0.D4.Slice1,control,11,stage,5189882,5221882
+optimistic,ATT,S0.D4.Slice1,control,11,header,5221882,5223882
+optimistic,ATT,S0.D4.Slice1,control,11,drain,5223882,5255882
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,11,C,5255882,5285104
+optimistic,ATT,S0.D4.Slice1,control,11,ACK commit,5285104,5287104
+optimistic,ATT,S0.D4.Slice1,tx,12,read TX,5287104,5319104
+optimistic,ATT,S0.D4.Slice1,control,12,stage,5319104,5351104
+optimistic,ATT,S0.D4.Slice1,control,12,header,5351104,5353104
+optimistic,ATT,S0.D4.Slice1,control,12,drain,5353104,5385104
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,12,C,5385104,5414326
+optimistic,ATT,S0.D4.Slice1,control,12,ACK commit,5414326,5416326
+optimistic,ATT,S0.D4.Slice1,tx,13,read TX,5416326,5448326
+optimistic,ATT,S0.D4.Slice1,control,13,stage,5448326,5480326
+optimistic,ATT,S0.D4.Slice1,control,13,header,5480326,5482326
+optimistic,ATT,S0.D4.Slice1,control,13,drain,5482326,5514326
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,13,C,5514326,5543548
+optimistic,ATT,S0.D4.Slice1,control,13,ACK commit,5543548,5545548
+optimistic,ATT,S0.D4.Slice1,tx,14,read TX,5545548,5577548
+optimistic,ATT,S0.D4.Slice1,control,14,stage,5577548,5609548
+optimistic,ATT,S0.D4.Slice1,control,14,header,5609548,5611548
+optimistic,ATT,S0.D4.Slice1,control,14,drain,5611548,5643548
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,14,C,5643548,5672770
+optimistic,ATT,S0.D4.Slice1,control,14,ACK commit,5672770,5674770
+optimistic,ATT,S0.D4.Slice1,tx,15,read TX,5674770,5706770
+optimistic,ATT,S0.D4.Slice1,control,15,stage,5706770,5738770
+optimistic,ATT,S0.D4.Slice1,control,15,header,5738770,5740770
+optimistic,ATT,S0.D4.Slice1,control,15,drain,5740770,5772770
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,15,C,5772770,5801992
+optimistic,ATT,S0.D4.Slice1,control,15,ACK commit,5801992,5803992
+optimistic,ATT,S0.D4.Slice1,tx,16,read TX,5803992,5835992
+optimistic,ATT,S0.D4.Slice1,control,16,stage,5835992,5867992
+optimistic,ATT,S0.D4.Slice1,control,16,header,5867992,5869992
+optimistic,ATT,S0.D4.Slice1,control,16,drain,5869992,5901992
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,16,C,5901992,5931214
+optimistic,ATT,S0.D4.Slice1,control,16,ACK commit,5931214,5933214
+optimistic,ATT,S0.D4.Slice1,tx,17,read TX,5933214,5965214
+optimistic,ATT,S0.D4.Slice1,control,17,stage,5965214,5997214
+optimistic,ATT,S0.D4.Slice1,control,17,header,5997214,5999214
+optimistic,ATT,S0.D4.Slice1,control,17,drain,5999214,6031214
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,17,C,6031214,6060436
+optimistic,ATT,S0.D4.Slice1,control,17,ACK commit,6060436,6062436
+optimistic,ATT,S0.D4.Slice1,tx,18,read TX,6062436,6094436
+optimistic,ATT,S0.D4.Slice1,control,18,stage,6094436,6126436
+optimistic,ATT,S0.D4.Slice1,control,18,header,6126436,6128436
+optimistic,ATT,S0.D4.Slice1,control,18,drain,6128436,6160436
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,18,C,6160436,6189658
+optimistic,ATT,S0.D4.Slice1,control,18,ACK commit,6189658,6191658
+optimistic,ATT,S0.D4.Slice1,tx,19,read TX,6191658,6223658
+optimistic,ATT,S0.D4.Slice1,control,19,stage,6223658,6255658
+optimistic,ATT,S0.D4.Slice1,control,19,header,6255658,6257658
+optimistic,ATT,S0.D4.Slice1,control,19,drain,6257658,6289658
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,19,C,6289658,6318880
+optimistic,ATT,S0.D4.Slice1,control,19,ACK commit,6318880,6320880
+optimistic,ATT,S0.D4.Slice1,tx,20,read TX,6320880,6352880
+optimistic,ATT,S0.D4.Slice1,control,20,stage,6352880,6384880
+optimistic,ATT,S0.D4.Slice1,control,20,header,6384880,6386880
+optimistic,ATT,S0.D4.Slice1,control,20,drain,6386880,6418880
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,20,C,6418880,6448102
+optimistic,ATT,S0.D4.Slice1,control,20,ACK commit,6448102,6450102
+optimistic,ATT,S0.D4.Slice1,tx,21,read TX,6450102,6482102
+optimistic,ATT,S0.D4.Slice1,control,21,stage,6482102,6514102
+optimistic,ATT,S0.D4.Slice1,control,21,header,6514102,6516102
+optimistic,ATT,S0.D4.Slice1,control,21,drain,6516102,6548102
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,21,C,6548102,6577324
+optimistic,ATT,S0.D4.Slice1,control,21,ACK commit,6577324,6579324
+optimistic,ATT,S0.D4.Slice1,tx,22,read TX,6579324,6611324
+optimistic,ATT,S0.D4.Slice1,control,22,stage,6611324,6643324
+optimistic,ATT,S0.D4.Slice1,control,22,header,6643324,6645324
+optimistic,ATT,S0.D4.Slice1,control,22,drain,6645324,6677324
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,22,C,6677324,6706546
+optimistic,ATT,S0.D4.Slice1,control,22,ACK commit,6706546,6708546
+optimistic,ATT,S0.D4.Slice1,tx,23,read TX,6708546,6740546
+optimistic,ATT,S0.D4.Slice1,control,23,stage,6740546,6772546
+optimistic,ATT,S0.D4.Slice1,control,23,header,6772546,6774546
+optimistic,ATT,S0.D4.Slice1,control,23,drain,6774546,6806546
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,23,C,6806546,6835768
+optimistic,ATT,S0.D4.Slice1,control,23,ACK commit,6835768,6837768
+optimistic,ATT,S0.D4.Slice1,tx,24,read TX,6837768,6869768
+optimistic,ATT,S0.D4.Slice1,control,24,stage,6869768,6901768
+optimistic,ATT,S0.D4.Slice1,control,24,header,6901768,6903768
+optimistic,ATT,S0.D4.Slice1,control,24,drain,6903768,6935768
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,24,C,6935768,6964990
+optimistic,ATT,S0.D4.Slice1,control,24,ACK commit,6964990,6966990
+optimistic,ATT,S0.D4.Slice1,tx,25,read TX,6966990,6998990
+optimistic,ATT,S0.D4.Slice1,control,25,stage,6998990,7030990
+optimistic,ATT,S0.D4.Slice1,control,25,header,7030990,7032990
+optimistic,ATT,S0.D4.Slice1,control,25,drain,7032990,7064990
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,25,C,7064990,7094212
+optimistic,ATT,S0.D4.Slice1,control,25,ACK commit,7094212,7096212
+optimistic,ATT,S0.D4.Slice1,tx,26,read TX,7096212,7128212
+optimistic,ATT,S0.D4.Slice1,control,26,stage,7128212,7160212
+optimistic,ATT,S0.D4.Slice1,control,26,header,7160212,7162212
+optimistic,ATT,S0.D4.Slice1,control,26,drain,7162212,7194212
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,26,C,7194212,7223434
+optimistic,ATT,S0.D4.Slice1,control,26,ACK commit,7223434,7225434
+optimistic,ATT,S0.D4.Slice1,tx,27,read TX,7225434,7257434
+optimistic,ATT,S0.D4.Slice1,control,27,stage,7257434,7289434
+optimistic,ATT,S0.D4.Slice1,control,27,header,7289434,7291434
+optimistic,ATT,S0.D4.Slice1,control,27,drain,7291434,7323434
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,27,C,7323434,7352656
+optimistic,ATT,S0.D4.Slice1,control,27,ACK commit,7352656,7354656
+optimistic,ATT,S0.D4.Slice1,tx,28,read TX,7354656,7386656
+optimistic,ATT,S0.D4.Slice1,control,28,stage,7386656,7418656
+optimistic,ATT,S0.D4.Slice1,control,28,header,7418656,7420656
+optimistic,ATT,S0.D4.Slice1,control,28,drain,7420656,7452656
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,28,C,7452656,7481878
+optimistic,ATT,S0.D4.Slice1,control,28,ACK commit,7481878,7483878
+optimistic,ATT,S0.D4.Slice1,tx,29,read TX,7483878,7515878
+optimistic,ATT,S0.D4.Slice1,control,29,stage,7515878,7547878
+optimistic,ATT,S0.D4.Slice1,control,29,header,7547878,7549878
+optimistic,ATT,S0.D4.Slice1,control,29,drain,7549878,7581878
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,29,C,7581878,7611100
+optimistic,ATT,S0.D4.Slice1,control,29,ACK commit,7611100,7613100
+optimistic,ATT,S0.D4.Slice1,tx,30,read TX,7613100,7645100
+optimistic,ATT,S0.D4.Slice1,control,30,stage,7645100,7677100
+optimistic,ATT,S0.D4.Slice1,control,30,header,7677100,7679100
+optimistic,ATT,S0.D4.Slice1,control,30,drain,7679100,7711100
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,30,C,7711100,7740322
+optimistic,ATT,S0.D4.Slice1,control,30,ACK commit,7740322,7742322
+optimistic,ATT,S0.D4.Slice1,tx,31,read TX,7742322,7774322
+optimistic,ATT,S0.D4.Slice1,control,31,stage,7774322,7806322
+optimistic,ATT,S0.D4.Slice1,control,31,header,7806322,7808322
+optimistic,ATT,S0.D4.Slice1,control,31,drain,7808322,7840322
+optimistic,ATT,S0.D4.Slice1,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P0.DQ|S0.C0.P0.TSV|S0.base|S0.slice1.staging,31,C,7840322,7869544
+optimistic,ATT,S0.D4.Slice1,control,31,ACK commit,7869544,7871544
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,0,D,0,29222
+optimistic,EXP,S0.D6.Slice3,control,0,decode,29222,30222
+optimistic,EXP,S0.D6.Slice3,control,0,stage,30222,46222
+optimistic,EXP,S0.D6.Slice3,control,0,drain,46222,62222
+optimistic,EXP,S0.D6.Slice3,rx,0,write RX,62222,78222
+optimistic,EXP,S0.D6.Slice3,control,0,ACK commit,78222,79222
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,1,D,79222,108444
+optimistic,EXP,S0.D6.Slice3,control,1,decode,108444,109444
+optimistic,EXP,S0.D6.Slice3,control,1,stage,109444,125444
+optimistic,EXP,S0.D6.Slice3,control,1,drain,125444,141444
+optimistic,EXP,S0.D6.Slice3,rx,1,write RX,141444,157444
+optimistic,EXP,S0.D6.Slice3,control,1,ACK commit,157444,158444
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,2,D,158444,187666
+optimistic,EXP,S0.D6.Slice3,control,2,decode,187666,188666
+optimistic,EXP,S0.D6.Slice3,control,2,stage,188666,204666
+optimistic,EXP,S0.D6.Slice3,control,2,drain,204666,220666
+optimistic,EXP,S0.D6.Slice3,rx,2,write RX,220666,236666
+optimistic,EXP,S0.D6.Slice3,control,2,ACK commit,236666,237666
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,3,D,237666,266888
+optimistic,EXP,S0.D6.Slice3,control,3,decode,266888,267888
+optimistic,EXP,S0.D6.Slice3,control,3,stage,267888,283888
+optimistic,EXP,S0.D6.Slice3,control,3,drain,283888,299888
+optimistic,EXP,S0.D6.Slice3,rx,3,write RX,299888,315888
+optimistic,EXP,S0.D6.Slice3,control,3,ACK commit,315888,316888
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,4,D,316888,346110
+optimistic,EXP,S0.D6.Slice3,control,4,decode,346110,347110
+optimistic,EXP,S0.D6.Slice3,control,4,stage,347110,363110
+optimistic,EXP,S0.D6.Slice3,control,4,drain,363110,379110
+optimistic,EXP,S0.D6.Slice3,rx,4,write RX,379110,395110
+optimistic,EXP,S0.D6.Slice3,control,4,ACK commit,395110,396110
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,5,D,396110,425332
+optimistic,EXP,S0.D6.Slice3,control,5,decode,425332,426332
+optimistic,EXP,S0.D6.Slice3,control,5,stage,426332,442332
+optimistic,EXP,S0.D6.Slice3,control,5,drain,442332,458332
+optimistic,EXP,S0.D6.Slice3,rx,5,write RX,458332,474332
+optimistic,EXP,S0.D6.Slice3,control,5,ACK commit,474332,475332
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,6,D,475332,504554
+optimistic,EXP,S0.D6.Slice3,control,6,decode,504554,505554
+optimistic,EXP,S0.D6.Slice3,control,6,stage,505554,521554
+optimistic,EXP,S0.D6.Slice3,control,6,drain,521554,537554
+optimistic,EXP,S0.D6.Slice3,rx,6,write RX,537554,553554
+optimistic,EXP,S0.D6.Slice3,control,6,ACK commit,553554,554554
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,7,D,554554,583776
+optimistic,EXP,S0.D6.Slice3,control,7,decode,583776,584776
+optimistic,EXP,S0.D6.Slice3,control,7,stage,584776,600776
+optimistic,EXP,S0.D6.Slice3,control,7,drain,600776,616776
+optimistic,EXP,S0.D6.Slice3,rx,7,write RX,616776,632776
+optimistic,EXP,S0.D6.Slice3,control,7,ACK commit,632776,633776
+optimistic,EXP,S0.D6.Slice3,rx,0,paced reads into original input interface,633776,761776
+optimistic,EXP,S0.D6.Slice3,tx,0,read TX,761776,777776
+optimistic,EXP,S0.D6.Slice3,control,0,stage,777776,793776
+optimistic,EXP,S0.D6.Slice3,control,0,header,793776,794776
+optimistic,EXP,S0.D6.Slice3,control,0,drain,794776,810776
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,0,E,810776,839998
+optimistic,EXP,S0.D6.Slice3,control,0,ACK commit,839998,840998
+optimistic,EXP,S0.D6.Slice3,tx,1,read TX,840998,856998
+optimistic,EXP,S0.D6.Slice3,control,1,stage,856998,872998
+optimistic,EXP,S0.D6.Slice3,control,1,header,872998,873998
+optimistic,EXP,S0.D6.Slice3,control,1,drain,873998,889998
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,1,E,889998,919220
+optimistic,EXP,S0.D6.Slice3,control,1,ACK commit,919220,920220
+optimistic,EXP,S0.D6.Slice3,tx,2,read TX,920220,936220
+optimistic,EXP,S0.D6.Slice3,control,2,stage,936220,952220
+optimistic,EXP,S0.D6.Slice3,control,2,header,952220,953220
+optimistic,EXP,S0.D6.Slice3,control,2,drain,953220,969220
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,2,E,969220,998442
+optimistic,EXP,S0.D6.Slice3,control,2,ACK commit,998442,999442
+optimistic,EXP,S0.D6.Slice3,tx,3,read TX,999442,1015442
+optimistic,EXP,S0.D6.Slice3,control,3,stage,1015442,1031442
+optimistic,EXP,S0.D6.Slice3,control,3,header,1031442,1032442
+optimistic,EXP,S0.D6.Slice3,control,3,drain,1032442,1048442
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,3,E,1048442,1077664
+optimistic,EXP,S0.D6.Slice3,control,3,ACK commit,1077664,1078664
+optimistic,EXP,S0.D6.Slice3,tx,4,read TX,1078664,1094664
+optimistic,EXP,S0.D6.Slice3,control,4,stage,1094664,1110664
+optimistic,EXP,S0.D6.Slice3,control,4,header,1110664,1111664
+optimistic,EXP,S0.D6.Slice3,control,4,drain,1111664,1127664
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,4,E,1127664,1156886
+optimistic,EXP,S0.D6.Slice3,control,4,ACK commit,1156886,1157886
+optimistic,EXP,S0.D6.Slice3,tx,5,read TX,1157886,1173886
+optimistic,EXP,S0.D6.Slice3,control,5,stage,1173886,1189886
+optimistic,EXP,S0.D6.Slice3,control,5,header,1189886,1190886
+optimistic,EXP,S0.D6.Slice3,control,5,drain,1190886,1206886
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,5,E,1206886,1236108
+optimistic,EXP,S0.D6.Slice3,control,5,ACK commit,1236108,1237108
+optimistic,EXP,S0.D6.Slice3,tx,6,read TX,1237108,1253108
+optimistic,EXP,S0.D6.Slice3,control,6,stage,1253108,1269108
+optimistic,EXP,S0.D6.Slice3,control,6,header,1269108,1270108
+optimistic,EXP,S0.D6.Slice3,control,6,drain,1270108,1286108
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,6,E,1286108,1315330
+optimistic,EXP,S0.D6.Slice3,control,6,ACK commit,1315330,1316330
+optimistic,EXP,S0.D6.Slice3,tx,7,read TX,1316330,1332330
+optimistic,EXP,S0.D6.Slice3,control,7,stage,1332330,1348330
+optimistic,EXP,S0.D6.Slice3,control,7,header,1348330,1349330
+optimistic,EXP,S0.D6.Slice3,control,7,drain,1349330,1365330
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,7,E,1365330,1394552
+optimistic,EXP,S0.D6.Slice3,control,7,ACK commit,1394552,1395552
+optimistic,EXP,S0.D6.Slice3,tx,8,read TX,1395552,1411552
+optimistic,EXP,S0.D6.Slice3,control,8,stage,1411552,1427552
+optimistic,EXP,S0.D6.Slice3,control,8,header,1427552,1428552
+optimistic,EXP,S0.D6.Slice3,control,8,drain,1428552,1444552
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,8,E,1444552,1473774
+optimistic,EXP,S0.D6.Slice3,control,8,ACK commit,1473774,1474774
+optimistic,EXP,S0.D6.Slice3,tx,9,read TX,1474774,1490774
+optimistic,EXP,S0.D6.Slice3,control,9,stage,1490774,1506774
+optimistic,EXP,S0.D6.Slice3,control,9,header,1506774,1507774
+optimistic,EXP,S0.D6.Slice3,control,9,drain,1507774,1523774
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,9,E,1523774,1552996
+optimistic,EXP,S0.D6.Slice3,control,9,ACK commit,1552996,1553996
+optimistic,EXP,S0.D6.Slice3,tx,10,read TX,1553996,1569996
+optimistic,EXP,S0.D6.Slice3,control,10,stage,1569996,1585996
+optimistic,EXP,S0.D6.Slice3,control,10,header,1585996,1586996
+optimistic,EXP,S0.D6.Slice3,control,10,drain,1586996,1602996
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,10,E,1602996,1632218
+optimistic,EXP,S0.D6.Slice3,control,10,ACK commit,1632218,1633218
+optimistic,EXP,S0.D6.Slice3,tx,11,read TX,1633218,1649218
+optimistic,EXP,S0.D6.Slice3,control,11,stage,1649218,1665218
+optimistic,EXP,S0.D6.Slice3,control,11,header,1665218,1666218
+optimistic,EXP,S0.D6.Slice3,control,11,drain,1666218,1682218
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,11,E,1682218,1711440
+optimistic,EXP,S0.D6.Slice3,control,11,ACK commit,1711440,1712440
+optimistic,EXP,S0.D6.Slice3,tx,12,read TX,1712440,1728440
+optimistic,EXP,S0.D6.Slice3,control,12,stage,1728440,1744440
+optimistic,EXP,S0.D6.Slice3,control,12,header,1744440,1745440
+optimistic,EXP,S0.D6.Slice3,control,12,drain,1745440,1761440
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,12,E,1761440,1790662
+optimistic,EXP,S0.D6.Slice3,control,12,ACK commit,1790662,1791662
+optimistic,EXP,S0.D6.Slice3,tx,13,read TX,1791662,1807662
+optimistic,EXP,S0.D6.Slice3,control,13,stage,1807662,1823662
+optimistic,EXP,S0.D6.Slice3,control,13,header,1823662,1824662
+optimistic,EXP,S0.D6.Slice3,control,13,drain,1824662,1840662
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,13,E,1840662,1869884
+optimistic,EXP,S0.D6.Slice3,control,13,ACK commit,1869884,1870884
+optimistic,EXP,S0.D6.Slice3,tx,14,read TX,1870884,1886884
+optimistic,EXP,S0.D6.Slice3,control,14,stage,1886884,1902884
+optimistic,EXP,S0.D6.Slice3,control,14,header,1902884,1903884
+optimistic,EXP,S0.D6.Slice3,control,14,drain,1903884,1919884
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,14,E,1919884,1949106
+optimistic,EXP,S0.D6.Slice3,control,14,ACK commit,1949106,1950106
+optimistic,EXP,S0.D6.Slice3,tx,15,read TX,1950106,1966106
+optimistic,EXP,S0.D6.Slice3,control,15,stage,1966106,1982106
+optimistic,EXP,S0.D6.Slice3,control,15,header,1982106,1983106
+optimistic,EXP,S0.D6.Slice3,control,15,drain,1983106,1999106
+optimistic,EXP,S0.D6.Slice3,GPU.shared|S0.C0.CTRL|S0.C0.CA|S0.C0.P1.DQ|S0.C0.P1.TSV|S0.base|S0.slice3.staging,15,E,1999106,2028328
+optimistic,EXP,S0.D6.Slice3,control,15,ACK commit,2028328,2029328

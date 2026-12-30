@@ -1,0 +1,15 @@
+classification: ARCHITECTURAL_ASSUMPTION
+stack_id: 0
+base_logic_count: 1
+die_types: [NORMAL_DRAM, NORMAL_DRAM, NORMAL_DRAM, NORMAL_DRAM, ATT_DRAM, ATT_DRAM, EXP_DRAM, EXP_DRAM]
+# Indexed by channel group (8 channels per group), then PC*2 + rank
+slices: [[0,4,1,6],[2,5,3,7]]
+controller_outstanding: 32
+test_depth: 4
+command_policy: oldest eligible bank head, 2 ticks ACT and 1 other, per channel
+external_policy: one conservatively ordered bus per PC, DQ and TSV co-reserved
+refresh_policy: periodic channel drain and two REFab, all channels
+fixture_slice_ids:
+  independent: [0,5,11]
+  shared: [2,1,3]
+  candidate: [0,1,3]

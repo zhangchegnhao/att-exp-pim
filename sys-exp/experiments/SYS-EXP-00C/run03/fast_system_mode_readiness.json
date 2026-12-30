@@ -1,0 +1,126 @@
+{
+  "decision": "CONDITIONAL_GO",
+  "passed": true,
+  "targets_pct": [
+    5,
+    10
+  ],
+  "calibration": 339,
+  "independent": 1989,
+  "stats": {
+    "all": {
+      "abs_pct": {
+        "n": 1989,
+        "mean": 1.7611217702266662,
+        "p95": 3.302180685358258,
+        "maximum": 3.302180685358258
+      },
+      "transaction_pct": {
+        "n": 1989,
+        "mean": 1.2383488235838709,
+        "p95": 2.355555555555555,
+        "maximum": 2.355555555555555
+      }
+    },
+    "PAGE": {
+      "abs_pct": {
+        "n": 1856,
+        "mean": 1.8542432368293826,
+        "p95": 3.302180685358258,
+        "maximum": 3.302180685358258
+      },
+      "transaction_pct": {
+        "n": 1856,
+        "mean": 1.2944380597775889,
+        "p95": 2.355555555555555,
+        "maximum": 2.355555555555555
+      }
+    },
+    "ATT": {
+      "abs_pct": {
+        "n": 48,
+        "mean": 0.274523385389893,
+        "p95": 0.7573242466523122,
+        "maximum": 0.873691930161069
+      },
+      "transaction_pct": {
+        "n": 48,
+        "mean": 0.2657738929857066,
+        "p95": 0.7297899093355398,
+        "maximum": 0.8370038100899757
+      }
+    },
+    "EXP": {
+      "abs_pct": {
+        "n": 85,
+        "mean": 0.5672780109034199,
+        "p95": 1.517964404092859,
+        "maximum": 1.766122628103317
+      },
+      "transaction_pct": {
+        "n": 85,
+        "mean": 0.5628426387976468,
+        "p95": 1.5070267284571097,
+        "maximum": 1.7534896025146907
+      }
+    }
+  },
+  "resources": {
+    "tx_busy_cycles": {
+      "sum_abs_error": 0,
+      "native_sum": 92672,
+      "weighted_abs_pct": 0.0
+    },
+    "tx_wait_cycles": {
+      "sum_abs_error": 0,
+      "native_sum": 98304,
+      "weighted_abs_pct": 0.0
+    },
+    "ACT": {
+      "sum_abs_error": 6007,
+      "native_sum": 984651,
+      "weighted_abs_pct": 0.6100638703459398
+    },
+    "queue_ps": {
+      "sum_abs_error": 0,
+      "native_sum": 0,
+      "weighted_abs_pct": null
+    },
+    "PRE": {
+      "sum_abs_error": 6067,
+      "native_sum": 982542,
+      "weighted_abs_pct": 0.6174799652330384
+    },
+    "command_busy_ps": {
+      "sum_abs_error": 42026619,
+      "native_sum": 2806077924,
+      "weighted_abs_pct": 1.4976996412163783
+    },
+    "local_busy_ps": {
+      "sum_abs_error": 0,
+      "native_sum": 42839296000,
+      "weighted_abs_pct": 0.0
+    },
+    "refresh": {
+      "sum_abs_error": 37304,
+      "native_sum": 697152,
+      "weighted_abs_pct": 5.350913430643533
+    }
+  },
+  "cumulative": {
+    "n": 1989,
+    "mean": 0.17544521651412123,
+    "p95": 0.4618067046633634,
+    "maximum": 1.0309109266311012
+  },
+  "order_preserved": true,
+  "scope": "drained serial candidate only, not PIPE-EXP. No open row exactness. Zero queue under strict blocking.",
+  "fallback": [
+    "concurrency",
+    "queued link",
+    "persistent VTB",
+    "noncanonical geometry",
+    "other lengths or architecture",
+    "exact per-bank state"
+  ]
+}

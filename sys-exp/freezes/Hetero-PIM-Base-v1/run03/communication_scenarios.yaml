@@ -1,0 +1,33 @@
+conservative:
+  grade: SENSITIVITY_ONLY
+  tCK_ps: 769
+  nBL: 2
+  service_multiplier: 4
+  setup_ck: 8
+  completion_ck: 4
+  sync_ck: 4
+  gpu_depth: 8
+  channel_depth: 4
+  endpoint_B: 16384
+reference:
+  grade: SENSITIVITY_ONLY
+  tCK_ps: 769
+  nBL: 2
+  service_multiplier: 2
+  setup_ck: 4
+  completion_ck: 2
+  sync_ck: 2
+  gpu_depth: 8
+  channel_depth: 4
+  endpoint_B: 16384
+optimistic:
+  grade: SENSITIVITY_ONLY
+  tCK_ps: 769
+  nBL: 2
+  service_multiplier: 1
+  setup_ck: 2
+  completion_ck: 1
+  sync_ck: 1
+  gpu_depth: 8
+  channel_depth: 4
+  endpoint_B: 16384

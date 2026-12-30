@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "head": "f0fe6159261136217ad0665d7d7f39d342f42d13",
+  "before_equals_after": true,
+  "repo_files": 10053,
+  "other_files": 14533,
+  "late_rehash": 0,
+  "sha256": {
+    "protected.sha256": "b4cb785991f77d308dccb0cb1a29ca26db945f19a33cdcbf1508c7eb5c372d44",
+    "tracked.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "head": "90617e3eb12a9253b6077c562f1f335df6f7b6e8db00efba05af83ce8705677c",
+    "status": "79f0d9d2a875d02f43121976b7d18a0242f637681cf53f5465c8054aba929334",
+    "files.sha256": "bf8f2fe54f79bc7e815df667268aed470b2a88f0bb9a4c8332d66ca0fbd36a24"
+  },
+  "untracked": [
+    "?? att_dram/results/ATT-EXP-03/20261224T080002662316Z/",
+    "?? att_dram/results/ATT-EXP-05/20261224T092344684124Z/",
+    "?? att_dram/results/ATT-EXP-05/20261224T092505724168Z/",
+    "?? att_dram/results/ATT-EXP-06/20261224T102021521211Z/",
+    "?? att_dram/results/ATT-EXP-06/20261224T102342186199Z/"
+  ],
+  "run01": "69a0f92d1df072d810bce52825ae08e7faad8b3c15d6b77845bfe346f4802884",
+  "run02": "de637911b921ff0a2e9af3cef0336c32ac0f1ffeea36ff46b5e12c79b84a143f",
+  "scope": "SYS snapshot excludes .git, .venv, __pycache__. Also compare complete run01/02 outputs, original CPU/GPU inputs, static placement, FINAL and shared libraries."
+}

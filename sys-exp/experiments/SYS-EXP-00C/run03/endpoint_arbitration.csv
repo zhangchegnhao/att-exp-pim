@@ -1,0 +1,10 @@
+scenario,case,rejected_before_drain,retry_wait_ps
+conservative,PAGE,True,350664
+conservative,ATT,True,350664
+conservative,EXP,True,350664
+reference,PAGE,True,175332
+reference,ATT,True,175332
+reference,EXP,True,175332
+optimistic,PAGE,True,87666
+optimistic,ATT,True,87666
+optimistic,EXP,True,87666

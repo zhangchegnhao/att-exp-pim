@@ -1,0 +1,25 @@
+kind: EXP
+location: per_exp_slice
+active_credits: 1
+rx_buffer_bytes: 4096
+tx_buffer_bytes: 8192
+control_budget_bytes: 4096
+control_used_B: 1728
+control_unused_B: 2368
+total_sram_bytes: 16384
+clock_ps: 1000
+width_B: 32
+fragment_B: 512
+segments: 32
+producer_B: 256
+grade: CANDIDATE
+control:
+  desc: 64
+  header: 32
+  states_and_counters: 32
+  mask_ack_and_addresses: 64
+  wire_stage: 512
+  producer_latches: 1024
+input_buffer_bytes: 4096
+output_buffer_bytes: 8192
+active_row_credits: 1

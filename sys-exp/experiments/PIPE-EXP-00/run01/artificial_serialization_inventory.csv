@@ -1,0 +1,10 @@
+boundary,reason,finding,source
+跨层和生成步,数据与软件,同一请求前层残差、采样和下一步输入不可越过。整批同步另有保守性,final_integration/workload_adapter.py build_layer_task_graph
+独立 Stack,软件,Stacks.complete 推进所有域，前驱默认为 last。独立 issue 可同一时刻开始,runtime_00c/multi_stack_runtime.py
+独立 ATT 片,软件,不同请求顺序交付，串行资源锁住全部片。相同片要求排空 VTB,runtime_00c_run03/model3.py Clock 和 State
+独立 EXP 片,软件,先热后冷，每组 cast、逐行 PEI、回转。全局 serial 和 port_free 阻止其他片,runtime_00c_run03/system3.py System.run
+同片 ECG,端点,四个 ECG 各有 Bank 和等待队列，任务管理器允许独立就绪。共享 Fabric 与单 PEI 信用不允许两个外部活动行,expert_die_sim/task_manager.py Die 和 endpoint3.py grant
+同专家多行,端点与计算,每行重启原任务，原 4 Bank、Gate/Up/SiLU/Mul/Down 与权重 FIFO 允许内部重叠，无跨行权重保留,expert_sim/simulator.py 和 computing_group.py
+全局信用,软件,Endpoint 按栈片各有一个信用。全局一次一个源于图和串行时钟,runtime_00c_run03/functional.py Candidate.ep
+GPU→ATT→Router→Expert→Combine,数据与软件,同 Token 真实依赖，跨请求同步、热冷屏障和整层汇合固定,final_integration/workload_adapter.py
+显式传输,物理模型,GPU.shared、栈 Base、通道 CA、控制器和 PC DQ/TSV 有共享关系。B1 固定串行收发,calibration/communication_adapter.py

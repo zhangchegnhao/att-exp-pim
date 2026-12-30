@@ -1,0 +1,23 @@
+kind: ATT
+location: per_att_slice
+active_credits: 1
+rx_buffer_bytes: 16384
+tx_buffer_bytes: 16384
+control_budget_bytes: 4096
+control_used_B: 1728
+control_unused_B: 2368
+total_sram_bytes: 36864
+clock_ps: 2000
+width_B: 32
+fragment_B: 512
+segments: 32
+producer_B: 512
+grade: CANDIDATE
+control:
+  desc: 64
+  header: 32
+  states_and_counters: 32
+  mask_ack_and_addresses: 64
+  wire_stage: 512
+  producer_latches: 1024
+active_context_credits: 1

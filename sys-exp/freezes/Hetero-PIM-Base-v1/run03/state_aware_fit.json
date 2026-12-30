@@ -1,0 +1,42 @@
+{
+  "PAGE_ACT_per_KiB": 1.19453125,
+  "page_window_ps": 306656.7265625,
+  "ATT_ACT_per_KiB": 1.2770405293776443,
+  "att_ps_B": 216.66175943966223,
+  "att_offset": 4055082.2310323417,
+  "drain_ps": 12980400,
+  "EXP_ACT_per_KiB": 1.0376054067460316,
+  "supply_gap_0": 57039464,
+  "stall_cycles_0": 1246282,
+  "supply_gap_1": 59539732.8,
+  "stall_cycles_1": 1253371,
+  "supply_gap_2": 58160432,
+  "stall_cycles_2": 1250156,
+  "supply_gap_3": 57036264,
+  "stall_cycles_3": 1240266,
+  "train_keys": [
+    "K1-00-att-normal",
+    "K1-00-att-normal",
+    "K1-00-att-normal",
+    "K2-00-att-normal",
+    "K2-00-att-normal",
+    "K1-00-exp-normal",
+    "K1-00-exp-normal",
+    "K1-00-exp-normal",
+    "K1-00-exp-normal",
+    "K1-00-exp-normal",
+    "K1-00-exp-normal",
+    "K1-00-exp-normal",
+    "K2-00-exp-normal",
+    "K2-00-exp-normal",
+    "K2-00-exp-normal",
+    "K2-00-exp-normal",
+    "K2-00-exp-normal",
+    "K2-00-exp-normal",
+    "K2-00-exp-normal"
+  ],
+  "input_hashes": {
+    "att_fast_train.csv": "f3f652c89bccfe7cd3d014c441aa607f9760f17b2426ad939a470323b771f2e5",
+    "exp_fast_train.csv": "b3eaada7e2a0f0e4ae66d0471a332f52cb11e89d84893470b0001956106fbb24"
+  }
+}

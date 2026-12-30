@@ -1,0 +1,13 @@
+scope: PIPE-EXP-00 diagnostic
+B1: Resource-Constrained Non-Pipelined Baseline
+reference: B0 Strict Serialized Reference
+target: {mean_abs_pct: 5, p95_abs_pct: 10}
+unit: core duration by type and accumulated wave completion, blind only
+gate: require conservation, no bounds or dependency errors, exact external FIFO order, credit exclusivity, physical channel independence, exact local service demand, aggregate command and refresh errors <= 10 percent of native, no queued B3 or same-channel core overlap in B1
+order: simultaneous cores join before ordered returns. Internal finish ranks reported but unobservable within the join. Any inversion bars first-ready scheduling.
+model: fixed local service coefficients from frozen K1-00 and K2-00; new training waves K3-01 for protocol integration only, no blind retuning
+validation: K3-02 K4-01 K5-02 K6-01; disjoint from training. Separate conflict probes never enter full replay.
+stages: GPU serial, Hot before Cold, two physical FIFO heads at most, first group alone if combined cast allocation exceeds reserved capacity, one credit per Slice until final ACK
+wave: serialize ingress and RX, aligned simultaneous isolated cores on distinct channels or stacks, join, deterministic egress. No GPU overlap, no inter-layer or inter-step lookahead.
+late: 256 producer cycles per segment or delayed poll as recorded
+grade: EXPLORATORY_CONDITIONAL_MODEL_RESULT

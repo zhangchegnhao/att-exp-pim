@@ -1,0 +1,22 @@
+parameter,required_by,current_status,existing_evidence,missing_evidence,impact,blocking_level,recommended_resolution
+ATT approval,ATT freeze,BLOCKED,ATT-06 §29 Levels 1/2 ready,physical approval and human sign-off,no final version,hardware,区分模拟版评审和物理签核
+ATT physical budget,ATT capacity,BLOCKED,model B and D proxies,process macros routing density and timing,no calibrated area or capacity,hardware,统一工艺综合与阵列开销核验
+ATT workload coverage,scope,MISSING,W0 W1 local tests,W2 W3 deployment and full inference,limited generalization,evaluation,确认真实长度与协议后复核
+EXP selection,EXP freeze,BLOCKED,V4 Phase B four cases,target supply and researcher decision,no unique backend,hardware,先评审 Balanced 与供给条件
+EXP physical cost,EXP capacity,BLOCKED,0/10/20/30% sensitivity,physical array loss and controller area,unresolved residency,hardware,核实端口和布线后换算行损失
+EXP supply,EXP timing,ASSUMPTION,L32 and P32 historical,measured Bank and BG concurrency,no sustainable rate,hardware,测单 Bank 与同 BG 并发
+hot/cold partition,placement,BLOCKED,E3 on 16 residents,independent profile and static resident selection,no unique expert location,system,研究者确认静态分类输入与规则
+stack count and die mix,HBM,ASSUMPTION,8 DRAM constraint and 4/2/2 candidate,configured stacks and packaging,system capacity unresolved,system,按封装和容量审查候选
+rank/Ch/pCH to die,HBM,BLOCKED,logical IDRAM geometry,wiring and address interleave,cannot bind Bank resources,system,获取物理地址译码和堆叠图
+normal raw and usable B,capacity,BLOCKED,logical 16 GiB address space,density spare and ECC per die,no Normal admission,system,确认物理密度与保留空间
+TSV and buses,communication,BLOCKED,local command and data service,shared topology arbitration and limits,unpriced contention,system,核实控制器与串并行绑定
+external path costs,communication,BLOCKED,local endpoint boundaries,setup effective BW sync granularity and buffers,missing service time,system,逐方向做硬件可见性及延迟标定
+GPU operator tables,GPU,BLOCKED,A800 aggregate and analytic presets,operator and launch measurements on target,no critical path,system,按算子与形状独立计时
+GPU cache and staging,GPU,MISSING,analytic cache presets,working sets and cache counters,physical traffic unknown,system,测缓存命中及暂存占用
+EXP weight read or prefill support,Prefill,BLOCKED,local invocation queue,legal host read or validated full prefill contract,no complete Prefill,system,核验读权限或补充原接口负载证据
+actual dispatch,MoE,MISSING,gate selections,expert entry and permutation records,dispatch not verified,evaluation,记录派发和结果反排
+prefill and decode coverage,real matrix,BLOCKED,6 Decode only traces,matching 512/2048 plus 15 decode steps,F01-F06 unavailable,evaluation,独立采集并校验阶段身份
+profile independence,static deployment,BLOCKED,synthetic split only,distinct real profiling and evaluation inputs,leakage cannot be ruled out,system,按来源划分并核对内容哈希
+tensor index and precision,full model,BLOCKED,local shapes BF16 and FP16 emulation,tied weights biases normalization and cast protocol,storage and semantics conditional,system,核对权重清单和误差界限
+KV lifecycle and runtime,full model,BLOCKED,one stream append and page accounting,multi-layer budgets and peak scratch,capacity unknown,system,审查真实分片和运行时生存期
+energy,energy metrics,MISSING,ATT D proxies,common calibrated activity costs,energy N/A,evaluation,统一工艺及能耗模型

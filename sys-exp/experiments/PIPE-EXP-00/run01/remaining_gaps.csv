@@ -1,0 +1,13 @@
+gap,status,impact,resolution,evidence
+端点时钟与面积,ASSUMPTION,物理签核,验证 1RW 宏、控制器门数、CDC、布线与 PVT,../../../freezes/Hetero-PIM-Base-v1/run03/endpoint_incremental_area_model.csv
+七类 GPU 算子,UNMEASURED,正式计时,按独立清单测 1304 个形状，另验留出点和实际布局,../../../freezes/Hetero-PIM-Base-v1/run03/targeted_gpu_calibration_manifest.csv
+原 GPU 插值,LIMITED,正式精度,补独立样本并审查偏差，禁止用目标点自证精度,../../../freezes/Hetero-PIM-Base-v1/run03/gpu_latency_resolution_report.csv
+通信与回执,SENSITIVITY_ONLY,正式计时,测路径 B/C/D/E、握手、DMA、同步和并发带宽,../../../freezes/Hetero-PIM-Base-v1/run03/communication_scenarios.yaml
+数值与稳态,NOT_RUN,正式性能,用小样本核验真实 PU 数值，独立重复 GPU-only,../../../freezes/Hetero-PIM-Base-v1/run03/targeted_gpu_calibration_scripts/README.md
+原生整批,NOT_RUN,全局精度,按需原生核验更长组合，记录开放行和刷新偏差,../../../freezes/Hetero-PIM-Base-v1/run03/state_aware_independent_validation.csv
+共享资源重叠,RESTRICTED,PIPE-EXP,双通道同类 PU 固定汇合已验。相异 PU、异步队列及不同请求释放未通过,concurrent_model_error_report.md
+其他 54 批,NOT_RUN,扩大覆盖,仅在后续获准后按真实轨迹逐批执行,../../../freezes/Hetero-PIM-Base-v1/run03/timing_batch_scope.csv
+EXP 完成次序,BLOCKED,先完成先服务,增加不同时相和长尾留出，逐对验证并列、倒序与相关性,wave_validation.csv
+同通道双 PU,BLOCKED,共享资源,同域双 PU 闭环和逐命令 CA、BG、刷新归因,controller_fast.csv
+跨请求可发射性,BLOCKED,流水线动机,混合组与 KV 工作区完整生命周期和真实就绪证据,distinct_request_witnesses.csv
+GPU Bank 竞争,BLOCKED,物理访存归因,按需验证量化访存和 Mode A 去重，维持 Mode B 禁入,pipeline_design_requirements.md

@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "protected_before_after_equal": true,
+  "repo_files": 10053,
+  "other_files": 15146,
+  "rehash": 0,
+  "freeze_sha256": "87ac0dfaafbffca80dd858fd3588ce7b3bec4d96feaf15471f39897660a04796",
+  "run03_sha256": "f703ca0e0c4772a39c8f24292a6b65349e440cc41c6f512c0c64939a4401fe94",
+  "run03_rechecks": [
+    "99 result digests",
+    "ports",
+    "capacity",
+    "addresses",
+    "slot limits",
+    "1,165,083 event ledger"
+  ],
+  "native_detail_fast": 142,
+  "unmodified_fast_observer": 288,
+  "controller_replies": 747,
+  "comm": 32,
+  "cycle_probe": 8,
+  "ledger": {
+    "status": "PASS",
+    "batches": 6,
+    "steps": 96,
+    "combines": 4608,
+    "identical_GPU_calls": true,
+    "identical_node_endpoint_multiplicity": true,
+    "wire_bytes": 13290002688,
+    "B1_events": 1165083
+  },
+  "real_numerical_validation": false,
+  "formal": false,
+  "second_B1_execution": "PASS",
+  "deterministic_files": 26,
+  "images_verified": 10,
+  "links_checked": true
+}

@@ -1,0 +1,8 @@
+parameter,operator,B,L,expert_m,phase,split
+holdout_PositionEmbedding,PositionEmbedding,2,1024,0,Prefill,new_holdout
+holdout_DispatchIndices,DispatchIndices,2,1024,0,Prefill,new_holdout
+holdout_RouterWeightCast,RouterWeightCast,2,1024,0,Prefill,new_holdout
+holdout_RouterWeightWiden,RouterWeightWiden,2,1024,0,Prefill,new_holdout
+holdout_ColdInputCast,ColdInputCast,0,0,2931,Prefill,new_holdout
+holdout_KVToATT,KVToATT,2,1024,0,Prefill,new_holdout
+holdout_QKVToATT,QKVToATT,2,1,0,Decode,new_holdout

@@ -1,0 +1,2 @@
+seq,op,mode,link,stack,sl,t,start,end,finish,rx,phase,initial,final,e,g,slot,token,seed,mac_cycles,supply_cycles,tx_wait_cycles,latch_peak,tx_first,tx_last,tx_busy_cycles,ACT,PRE,refresh,command_busy_ps,local_busy_ps,internal_B,completed,queue_to_issue_ps
+K1-00-exp-slow,EXP,slow,reference,0,7,0,996000,387487000,389222104,4096,996000,"-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1","6911,-1,6911,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",102,0,2,101,0,294912,1242835,8192,1,259731,386491,512,9550,9548,3168,24466504,294912000,9437184,294912,11114597679

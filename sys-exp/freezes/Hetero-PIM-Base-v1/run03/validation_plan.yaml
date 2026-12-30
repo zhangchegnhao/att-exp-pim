@@ -1,0 +1,59 @@
+targets_pct:
+  mean: 5
+  p95: 10
+unit: per transaction AND native compute, plus cumulative sequence; absolute relative
+train:
+- K1-00
+- K2-00
+blind:
+- K3-00
+- K5-00
+- K6-00
+validation: continuous within each native sequence, no reset within sequence. EXP
+  warm seeds via physical probes. prompt all pages. No fitting on blind sequences.
+modes:
+- bypass
+- normal
+- slow
+slow_extra_cycles_per_output: 256
+clock_ps:
+  EXP: 1000
+  ATT: 2000
+fragment_B: 512
+local_bytes_per_cycle: 32
+refresh_ps: 3898830
+links:
+  conservative:
+    grade: SENSITIVITY_ONLY
+    tCK_ps: 769
+    nBL: 2
+    service_multiplier: 4
+    setup_ck: 8
+    completion_ck: 4
+    sync_ck: 4
+    gpu_depth: 8
+    channel_depth: 4
+    endpoint_B: 16384
+  reference:
+    grade: SENSITIVITY_ONLY
+    tCK_ps: 769
+    nBL: 2
+    service_multiplier: 2
+    setup_ck: 4
+    completion_ck: 2
+    sync_ck: 2
+    gpu_depth: 8
+    channel_depth: 4
+    endpoint_B: 16384
+  optimistic:
+    grade: SENSITIVITY_ONLY
+    tCK_ps: 769
+    nBL: 2
+    service_multiplier: 1
+    setup_ck: 2
+    completion_ck: 1
+    sync_ck: 1
+    gpu_depth: 8
+    channel_depth: 4
+    endpoint_B: 16384
+extra_blind: [K3-01, K4-00, K5-01]

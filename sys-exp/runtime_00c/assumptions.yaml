@@ -1,0 +1,25 @@
+status: ARCHITECTURAL_ASSUMPTION
+reference: linked B3 reference scenario, no data-dependent selection
+clocks_ps: {HBM: 769, ATT: 2000, EXP: 1000}
+queue:
+  reference: 16
+  sweep: [1, 4, 16]
+  basis: B3 external fixture and uncalibrated smaller protocol windows
+  description_B: 64
+wire:
+  logical_header_B: 32
+  alignment_B: 32
+  header_sweep_B: [16,32,64]
+  endpoint_B: 16384
+  basis: B3 burst and endpoint; header scan uncalibrated
+  receive_slots_per_slice: 1
+  gpu_shared_ports: 1
+  fragmentation: ordered streaming and immediate consumption
+GPU:
+  reference: steady BF16 (original training keys)
+  interpolation_error_percent: [6.815424686001599,26.578647237916164,93.19938823476491]
+  missing: SYMBOLIC_ONLY
+capacity:
+  scenarios: [conservative, reference, optimistic]
+  additional_pressure_B: [0,160759808,1168588800]
+  basis: FINAL workspace_capacity_sensitivity.csv K6

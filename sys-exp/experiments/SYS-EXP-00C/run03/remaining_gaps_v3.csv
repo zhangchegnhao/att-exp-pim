@@ -1,0 +1,10 @@
+gap,status,impact,resolution,evidence
+研究者审批,PENDING,冻结,功能、条件时序分别签认，保留版本与适用范围,integration_readiness_v3.json
+端点时钟与面积,ASSUMPTION,物理签核,验证 1RW 宏、控制器门数、CDC、布线与 PVT,endpoint_incremental_area_model.csv
+七类 GPU 算子,UNMEASURED,正式计时,按独立清单测 1304 个形状，另验留出点和实际布局,targeted_gpu_calibration_manifest.csv
+原 GPU 插值,LIMITED,正式精度,补独立样本并审查偏差，禁止用目标点自证精度,gpu_latency_resolution_report.csv
+通信与回执,SENSITIVITY_ONLY,正式计时,测路径 B/C/D/E、握手、DMA、同步和并发带宽,communication_scenarios.yaml
+数值与稳态,NOT_RUN,正式性能,用小样本核验真实 PU 数值，独立重复 GPU-only,targeted_gpu_calibration_scripts/README.md
+原生整批,NOT_RUN,全局精度,按需原生核验更长组合，记录开放行和刷新偏差,state_aware_independent_validation.csv
+共享资源重叠,UNSUPPORTED,PIPE-EXP,先用原生模式验证跨资源并发、队列和多信用,resource_timing_validation.csv
+其他 54 批,NOT_RUN,扩大覆盖,仅在后续获准后按真实轨迹逐批执行,timing_batch_scope.csv

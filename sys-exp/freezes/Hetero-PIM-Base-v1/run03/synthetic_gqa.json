@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "CPU synthetic FP32 grouped GQA through TX vs per-head FP64 from RX. No model weights or PU numerical fidelity claim",
+  "cases": [
+    {
+      "L": 32,
+      "max_abs": 2.3198476073460483e-07,
+      "output_B": 16384
+    },
+    {
+      "L": 33,
+      "max_abs": 3.1430720981440174e-07,
+      "output_B": 16384
+    },
+    {
+      "L": 513,
+      "max_abs": 2.087911678827492e-07,
+      "output_B": 16384
+    },
+    {
+      "L": 2063,
+      "max_abs": 2.0894147262362495e-07,
+      "output_B": 16384
+    }
+  ]
+}

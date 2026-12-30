@@ -1,0 +1,14 @@
+status: BLOCKED
+scope: SYS-EXP-00 candidate only
+dies_per_stack: 8
+normal_dram_dies: 4
+attention_dram_dies: 2
+expert_dram_dies: 2
+base_logic_dies_per_stack: 1
+stack_count: null
+rank_to_die: null
+effective_bytes_per_die: {Normal: null, ATT: null, EXP: null}
+loss_per_die: {Normal: null, ATT: null, EXP: null}
+external_effective_B_per_ns: null
+tsv_topology: null
+controller_and_sync_ns: null

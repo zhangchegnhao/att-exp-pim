@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "reserved_per_slice_B": 36864,
+  "control_used_B": 1728,
+  "peak_rx_B": 16384,
+  "peak_tx_B": 16384,
+  "max_credit": 1,
+  "outstanding": 0,
+  "transactions": 218400
+}

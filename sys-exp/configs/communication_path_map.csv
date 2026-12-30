@@ -1,0 +1,12 @@
+path,payload,logical_unit,status,backend_boundary,external_cost
+Normal-GPU,weights and metadata,tensor rows,BLOCKED,cache and controller unknown,UNKNOWN
+GPU-Normal,runtime spills,working set,BLOCKED,no staging protocol,UNKNOWN
+GPU-ATT,query,8192 B per decode request layer,BLOCKED,PCH internal unicast included,UNKNOWN
+GPU-ATT,KV,2048 B per position layer,BLOCKED,local append included for decode only,UNKNOWN
+ATT-GPU,attention result,16384 B per request layer,BLOCKED,after R0 FP32 output,UNKNOWN
+GPU-EXP,expert input,4096 B per invocation,BLOCKED,before endpoint delivery,UNKNOWN
+EXP-GPU,expert result,8192 B per invocation,BLOCKED,after endpoint collection,UNKNOWN
+EXP-GPU,expert weight,9437184 B per expert,BLOCKED,read permission unknown,UNKNOWN
+GPU-controller,command and ack,UNKNOWN,BLOCKED,local descriptors only,UNKNOWN
+ATT-local,KV read/append,32 B transaction,VERIFIED,ATT-06 cycle model,internal only
+EXP-local,Gate Up Down,32 B in L32/P32,VERIFIED,Phase B IDRAM,internal only

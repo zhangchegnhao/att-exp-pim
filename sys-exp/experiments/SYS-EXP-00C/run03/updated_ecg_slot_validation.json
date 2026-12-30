@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "experts": 1536,
+  "checks": 6912,
+  "max_used": 6,
+  "slot_B_per_bank": 2359296,
+  "slots": {
+    "conservative": 6,
+    "reference": 6,
+    "optimistic": 6
+  }
+}
